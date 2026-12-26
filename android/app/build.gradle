@@ -1,0 +1,66 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Optional release signing: create android/keystore.properties (git-ignored)
+// with storeFile / storePassword / keyAlias / keyPassword to sign releases.
+// Without it, `assembleRelease` produces an unsigned APK (still installable
+// after apksigner with any free keystore you create yourself).
+def keystorePropsFile = rootProject.file('keystore.properties')
+def keystoreProps = new Properties()
+if (keystorePropsFile.exists()) {
+    keystoreProps.load(new FileInputStream(keystorePropsFile))
+}
+
+android {
+    namespace 'com.gpa.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.gpa.app'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0.0'
+    }
+
+    signingConfigs {
+        if (keystorePropsFile.exists()) {
+            release {
+                storeFile file(keystoreProps['storeFile'])
+                storePassword keystoreProps['storePassword']
+                keyAlias keystoreProps['keyAlias']
+                keyPassword keystoreProps['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (keystorePropsFile.exists()) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // No third-party libraries: pure Android framework WebView.
+}
+
+// ---------------------------------------------------------------------------
+// Copy the built web app (../dist) into assets/www so the APK is fully
+// offline-capable. Run `npm run build` first, or use scripts/build-apk.sh.
+// ---------------------------------------------------------------------------
+tasks.register('copyWebApp', Copy) {
+    from rootProject.file('../dist')
+    into file('src/main/assets/www')
+    exclude 'sw.js', 'workbox-*.js'   // service workers cannot run on the app scheme
+}
+tasks.named('preBuild') { dependsOn 'copyWebApp' }

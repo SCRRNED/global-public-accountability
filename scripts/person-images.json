@@ -1,0 +1,4973 @@
+{
+  "tr-erdogan": {
+    "current": {
+      "src": "persons/tr-erdogan-current.jpg",
+      "title": "Turkish President Recep Tayyip Erdoğan in January 2024 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/ukgov/53488658156/",
+      "license": "CC BY 2.0",
+      "year": 2024,
+      "date": "2024-01-26"
+    },
+    "atStart": {
+      "src": "persons/tr-erdogan-at-start.jpg",
+      "title": "Erdogan 2004.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erdogan_2004.jpg",
+      "credit": "https://audiovisual.ec.europa.eu/en/photo-details/P-010862~2F00-2",
+      "license": "CC BY 4.0",
+      "year": 2004,
+      "date": "2004-09-23",
+      "targetYear": 2003
+    }
+  },
+  "tr-gul": {
+    "current": {
+      "src": "persons/tr-gul-current.jpg",
+      "title": "Abdullah Gül Senate of Poland.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abdullah_G%C3%BCl_Senate_of_Poland.JPG",
+      "credit": "Senat Rzeczypospolitej Polskiej",
+      "license": "CC BY-SA 3.0 pl",
+      "year": 2011,
+      "date": "2011-06-07"
+    },
+    "atStart": {
+      "src": "persons/tr-gul-at-start.jpg",
+      "title": "Abdullah Gül Davos.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abdullah_G%C3%BCl_Davos.jpg",
+      "credit": "World Economic Forum Annual Meeting Davos 2007",
+      "license": "CC BY-SA 2.0",
+      "year": 2007,
+      "date": "2007-01-27",
+      "targetYear": 2007
+    }
+  },
+  "tr-yildirim": {
+    "current": {
+      "src": "persons/tr-yildirim-current.jpg",
+      "title": "Binali Yıldırım (2018-08-18) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Binali_Y%C4%B1ld%C4%B1r%C4%B1m_(2018-08-18)_(cropped).jpg",
+      "credit": "duma.gov.ru",
+      "license": "CC BY 4.0",
+      "year": 2018,
+      "date": "2018-08-18"
+    },
+    "atStart": {
+      "src": "persons/tr-yildirim-at-start.jpg",
+      "title": "Portrait of Binali Yıldırım (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Binali_Y%C4%B1ld%C4%B1r%C4%B1m_(cropped).jpg",
+      "credit": "kremin.ru",
+      "license": "CC BY 4.0",
+      "year": 2016,
+      "date": "2016-12-06",
+      "targetYear": 2016
+    }
+  },
+  "us-bush": {
+    "current": {
+      "src": "persons/us-bush-current.jpg",
+      "title": "George-W-Bush.jpeg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:George-W-Bush.jpeg",
+      "credit": "This image was released by the United States Department of Defense with the ID 030114-O-0000D-001_screen (next) . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing . العربية ∙ বাংলা ∙ Bahasa Indonesia ∙ Bahaso Jambi ",
+      "license": "Public domain",
+      "year": 2003,
+      "date": "2003-01-01"
+    },
+    "atStart": {
+      "src": "persons/us-bush-at-start.jpg",
+      "title": "George W. Bush 108th Congressional Portrait.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:George_W._Bush_108th_Congressional_Portrait.png",
+      "credit": "https://web.archive.org/web/20010405063104/http://www.access.gpo.gov/congress/107_pictorial/index.html",
+      "license": "Public domain",
+      "year": 2001,
+      "date": "2001-01-01",
+      "targetYear": 2001
+    }
+  },
+  "us-obama": {
+    "current": {
+      "src": "persons/us-obama-current.jpg",
+      "title": "President Barack Obama.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg",
+      "credit": "P120612PS-0463 ( direct link ) Official White House page direct link )",
+      "license": "Public domain",
+      "year": 2012,
+      "date": "2012-01-01"
+    },
+    "atStart": {
+      "src": "persons/us-obama-at-start.jpg",
+      "title": "Official portrait of Barack Obama.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Barack_Obama.jpg",
+      "credit": "http://change.gov/newsroom/entry/new_official_portrait_released/ ( direct download )",
+      "license": "CC BY 3.0",
+      "year": 2009,
+      "date": "2009-01-13",
+      "targetYear": 2009
+    }
+  },
+  "us-trump": {
+    "current": {
+      "src": "persons/us-trump-current.jpg",
+      "title": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+      "credit": "White House Facebook",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-06-02"
+    },
+    "atStart": {
+      "src": "persons/us-trump-at-start.jpg",
+      "title": "Donald Trump official portrait (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Donald_Trump_official_portrait_(cropped).jpg",
+      "credit": "White House",
+      "license": "Public domain",
+      "year": 2017,
+      "date": "2017-10-06",
+      "targetYear": 2017
+    }
+  },
+  "us-biden": {
+    "atStart": {
+      "src": "persons/us-biden-at-start.jpg",
+      "title": "Joe Biden presidential portrait (2 × 3 crop).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait_(2_%C3%97_3_crop).jpg",
+      "credit": "https://www.whitehouse.gov/administration/president-biden/ ( archive )",
+      "license": "Public domain",
+      "year": 2021,
+      "date": "2021-01-01",
+      "targetYear": 2021
+    },
+    "current": {
+      "src": "persons/us-biden-current.jpg",
+      "title": "Joe Biden presidential portrait.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg",
+      "credit": "https://www.whitehouse.gov/administration/president-biden/ ( archive )",
+      "license": "Public domain",
+      "year": 2021,
+      "date": "2021-03-03"
+    }
+  },
+  "de-schroeder": {
+    "current": {
+      "src": "persons/de-schroeder-current.jpg",
+      "title": "Герхард Шредер (05-12-2019) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D1%80%D1%85%D0%B0%D1%80%D0%B4_%D0%A8%D1%80%D0%B5%D0%B4%D0%B5%D1%80_(05-12-2019)_(cropped).jpg",
+      "credit": "Глава государства провел встречу с экс-канцлером ФРГ Герхардом Шрёдером (Akorda.kz) Президент Казахстана Касым-Жомарт Токаев находится с официальным визитом в Германии (Primeminister.kz)",
+      "license": "CC BY 4.0",
+      "year": 2019,
+      "date": "2019-12-05"
+    },
+    "atStart": {
+      "src": "persons/de-schroeder-at-start.jpg",
+      "title": "Schröder 2003 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schr%C3%B6der_2003_(cropped).jpg",
+      "credit": "https://audiovisual.ec.europa.eu/en/media/photo/P-009815/00-26",
+      "license": "CC BY 4.0",
+      "year": 2003,
+      "date": "2003-04-16",
+      "targetYear": 1998
+    }
+  },
+  "de-merkel": {
+    "current": {
+      "src": "persons/de-merkel-current.jpg",
+      "title": "Angela Merkel 2019 cropped.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angela_Merkel_2019_cropped.jpg",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "year": 2019,
+      "date": "2019-06-14"
+    },
+    "atStart": {
+      "src": "persons/de-merkel-at-start.jpg",
+      "title": "Angela Merkel, 2005 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angela_Merkel,_2005_(cropped).jpg",
+      "credit": "www.securityconference.de ( Description )",
+      "license": "CC BY 3.0 de",
+      "year": 2005,
+      "date": "2005-02-12",
+      "targetYear": 2005
+    }
+  },
+  "de-scholz": {
+    "current": {
+      "src": "persons/de-scholz-current.jpg",
+      "title": "Olaf Scholz September 2024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olaf_Scholz_September_2024.jpg",
+      "credit": "23.09.2024 - Encontro bilateral com o Chanceler da República Federal da Alemanha, Olaf Scholz",
+      "license": "CC BY-SA 2.0",
+      "year": 2024,
+      "date": "2024-09-23"
+    },
+    "atStart": {
+      "src": "persons/de-scholz-at-start.jpg",
+      "title": "Olaf Scholz 2021 (cropped).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olaf_Scholz_2021_(cropped).JPG",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0 de",
+      "year": 2021,
+      "date": "2021-07-06",
+      "targetYear": 2021
+    }
+  },
+  "ar-delarua": {
+    "current": {
+      "src": "persons/ar-delarua-current.jpg",
+      "title": "Fernando de la Rúa con bastón y banda de presidente.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fernando_de_la_R%C3%BAa_con_bast%C3%B3n_y_banda_de_presidente.jpg",
+      "credit": "http://www.presidencia.gov.ar/ http://www.casarosada.gov.ar/index.php?option=com_content&amp;task=galeriaPresidentes&amp;Itemid=62",
+      "license": "CC BY 2.0",
+      "year": 1999,
+      "date": "1999-01-01"
+    },
+    "atStart": {
+      "src": "persons/ar-delarua-at-start.jpg",
+      "title": "Fernando de la Rúa 1999.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fernando_de_la_R%C3%BAa_1999.jpg",
+      "credit": "https://x.com/Theodiscus2/status/2057271136543556006/photo/1",
+      "license": "CC0",
+      "year": 1999,
+      "date": "1999-01-01",
+      "targetYear": 1999
+    }
+  },
+  "ar-kirchner": {
+    "current": {
+      "src": "persons/ar-kirchner-current.jpg",
+      "title": "Presidente Nestor Kirchner (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Presidente_Nestor_Kirchner_(cropped).jpg",
+      "credit": "Casa Rosada - Gobierno de la Nación",
+      "license": "CC BY 2.5 ar",
+      "year": 2005,
+      "date": "2005-04-02"
+    },
+    "atStart": {
+      "src": "persons/ar-kirchner-at-start.jpg",
+      "title": "Néstor Kirchner y Lula Da Silva-Brasil-Marzo 2004 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N%C3%A9stor_Kirchner_y_Lula_Da_Silva-Brasil-Marzo_2004_(cropped).jpg",
+      "credit": "Casa Rosada",
+      "license": "CC BY 2.0",
+      "year": 2004,
+      "date": "2004-01-01",
+      "targetYear": 2003
+    }
+  },
+  "ar-cristina": {
+    "current": {
+      "src": "persons/ar-cristina-current.jpg",
+      "title": "Cristina Fernández de Kirchner en la Apertura de Sesiones Ordinarias 2022 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristina_Fern%C3%A1ndez_de_Kirchner_en_la_Apertura_de_Sesiones_Ordinarias_2022_(cropped).jpg",
+      "credit": "https://www.senado.gob.ar/prensa/galeria/VerAlbum/9608",
+      "license": "Public domain",
+      "year": 2022,
+      "date": "2022-03-01"
+    },
+    "atStart": {
+      "src": "persons/ar-cristina-at-start.jpg",
+      "title": "Cristina con baston de mando.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristina_con_baston_de_mando.jpg",
+      "credit": "http://www.casarosada.gov.ar/images/rsgallery/display/10120704_crisK.jpg.jpg",
+      "license": "CC BY 2.0",
+      "year": 2007,
+      "date": "2007-01-01",
+      "targetYear": 2007
+    }
+  },
+  "ar-macri": {
+    "current": {
+      "src": "persons/ar-macri-current.jpg",
+      "title": "Retrato oficial del Presidente Mauricio Macri.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Retrato_oficial_del_Presidente_Mauricio_Macri.jpg",
+      "credit": "https://www.casarosada.gob.ar/nuestro-pais/presidentes",
+      "license": "CC BY 2.5 ar",
+      "year": 2015,
+      "date": "2015-01-01"
+    },
+    "atStart": {
+      "src": "persons/ar-macri-at-start.jpg",
+      "title": "Retrato oficial del Presidente Mauricio Macri.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Retrato_oficial_del_Presidente_Mauricio_Macri.jpg",
+      "credit": "https://www.casarosada.gob.ar/nuestro-pais/presidentes",
+      "license": "CC BY 2.5 ar",
+      "year": 2015,
+      "date": "2015-01-01",
+      "targetYear": 2015
+    }
+  },
+  "ar-alberto": {
+    "current": {
+      "src": "persons/ar-alberto-current.jpg",
+      "title": "Mensaje de fin de año del Presidente Alberto Fernández (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mensaje_de_fin_de_a%C3%B1o_del_Presidente_Alberto_Fern%C3%A1ndez_(cropped).jpg",
+      "credit": "https://www.casarosada.gob.ar/slider-principal/48354-alberto-fernandez-hagamos-que-2022-sea-el-ano-de-los-grandes-acuerdos",
+      "license": "CC BY 2.5 ar",
+      "year": 2021,
+      "date": "2021-01-01"
+    },
+    "atStart": {
+      "src": "persons/ar-alberto-at-start.jpg",
+      "title": "Alberto Fernández 2019.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alberto_Fern%C3%A1ndez_2019.jpg",
+      "credit": "YouTube : https://www.youtube.com/watch?v=41GdRmlX3Iw – View/save archived versions on archive.org",
+      "license": "CC BY 3.0",
+      "year": 2019,
+      "date": "2019-01-01",
+      "targetYear": 2019
+    }
+  },
+  "ar-milei": {
+    "current": {
+      "src": "persons/ar-milei-current.jpg",
+      "title": "Javier Milei in pull-aside meeting at the United Nations Headquarters (3x4 cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Javier_Milei_in_pull-aside_meeting_at_the_United_Nations_Headquarters_(3x4_cropped).jpg",
+      "credit": "https://www.flickr.com/photos/202101414@N05/54823862238/",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-09-23"
+    },
+    "atStart": {
+      "src": "persons/ar-milei-at-start.jpg",
+      "title": "Presidente Javier Milei 2023-12-10.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Presidente_Javier_Milei_2023-12-10.jpg",
+      "credit": "https://www.senado.gob.ar/prensa/21360/noticias?verNoticia",
+      "license": "Public domain",
+      "year": 2023,
+      "date": "2023-12-10",
+      "targetYear": 2023
+    }
+  },
+  "jp-koizumi": {
+    "current": {
+      "src": "persons/jp-koizumi-current.jpg",
+      "title": "Junichiro Koizumi 20010426 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi_20010426_(cropped).jpg",
+      "credit": "歴代内閣ホームページ情報：小泉純一郎 内閣総理大臣（第87代）",
+      "license": "CC BY 4.0",
+      "year": 2003,
+      "date": "2003-01-01"
+    },
+    "atStart": {
+      "src": "persons/jp-koizumi-at-start.jpg",
+      "title": "Junichiro Koizumi 200104 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junichiro_Koizumi_200104_2.jpg",
+      "credit": "小泉総理プロフィール",
+      "license": "CC BY 4.0",
+      "year": 2001,
+      "date": "2001-01-01",
+      "targetYear": 2001
+    }
+  },
+  "jp-abe": {
+    "atStart": {
+      "src": "persons/jp-abe-at-start.jpg",
+      "title": "Shinzō Abe 20060926.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shinz%C5%8D_Abe_20060926.jpg",
+      "credit": "[1]",
+      "license": "CC BY 4.0",
+      "year": 2006,
+      "date": "2006-09-26",
+      "targetYear": 2006
+    },
+    "current": {
+      "src": "persons/jp-abe-current.jpg",
+      "title": "Shinzō Abe 20120501.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shinz%C5%8D_Abe_20120501.jpg",
+      "credit": "https://www.kantei.go.jp/jp/content/20150101souri_2.jpg",
+      "license": "CC BY 4.0",
+      "year": 2012,
+      "date": "2012-01-01"
+    }
+  },
+  "jp-suga": {
+    "current": {
+      "src": "persons/jp-suga-current.jpg",
+      "title": "Yoshihide Suga 20200924.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshihide_Suga_20200924.jpg",
+      "credit": "https://www.kantei.go.jp/jp/99_suga/statement/2021/0101nentou.html",
+      "license": "CC BY 4.0",
+      "year": 2020,
+      "date": "2020-01-01"
+    },
+    "atStart": {
+      "src": "persons/jp-suga-at-start.jpg",
+      "title": "Yoshihide Suga 20200924.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yoshihide_Suga_20200924.jpg",
+      "credit": "https://www.kantei.go.jp/jp/99_suga/statement/2021/0101nentou.html",
+      "license": "CC BY 4.0",
+      "year": 2020,
+      "date": "2020-01-01",
+      "targetYear": 2020
+    }
+  },
+  "jp-kishida": {
+    "current": {
+      "src": "persons/jp-kishida-current.jpg",
+      "title": "Fumio Kishida 20211005 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fumio_Kishida_20211005_(cropped).jpg",
+      "credit": "https://www.kantei.go.jp/jp/rekidainaikaku/100.html",
+      "license": "CC BY 4.0",
+      "year": 2021,
+      "date": "2021-01-01"
+    },
+    "atStart": {
+      "src": "persons/jp-kishida-at-start.jpg",
+      "title": "Fumio Kishida 20211005 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fumio_Kishida_20211005_(cropped).jpg",
+      "credit": "https://www.kantei.go.jp/jp/rekidainaikaku/100.html",
+      "license": "CC BY 4.0",
+      "year": 2021,
+      "date": "2021-01-01",
+      "targetYear": 2021
+    }
+  },
+  "jp-ishiba": {
+    "current": {
+      "src": "persons/jp-ishiba-current.jpg",
+      "title": "Ishiba Shigeru 20241001 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ishiba_Shigeru_20241001_(cropped).jpg",
+      "credit": "ISHIBA Shigeru (The Cabinet) | Prime Minister's Office of Japan",
+      "license": "CC BY 4.0",
+      "year": 2024,
+      "date": "2024-09-28"
+    },
+    "atStart": {
+      "src": "persons/jp-ishiba-at-start.jpg",
+      "title": "Ishiba Shigeru 20241001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ishiba_Shigeru_20241001.jpg",
+      "credit": "ISHIBA Shigeru (The Cabinet) | Prime Minister's Office of Japan",
+      "license": "CC BY 4.0",
+      "year": 2024,
+      "date": "2024-09-28",
+      "targetYear": 2024
+    }
+  },
+  "ru-putin": {
+    "atStart": {
+      "src": "persons/ru-putin-at-start.jpg",
+      "title": "Vladimir Putin 28 February 2000-1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_28_February_2000-1.jpg",
+      "credit": "http://www.kremlin.ru/sdocs/news.shtml?day=28&amp;month=02&amp;year=2000&amp;Submit.x=0&amp;Submit.y=0&amp;value_from=&amp;value_to=&amp;date=&amp;stype=&amp;dayRequired=no&amp;day_enable=true#",
+      "license": "CC BY 4.0",
+      "year": 2000,
+      "date": "2000-02-28",
+      "targetYear": 2000
+    },
+    "current": {
+      "src": "persons/ru-putin-current.jpg",
+      "title": "Vladimir Putin (2026 02 23) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
+      "credit": "http://en.kremlin.ru/events/president/news/79211/photos",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-02-23"
+    }
+  },
+  "ru-medvedev": {
+    "current": {
+      "src": "persons/ru-medvedev-current.jpg",
+      "title": "Dmitry Medvedev (2026-02-06).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dmitry_Medvedev_(2026-02-06).jpg",
+      "credit": "http://kremlin.ru/events/president/news/79109/photos/85235",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-02-06"
+    },
+    "atStart": {
+      "src": "persons/ru-medvedev-at-start.jpg",
+      "title": "MedvedevD.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MedvedevD.jpg",
+      "credit": "foto.mail.ru",
+      "license": "CC BY-SA 3.0",
+      "year": 2007,
+      "date": "2007-01-01",
+      "targetYear": 2008
+    }
+  },
+  "gb-brown": {
+    "current": {
+      "src": "persons/gb-brown-current.jpg",
+      "title": "Gordon Brown (2008).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gordon_Brown_(2008).jpg",
+      "credit": "UK National Archives - Direct image link",
+      "license": "OGL 3",
+      "year": 2008,
+      "date": "2008-01-01"
+    },
+    "atStart": {
+      "src": "persons/gb-brown-at-start.jpg",
+      "title": "Gordon Brown (28235954926).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gordon_Brown_(28235954926).jpg",
+      "credit": "Gordon Brown",
+      "license": "Public domain",
+      "year": 2007,
+      "date": "2007-08-29",
+      "targetYear": 2007
+    }
+  },
+  "gb-cameron": {
+    "current": {
+      "src": "persons/gb-cameron-current.jpg",
+      "title": "David Cameron Official Portrait 2023 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_Cameron_Official_Portrait_2023_(cropped).jpg",
+      "credit": "https://www.gov.uk/government/people/david-cameron",
+      "license": "OGL 3",
+      "year": 2023,
+      "date": "2023-11-13"
+    },
+    "atStart": {
+      "src": "persons/gb-cameron-at-start.jpg",
+      "title": "Official portrait of David Cameron.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_David_Cameron.jpg",
+      "credit": "Flickr : Prime Minister David Cameron - official photograph",
+      "license": "CC BY 2.0",
+      "year": 2010,
+      "date": "2010-01-01",
+      "targetYear": 2010
+    }
+  },
+  "gb-may": {
+    "current": {
+      "src": "persons/gb-may-current.jpg",
+      "title": "Official portrait of Baroness May of Maidenhead crop 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Baroness_May_of_Maidenhead_crop_2.jpg",
+      "credit": "https://members.parliament.uk/member/8/portrait",
+      "license": "CC BY 3.0",
+      "year": 2024,
+      "date": "2024-09-11"
+    },
+    "atStart": {
+      "src": "persons/gb-may-at-start.jpg",
+      "title": "Theresa May Official (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theresa_May_Official_(cropped).jpg",
+      "credit": "archive copy at the Wayback Machine",
+      "license": "OGL 3",
+      "year": 2016,
+      "date": "2016-01-01",
+      "targetYear": 2016
+    }
+  },
+  "gb-johnson": {
+    "current": {
+      "src": "persons/gb-johnson-current.jpg",
+      "title": "Boris Johnson official portrait (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boris_Johnson_official_portrait_(cropped).jpg",
+      "credit": "This image has been extracted from another file",
+      "license": "OGL 3",
+      "year": 2019,
+      "date": "2019-01-01"
+    },
+    "atStart": {
+      "src": "persons/gb-johnson-at-start.jpg",
+      "title": "Boris Johnson official portrait.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boris_Johnson_official_portrait.jpg",
+      "credit": "The uploader on Wikimedia Commons received this from the Cabinet Office .",
+      "license": "OGL 3",
+      "year": 2019,
+      "date": "2019-01-01",
+      "targetYear": 2019
+    }
+  },
+  "gb-sunak": {
+    "current": {
+      "src": "persons/gb-sunak-current.jpg",
+      "title": "Portrait of Prime Minister Rishi Sunak (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Prime_Minister_Rishi_Sunak_(cropped).jpg",
+      "credit": "This image has been extracted from another file",
+      "license": "OGL 3",
+      "year": 2022,
+      "date": "2022-01-01"
+    },
+    "atStart": {
+      "src": "persons/gb-sunak-at-start.jpg",
+      "title": "Portrait of Prime Minister Rishi Sunak.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Prime_Minister_Rishi_Sunak.jpg",
+      "credit": "Flickr : Portrait of Prime Minister Rishi Sunak",
+      "license": "OGL 3",
+      "year": 2022,
+      "date": "2022-01-01",
+      "targetYear": 2022
+    }
+  },
+  "gb-starmer": {
+    "current": {
+      "src": "persons/gb-starmer-current.jpg",
+      "title": "Prime Minister Keir Starmer Portrait (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_Portrait_(cropped).jpg",
+      "credit": "This image has been extracted from another file",
+      "license": "OGL 3",
+      "year": 2024,
+      "date": "2024-01-01"
+    },
+    "atStart": {
+      "src": "persons/gb-starmer-at-start.jpg",
+      "title": "Keir Starmer official portrait (3x4 cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keir_Starmer_official_portrait_(3x4_cropped).jpg",
+      "credit": "https://www.gov.uk/government/people/keir-starmer#biography",
+      "license": "OGL 3",
+      "year": 2024,
+      "date": "2024-07-05",
+      "targetYear": 2024
+    }
+  },
+  "br-lula": {
+    "atStart": {
+      "src": "persons/br-lula-at-start.jpg",
+      "title": "Luiz Inácio Lula da Silva.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luiz_In%C3%A1cio_Lula_da_Silva.jpg",
+      "credit": "Agência Brasil - Secretaria de Imprensa e Divulgação [1]",
+      "license": "CC BY 3.0 br",
+      "year": 2003,
+      "date": "2003-01-01",
+      "targetYear": 2003
+    },
+    "current": {
+      "src": "persons/br-lula-current.jpg",
+      "title": "Foto oficial de Luiz Inácio Lula da Silva (mais estreita).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(mais_estreita).jpg",
+      "credit": "Foto Oficial do Presidente da República, Luiz Inácio Lula da Silva",
+      "license": "CC BY 2.0",
+      "year": 2023,
+      "date": "2023-02-16"
+    }
+  },
+  "br-dilma": {
+    "current": {
+      "src": "persons/br-dilma-current.jpg",
+      "title": "Dilma Rousseff - foto oficial 2011-01-09.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dilma_Rousseff_-_foto_oficial_2011-01-09.jpg",
+      "credit": "Presidência da República Federativa do Brasil",
+      "license": "Attribution",
+      "year": 2011,
+      "date": "2011-01-09"
+    },
+    "atStart": {
+      "src": "persons/br-dilma-at-start.jpg",
+      "title": "Dilma Rousseff in 2011.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dilma_Rousseff_in_2011.jpg",
+      "credit": "Agência Brasil",
+      "license": "CC BY 3.0 br",
+      "year": 2011,
+      "date": "2011-01-01",
+      "targetYear": 2011
+    }
+  },
+  "br-bolsonaro": {
+    "current": {
+      "src": "persons/br-bolsonaro-current.jpg",
+      "title": "Jair Bolsonaro em 24 de abril de 2019 (1) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jair_Bolsonaro_em_24_de_abril_de_2019_(1)_(cropped).jpg",
+      "credit": "Flickr do Palácio do Planalto",
+      "license": "CC BY 2.0",
+      "year": 2019,
+      "date": "2019-04-24"
+    },
+    "atStart": {
+      "src": "persons/br-bolsonaro-at-start.jpg",
+      "title": "Jair Bolsonaro 2019 Portrait (3x4 cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jair_Bolsonaro_2019_Portrait_(3x4_cropped).jpg",
+      "credit": "Flickr do Palácio do Planalto",
+      "license": "CC BY 2.0",
+      "year": 2019,
+      "date": "2019-04-24",
+      "targetYear": 2019
+    }
+  },
+  "tr-ozkan": {
+    "current": {
+      "src": "persons/tr-ozkan-current.jpg",
+      "title": "Mesut Yilmaz as Turkish Prime Minister.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mesut_Yilmaz_as_Turkish_Prime_Minister.jpg",
+      "credit": "European Commission",
+      "license": "CC BY 4.0",
+      "year": 1996,
+      "date": "1996-06-04"
+    },
+    "atStart": {
+      "src": "persons/tr-ozkan-at-start.jpg",
+      "title": "Mesut Yılmaz as Foreign Minister.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mesut_Y%C4%B1lmaz_as_Foreign_Minister.jpg",
+      "credit": "European Commission",
+      "license": "CC BY 4.0",
+      "year": 1989,
+      "date": "1989-05-23",
+      "targetYear": 1991
+    }
+  },
+  "ad-xavier-espot-zamora": {
+    "current": {
+      "src": "persons/ad-xavier-espot-zamora-current.jpg",
+      "title": "Xavier Espot Zamora in 2024 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xavier_Espot_Zamora_in_2024_(cropped).jpg",
+      "credit": "Obisk predsednika Vlade Kneževine Andore Xavierja Espota Zamore",
+      "license": "Public domain",
+      "year": 2024,
+      "date": "2024-09-09",
+      "targetYear": 2019
+    }
+  },
+  "ae-muhammed-bin-rasid-el-maktum": {
+    "current": {
+      "src": "persons/ae-muhammed-bin-rasid-el-maktum-current.jpg",
+      "title": "d6",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2006
+    }
+  },
+  "ae-muhammed-bin-zayed-el-nahyan": {
+    "current": {
+      "src": "persons/ae-muhammed-bin-zayed-el-nahyan-current.jpg",
+      "title": "Mohamed bin Zayed Al Nahyan - 2024 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohamed_bin_Zayed_Al_Nahyan_-_2024_(cropped).jpg",
+      "credit": "Presidents of Azerbaijan and United Arab Emirates held expanded meeting",
+      "license": "CC BY 4.0",
+      "year": 2024,
+      "date": "2024-01-09",
+      "targetYear": 2022
+    }
+  },
+  "af-muhammed-hasan-ahund": {
+    "current": {
+      "src": "persons/af-muhammed-hasan-ahund-current.jpg",
+      "title": "Hasan Akhund.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hasan_Akhund.png",
+      "credit": "https://www.youtube.com/watch?v=S7WtOT6aZUU&amp;t=3s",
+      "license": "CC BY 3.0",
+      "year": 2022,
+      "date": "2022-01-20",
+      "targetYear": 2023
+    }
+  },
+  "ag-iii-charles": {
+    "current": {
+      "src": "persons/ag-iii-charles-current.jpg",
+      "title": "ac",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "am-nikol-pasinyan": {
+    "current": {
+      "src": "persons/am-nikol-pasinyan-current.jpg",
+      "title": "Kätlemine Armeenia peaminister Pashinyan'iga (552477480461).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%A4tlemine_Armeenia_peaminister_Pashinyan%27iga_(552477480461).jpg",
+      "credit": "https://www.flickr.com/photos/170170135@N07/55247748046/",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "4 May 2026",
+      "targetYear": 2021
+    }
+  },
+  "am-vahan-hacaduryan": {
+    "current": {
+      "src": "persons/am-vahan-hacaduryan-current.jpg",
+      "title": "President of the Republic of Armenia Vahagn Khachaturyan (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_of_the_Republic_of_Armenia_Vahagn_Khachaturyan_(cropped).jpg",
+      "credit": "Поздравительное послание Президента Республики Ваагна Хачатуряна по случаю Праздника материнства и красоты",
+      "license": "CC BY-SA 3.0",
+      "year": 2022,
+      "date": "2022-03-29",
+      "targetYear": 2022
+    }
+  },
+  "ao-joao-lourenco": {
+    "current": {
+      "src": "persons/ao-joao-lourenco-current.jpg",
+      "title": "23.05.2025 - Chegada do Presidente da República de Angola, João Lourenço e da senhora Ana Dias Lourenço (54539887154) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:23.05.2025_-_Chegada_do_Presidente_da_Rep%C3%BAblica_de_Angola,_Jo%C3%A3o_Louren%C3%A7o_e_da_senhora_Ana_Dias_Louren%C3%A7o_(54539887154)_(cropped).jpg",
+      "credit": "23.05.2025 - Chegada do Presidente da República de Angola, João Lourenço e da senhora Ana Dias Lourenço",
+      "license": "CC BY-SA 2.0",
+      "year": 2025,
+      "date": "2025-05-23",
+      "targetYear": 2017
+    }
+  },
+  "au-iii-charles": {
+    "current": {
+      "src": "persons/au-iii-charles-current.jpg",
+      "title": "ac",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "az-ilham-aliyev": {
+    "current": {
+      "src": "persons/az-ilham-aliyev-current.jpg",
+      "title": "Ilham Aliyev, December 2025 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev,_December_2025_(cropped).jpg",
+      "credit": "president.az",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "2025-12",
+      "targetYear": 2003
+    }
+  },
+  "ba-boryana-kristo": {
+    "current": {
+      "src": "persons/ba-boryana-kristo-current.jpg",
+      "title": "Borjana Krišto (2025-06-11).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Borjana_Kri%C5%A1to_(2025-06-11).jpg",
+      "credit": "Audiovisual Service",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "2025-06-11",
+      "targetYear": 2023
+    }
+  },
+  "bb-mia-mottley": {
+    "current": {
+      "src": "persons/bb-mia-mottley-current.jpg",
+      "title": "Foreign Secretary Yvette Cooper meets with Barbados Prime Minister - 5535661749 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foreign_Secretary_Yvette_Cooper_meets_with_Barbados_Prime_Minister_-_5535661749_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/10246637@N04/55356617491/",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-06-24",
+      "targetYear": 2018
+    }
+  },
+  "be-bart-de-wever": {
+    "current": {
+      "src": "persons/be-bart-de-wever-current.jpg",
+      "title": "2025 Bart De Wever (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Bart_De_Wever_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/126057486@N04/54778064312/",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-09-10",
+      "targetYear": 2025
+    },
+    "atStart": {
+      "src": "persons/be-bart-de-wever-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belgian_Prime_Minister_Bart_De_Wever_(March_2025).jpg",
+      "credit": "https://audiovisual.ec.europa.eu/en/photo-details/P-065995~2F00-02",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "2025-03-17",
+      "targetYear": 2025
+    }
+  },
+  "be-philippe": {
+    "current": {
+      "src": "persons/be-philippe-current.jpg",
+      "title": "Visit of King Philippe I of Belgium to Ghent European Youth Capital on 25 April 2024 - EU2024BE 240425 Visit of His Majesty the King to Ghent European Youth Capital Ghent JNZT 0038 (53678212165).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visit_of_King_Philippe_I_of_Belgium_to_Ghent_European_Youth_Capital_on_25_April_2024_-_EU2024BE_240425_Visit_of_His_Majesty_the_King_to_Ghent_European_Youth_Capital_Ghent_JNZT_0038_(53678212165).jpg",
+      "credit": "EU2024BE_240425_Visit of His Majesty the King to Ghent European Youth Capital_Ghent_JNZT_0038",
+      "license": "CC BY 2.0",
+      "year": 2024,
+      "date": "2024-04-25",
+      "targetYear": 2013
+    }
+  },
+  "bf-ibrahim-traore": {
+    "current": {
+      "src": "persons/bf-ibrahim-traore-current.jpg",
+      "title": "Ibrahim Traoré portrait.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibrahim_Traor%C3%A9_portrait.jpg",
+      "credit": "Bu dosya başka bir dosyadan çıkarıldı",
+      "license": "CC0",
+      "year": 2026,
+      "date": "2026-01-22",
+      "targetYear": 2022
+    }
+  },
+  "bg-rumen-padev": {
+    "current": {
+      "src": "persons/bg-rumen-padev-current.jpg",
+      "title": "Official portrait of Rumen Radev (2026).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Rumen_Radev_(2026).jpg",
+      "credit": "https://gov.bg/bg/pravitelstvo/ministar-predsedatel/biografiya/",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-03-12",
+      "targetYear": 2022
+    }
+  },
+  "bg-iliana-yotova": {
+    "current": {
+      "src": "persons/bg-iliana-yotova-current.jpg",
+      "title": "President Iliana Iotova (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Iliana_Iotova_(cropped).jpg",
+      "credit": "https://www.president.bg/files/Iliyana-Iotova-new.jpg",
+      "license": "CC BY 2.5 bg",
+      "year": 2026,
+      "date": "2026-01-23",
+      "targetYear": 2022
+    }
+  },
+  "bh-salman-bin-hamad-bin-isa-al-khalifa": {
+    "current": {
+      "src": "persons/bh-salman-bin-hamad-bin-isa-al-khalifa-current.jpg",
+      "title": "Kingdom of Bahrain Crown Prince and Prime Minister, His Royal Highness Salman bin Hamad Al Khalifa (Salman bin Hamad bin Isa Al Khalifa) participates in a bilateral exchange at the Pentagon on September 14, 2023 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kingdom_of_Bahrain_Crown_Prince_and_Prime_Minister,_His_Royal_Highness_Salman_bin_Hamad_Al_Khalifa_(Salman_bin_Hamad_bin_Isa_Al_Khalifa)_participates_in_a_bilateral_exchange_at_the_Pentagon_on_September_14,_2023_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/68842444@N03/53187353911/",
+      "license": "Public domain",
+      "year": 2023,
+      "date": "2023-09-14",
+      "targetYear": 2020
+    }
+  },
+  "bi-evariste-ndayishimiye": {
+    "current": {
+      "src": "persons/bi-evariste-ndayishimiye-current.jpg",
+      "title": "Эварист Ндайишимие (18-02-2022) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%AD%D0%B2%D0%B0%D1%80%D0%B8%D1%81%D1%82_%D0%9D%D0%B4%D0%B0%D0%B9%D0%B8%D1%88%D0%B8%D0%BC%D0%B8%D0%B5_(18-02-2022)_(cropped).jpg",
+      "credit": "Visit of Evariste Ndayishimiye, President of Burundi, to the European Commission",
+      "license": "CC BY 4.0",
+      "year": 2022,
+      "date": "2022-02-18",
+      "targetYear": 2020
+    }
+  },
+  "bj-patrice-talon": {
+    "current": {
+      "src": "persons/bj-patrice-talon-current.jpg",
+      "title": "Patrice Talon at USAID HQ (4) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patrice_Talon_at_USAID_HQ_(4)_(cropped).jpg",
+      "credit": "https://twitter.com/USAIDMarkGreen/status/1222945451017678848",
+      "license": "Public domain",
+      "year": 2020,
+      "date": "2020-01-31",
+      "targetYear": 2026
+    }
+  },
+  "bn-hassanal-bolkiah": {
+    "current": {
+      "src": "persons/bn-hassanal-bolkiah-current.jpg",
+      "title": "Sultan Hassanal Bolkiah - 53857993945.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sultan_Hassanal_Bolkiah_-_53857993945.jpg",
+      "credit": "https://www.flickr.com/photos/195030826@N02/53857993945/",
+      "license": "CC BY-SA 2.0",
+      "year": 2024,
+      "date": "2024-07-15",
+      "targetYear": 1984
+    }
+  },
+  "bo-rodrigo-paz": {
+    "current": {
+      "src": "persons/bo-rodrigo-paz-current.jpg",
+      "title": "Rodrigo Paz, presidente de Bolivia.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rodrigo_Paz,_presidente_de_Bolivia.jpg",
+      "credit": "https://www.flickr.com/photos/presidenciaecuador/54910552154/",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-11-08",
+      "targetYear": 2025
+    }
+  },
+  "bs-iii-charles": {
+    "current": {
+      "src": "persons/bs-iii-charles-current.jpg",
+      "title": "ac",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "bz-johnny-briceno": {
+    "current": {
+      "src": "persons/bz-johnny-briceno-current.jpg",
+      "title": "Johnny Briceño (52135383761) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johnny_Brice%C3%B1o_(52135383761)_(cropped).jpg",
+      "credit": "09/06/2022 Sessão Plenária de Abertura da IX Cúpula das Américas",
+      "license": "CC BY 2.0",
+      "year": 2022,
+      "date": "2022-06-09",
+      "targetYear": 2020
+    }
+  },
+  "bz-iii-charles": {
+    "current": {
+      "src": "persons/bz-iii-charles-current.jpg",
+      "title": "ac",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "ca-mark-carney": {
+    "current": {
+      "src": "persons/ca-mark-carney-current.jpg",
+      "title": "Mark Carney Argentina v Spain 19 July 2026-303 (3x4 close up cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mark_Carney_Argentina_v_Spain_19_July_2026-303_(3x4_close_up_cropped).jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2026,
+      "date": "2026-07-19",
+      "targetYear": 2025
+    }
+  },
+  "ca-iii-charles": {
+    "current": {
+      "src": "persons/ca-iii-charles-current.jpg",
+      "title": "ac",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "cd-sylvestre-ilunga": {
+    "current": {
+      "src": "persons/cd-sylvestre-ilunga-current.jpg",
+      "title": "Sylvestre Ilunga Ilunkamba (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sylvestre_Ilunga_Ilunkamba_(cropped).jpg",
+      "credit": "Flickr",
+      "license": "CC BY-SA 2.0",
+      "year": 2019,
+      "date": "2019-09-02",
+      "targetYear": 2019
+    }
+  },
+  "cf-felix-moloua": {
+    "current": {
+      "src": "persons/cf-felix-moloua-current.jpg",
+      "title": "be",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "cf-faustin-archange-touadera": {
+    "current": {
+      "src": "persons/cf-faustin-archange-touadera-current.jpg",
+      "title": "Faustin Touadera October 2019.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faustin_Touadera_October_2019.jpg",
+      "credit": "[ http://en.kremlin.ru/events/president/trips/61913/photos/61619 (Trip to the Russia-Africa Summit in Sochi )",
+      "license": "CC BY 4.0",
+      "year": 2019,
+      "date": "2019-10-23",
+      "targetYear": 2016
+    }
+  },
+  "ci-robert-beugre-mambe": {
+    "current": {
+      "src": "persons/ci-robert-beugre-mambe-current.jpg",
+      "title": "Robert Beugré Mambé-Festival international de géographie 2012.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robert_Beugr%C3%A9_Mamb%C3%A9-Festival_international_de_g%C3%A9ographie_2012.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 3.0",
+      "year": 2012,
+      "date": "2012-10-14",
+      "targetYear": 2023
+    }
+  },
+  "cl-jose-antonio-kast": {
+    "current": {
+      "src": "persons/cl-jose-antonio-kast-current.jpg",
+      "title": "José Antonio Kast en 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Antonio_Kast_en_2025.jpg",
+      "credit": "https://www.flickr.com/photos/equipo_kast/54858861410/",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "2025-07-09",
+      "targetYear": 2025
+    },
+    "atStart": {
+      "src": "persons/cl-jose-antonio-kast-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Antonio_Kast,_CPAC_Hungary_2024.jpg",
+      "credit": "Own work",
+      "license": "CC BY 4.0",
+      "year": 2024,
+      "date": "2024-04-26",
+      "targetYear": 2025
+    }
+  },
+  "co-abelardo-de-la-espriella": {
+    "current": {
+      "src": "persons/co-abelardo-de-la-espriella-current.jpg",
+      "title": "Colombian Presidential Candidate Abelardo de la Espriella (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colombian_Presidential_Candidate_Abelardo_de_la_Espriella_(cropped).jpg",
+      "credit": "Bu dosya başka bir dosyadan çıkarıldı",
+      "license": "CC0",
+      "year": 2026,
+      "date": "2026-05-25",
+      "targetYear": 2026
+    },
+    "atStart": {
+      "src": "persons/co-abelardo-de-la-espriella-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colombian_Presidential_Candidate_Abelardo_de_la_Espriella_(cropped).jpg",
+      "credit": "This image has been extracted from another file",
+      "license": "CC0",
+      "year": 2026,
+      "date": "2026-05-25",
+      "targetYear": 2026
+    }
+  },
+  "cr-laura-fernandez-delgado": {
+    "current": {
+      "src": "persons/cr-laura-fernandez-delgado-current.jpg",
+      "title": "Laura Fernandez Delgado presidential inauguration 20260508 0515 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laura_Fernandez_Delgado_presidential_inauguration_20260508_0515_(cropped).jpg",
+      "credit": "Bu dosya başka bir dosyadan çıkarıldı",
+      "license": "Public domain",
+      "year": 2026,
+      "date": "2026-05-08",
+      "targetYear": 2026
+    }
+  },
+  "cu-miguel-diaz-canel": {
+    "current": {
+      "src": "persons/cu-miguel-diaz-canel-current.jpg",
+      "title": "Miguel Diaz-Canel on July 7, 2025 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/157736962@N05/54639960176/",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "date": "2025-07-07",
+      "targetYear": 2021
+    }
+  },
+  "cv-jose-maria-neves": {
+    "current": {
+      "src": "persons/cv-jose-maria-neves-current.jpg",
+      "title": "4d",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2021
+    }
+  },
+  "cz-andrej-babis": {
+    "current": {
+      "src": "persons/cz-andrej-babis-current.jpg",
+      "title": "Andrej Babiš 2025 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrej_Babi%C5%A1_2025_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/voxespana/54314449206/",
+      "license": "CC0",
+      "year": 2025,
+      "date": "2025-02-08",
+      "targetYear": 2025
+    },
+    "atStart": {
+      "src": "persons/cz-andrej-babis-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrej_Babi%C5%A1_2025_portrait_crop.jpg",
+      "credit": "Premier dr. Golob v Bruslju na vrhu EU–Zahodni Balkan",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-12-17",
+      "targetYear": 2025
+    }
+  },
+  "cz-petr-pavel": {
+    "current": {
+      "src": "persons/cz-petr-pavel-current.jpg",
+      "title": "Petr Pavel.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petr_Pavel.jpg",
+      "credit": "Kancelář prezidenta republiky",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "date": "2023-05-03",
+      "targetYear": 2023
+    },
+    "atStart": {
+      "src": "persons/cz-petr-pavel-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petr_Pavel.jpg",
+      "credit": "Kancelář prezidenta republiky",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "date": "2023-05-03",
+      "targetYear": 2023
+    }
+  },
+  "de-friedrich-merz": {
+    "current": {
+      "src": "persons/de-friedrich-merz-current.jpg",
+      "title": "2024-08-21 Friedrich Merz in Erfurt 2024 STP 3041 by Stepro (3x4 cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_(3x4_cropped).jpg",
+      "credit": "Kendi çekimim",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "date": "2024-08-21",
+      "targetYear": 2025
+    },
+    "atStart": {
+      "src": "persons/de-friedrich-merz-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-05-05_Unterzeichnung_des_Koalitionsvertrages_der_21._Wahlperiode_des_Bundestages_by_Sandro_Halank%E2%80%93003.jpg",
+      "credit": "Self-photographed",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "date": "2025-05-05",
+      "targetYear": 2025
+    }
+  },
+  "de-frank-walter-steinmeier": {
+    "current": {
+      "src": "persons/de-frank-walter-steinmeier-current.jpg",
+      "title": "Frank-Walter Steinmeier 2026.jpeg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frank-Walter_Steinmeier_2026.jpeg",
+      "credit": "https://presidency.gov.mv/PhotoGallery/View/9995",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "10 Februar",
+      "targetYear": 2017
+    },
+    "atStart": {
+      "src": "persons/de-frank-walter-steinmeier-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frank-Walter_Steinmeier_-_EMO_Hannover_2017_08.jpg",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "year": 2017,
+      "date": "2017-09-18",
+      "targetYear": 2017
+    }
+  },
+  "dj-ismail-omar-guelleh": {
+    "current": {
+      "src": "persons/dj-ismail-omar-guelleh-current.jpg",
+      "title": "7c",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 1999
+    }
+  },
+  "dk-mette-frederiksen": {
+    "current": {
+      "src": "persons/dk-mette-frederiksen-current.jpg",
+      "title": "Mette Frederiksen by Christian Ursilva (2026).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mette_Frederiksen_by_Christian_Ursilva_(2026).jpg",
+      "credit": "https://www.flickr.com/photos/ursilva/55042888769/",
+      "license": "CC BY-SA 4.0",
+      "year": 2026,
+      "date": "2026-01-13",
+      "targetYear": 2019
+    },
+    "atStart": {
+      "src": "persons/dk-mette-frederiksen-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190614_Folkemodet_Bornholm_Mette_Frederiksen_Socialdemokratiet_0285_(48063468172)_(cropped).jpg",
+      "credit": "20190614 Folkemodet Bornholm Mette Frederiksen Socialdemokratiet 0285",
+      "license": "CC BY 2.0",
+      "year": 2019,
+      "date": "Taken on 1",
+      "targetYear": 2019
+    }
+  },
+  "dk-x-frederik": {
+    "current": {
+      "src": "persons/dk-x-frederik-current.jpg",
+      "title": "King Frederik X in 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Frederik_X_in_2025.jpg",
+      "credit": "Bu dosya başka bir dosyadan çıkarıldı",
+      "license": "CC BY 2.0",
+      "year": 2025,
+      "date": "2025-03-04",
+      "targetYear": 2024
+    }
+  },
+  "ec-daniel-noboa": {
+    "current": {
+      "src": "persons/ec-daniel-noboa-current.jpg",
+      "title": "Noboa en 24 mayo de 2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noboa_en_24_mayo_de_2026.jpg",
+      "credit": "https://www.flickr.com/photos/presidenciaecuador/55291048490/",
+      "license": "CC0",
+      "year": 2026,
+      "date": "2026-05-24",
+      "targetYear": 2023
+    }
+  },
+  "ee-kristen-michal": {
+    "current": {
+      "src": "persons/ee-kristen-michal-current.jpg",
+      "title": "4d",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2024
+    }
+  },
+  "er-isaias-afewerki": {
+    "current": {
+      "src": "persons/er-isaias-afewerki-current.jpg",
+      "title": "66",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 1993
+    }
+  },
+  "es-vi-felipe": {
+    "current": {
+      "src": "persons/es-vi-felipe-current.jpg",
+      "title": "Daiga Mieriņa tiekas ar Spānijas karali - 53814974005 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/42130586@N02/53814974005/",
+      "license": "CC BY-SA 2.0",
+      "year": 2024,
+      "date": "2024-06-25",
+      "targetYear": 2014
+    }
+  },
+  "et-abiy-ahmed-ali": {
+    "current": {
+      "src": "persons/et-abiy-ahmed-ali-current.jpg",
+      "title": "Prime Minister of Ethiopia Abiy Ahmed Ali.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prime_Minister_of_Ethiopia_Abiy_Ahmed_Ali.jpg",
+      "credit": "https://www.pmo.gov.et/static/common/img/headshot/PM_Dr_Abiy_Ahmed_Ali.JPG",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-07-13",
+      "targetYear": 2018
+    }
+  },
+  "et-taye-atske-selassie": {
+    "current": {
+      "src": "persons/et-taye-atske-selassie-current.jpg",
+      "title": "Taye Atske Selassie MFA Portrait.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taye_Atske_Selassie_MFA_Portrait.jpg",
+      "credit": "[1]",
+      "license": "Public domain",
+      "year": 2024,
+      "date": "2024-05-29",
+      "targetYear": 2024
+    }
+  },
+  "fi-petteri-orpo": {
+    "current": {
+      "src": "persons/fi-petteri-orpo-current.jpg",
+      "title": "Petteri-Orpo-01 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petteri-Orpo-01_(cropped).jpg",
+      "credit": "https://kuvapankki.valtioneuvosto.fi/f/9jvG (click on \"Avoin aineisto\", go to \"Ministerit\" tab)",
+      "license": "CC BY 4.0",
+      "year": 2023,
+      "date": "2023-06-20",
+      "targetYear": 2023
+    },
+    "atStart": {
+      "src": "persons/fi-petteri-orpo-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C3%A4%C3%A4ministeri_Orpo_tapasi_Viron_p%C3%A4%C3%A4ministeri_Kaja_Kallaksen_Tallinnassa_5.7.2023_(53024162196).jpg",
+      "credit": "Pääministeri Orpo tapasi Viron pääministeri Kaja Kallaksen Tallinnassa 5.7.2023",
+      "license": "CC BY 2.0",
+      "year": 2023,
+      "date": "2023-07-05",
+      "targetYear": 2023
+    }
+  },
+  "fi-alexander-stubb": {
+    "current": {
+      "src": "persons/fi-alexander-stubb-current.jpg",
+      "title": "42",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2024
+    },
+    "atStart": {
+      "src": "persons/fi-alexander-stubb-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Stubb_in_2026.03.26_-_3N8A4037_(cropped_2).jpg",
+      "credit": "https://www.flickr.com/photos/170170135@N07/55169899626/",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-03-26",
+      "targetYear": 2024
+    }
+  },
+  "fm-wesley-simina": {
+    "current": {
+      "src": "persons/fm-wesley-simina-current.jpg",
+      "title": "Wesley Simina, Federated States of Micronesia President, at the Department of State in Washington, D.C. on March 18, 2024 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wesley_Simina,_Federated_States_of_Micronesia_President,_at_the_Department_of_State_in_Washington,_D.C._on_March_18,_2024_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/9364837@N06/53596382830/",
+      "license": "Public domain",
+      "year": 2024,
+      "date": "2024-03-18",
+      "targetYear": 2023
+    }
+  },
+  "fr-sebastien-lecornu": {
+    "current": {
+      "src": "persons/fr-sebastien-lecornu-current.jpg",
+      "title": "Portrait Sébastien Lecornu.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_S%C3%A9bastien_Lecornu.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2020,
+      "date": "2020-07-22",
+      "targetYear": 2025
+    },
+    "atStart": {
+      "src": "persons/fr-sebastien-lecornu-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Lecornu,_April_2025.jpg",
+      "credit": "https://www.flickr.com/photos/poland25eu/54427788861/",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-04-03",
+      "targetYear": 2025
+    }
+  },
+  "fr-emmanuel-macron": {
+    "current": {
+      "src": "persons/fr-emmanuel-macron-current.jpg",
+      "title": "Emmanuel Macron 2025 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/141163381@N04/54869784798/",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-10-21",
+      "targetYear": 2017
+    },
+    "atStart": {
+      "src": "persons/fr-emmanuel-macron-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caterina_Avanza_con_Emmanuel_Macron.jpg",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "year": 2017,
+      "date": "2017-04-23",
+      "targetYear": 2017
+    }
+  },
+  "gb-iii-charles": {
+    "current": {
+      "src": "persons/gb-iii-charles-current.jpg",
+      "title": "ac",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "gd-dickon-mitchell": {
+    "current": {
+      "src": "persons/gd-dickon-mitchell-current.jpg",
+      "title": "Dickon Mitchell 2022-07-01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dickon_Mitchell_2022-07-01.jpg",
+      "credit": "https://twitter.com/USEmbassyBtown/status/1545143876477919234",
+      "license": "Public domain",
+      "year": 2022,
+      "date": "2022-07-01",
+      "targetYear": 2022
+    }
+  },
+  "gd-iii-charles": {
+    "current": {
+      "src": "persons/gd-iii-charles-current.jpg",
+      "title": "ac",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "ge-miheil-kavelasvili": {
+    "current": {
+      "src": "persons/ge-miheil-kavelasvili-current.jpg",
+      "title": "Mikheil Kavelashvili - President of Georgia (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikheil_Kavelashvili_-_President_of_Georgia_(cropped).jpg",
+      "credit": "Administration of the President of Georgia",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "2025-01-23",
+      "targetYear": 2024
+    }
+  },
+  "gh-john-dramani-mahama": {
+    "current": {
+      "src": "persons/gh-john-dramani-mahama-current.jpg",
+      "title": "John Mahama in South Korea 2026.jpeg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Mahama_in_South_Korea_2026.jpeg",
+      "credit": "https://www.flickr.com/photos/koreanet/55143237613/",
+      "license": "CC BY-SA 4.0",
+      "year": 2026,
+      "date": "2026-03-13",
+      "targetYear": 2025
+    }
+  },
+  "gm-adama-barrow": {
+    "current": {
+      "src": "persons/gm-adama-barrow-current.jpg",
+      "title": "Adama Barrow - 2018 (39774084330) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adama_Barrow_-_2018_(39774084330)_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/chathamhouse/39774084330/",
+      "license": "CC BY 2.0",
+      "year": 2018,
+      "date": "2018-04-18",
+      "targetYear": 2017
+    }
+  },
+  "gn-bah-oury": {
+    "current": {
+      "src": "persons/gn-bah-oury-current.jpg",
+      "title": "Bah oury.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bah_oury.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2020,
+      "date": "2020-03-25",
+      "targetYear": 2024
+    }
+  },
+  "gr-kiriakos-micotakis": {
+    "current": {
+      "src": "persons/gr-kiriakos-micotakis-current.jpg",
+      "title": "Kyriakos Mitsotakis 2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyriakos_Mitsotakis_2026.jpg",
+      "credit": "Visit of Roxana Mînzatu, Executive Vice-President of the European Commission, to Greece",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-03-12",
+      "targetYear": 2023
+    },
+    "atStart": {
+      "src": "persons/gr-kiriakos-micotakis-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyriakos_Mitsotakis-_time_to_fight_for_our_European_identity_and_stability_-_52195543606_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/36612355@N08/52195543606/",
+      "license": "CC BY 2.0",
+      "year": 2022,
+      "date": "2022-07-05",
+      "targetYear": 2023
+    }
+  },
+  "gt-bernardo-arevalo-de-leon": {
+    "current": {
+      "src": "persons/gt-bernardo-arevalo-de-leon-current.jpg",
+      "title": "Retrato oficial de Presidente Bernardo Arévalo (cropped) 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Retrato_oficial_de_Presidente_Bernardo_Ar%C3%A9valo_(cropped)_3.jpg",
+      "credit": "https://twitter.com/BArevalodeLeon/status/1768780277059379320",
+      "license": "Public domain",
+      "year": 2024,
+      "date": "2024-03-15",
+      "targetYear": 2024
+    }
+  },
+  "gw-umaro-sissoco-embalo": {
+    "current": {
+      "src": "persons/gw-umaro-sissoco-embalo-current.jpg",
+      "title": "Umaro Sissoco Embalo 2025 July.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Umaro_Sissoco_Embalo_2025_July.png",
+      "credit": "https://www.flickr.com/photos/202101414@N05/54643410782/",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "9 July 202",
+      "targetYear": 2020
+    }
+  },
+  "gy-mark-phillips": {
+    "current": {
+      "src": "persons/gy-mark-phillips-current.jpg",
+      "title": "PM Brigadier Mark Anthony Phillips MSS Guyana 2024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PM_Brigadier_Mark_Anthony_Phillips_MSS_Guyana_2024.jpg",
+      "credit": "Own work",
+      "license": "CC0",
+      "year": 2024,
+      "date": "2024",
+      "targetYear": 2020
+    }
+  },
+  "hr-andrej-plenkovic": {
+    "current": {
+      "src": "persons/hr-andrej-plenkovic-current.jpg",
+      "title": "Andrej Plenković (2024-03-25).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrej_Plenkovi%C4%87_(2024-03-25).jpg",
+      "credit": "Audiovisual Service",
+      "license": "CC BY 4.0",
+      "year": 2024,
+      "date": "2024-03-25",
+      "targetYear": 2016
+    }
+  },
+  "ht-baskanlik-gecis-konseyi": {
+    "current": {
+      "src": "persons/ht-baskanlik-gecis-konseyi-current.jpg",
+      "title": "Presidential Standard of Haiti.svg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Presidential_Standard_of_Haiti.svg",
+      "credit": "File:Presidential Standard of Haiti (1964-1986).svg",
+      "license": "Public domain",
+      "year": 2019,
+      "date": "2019-09-26",
+      "targetYear": 2024
+    }
+  },
+  "hu-q124488292": {
+    "current": {
+      "src": "persons/hu-q124488292-current.jpg",
+      "title": "Péter Magyar at EC, May 2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C3%A9ter_Magyar_at_EC,_May_2026.jpg",
+      "credit": "https://audiovisual.ec.europa.eu/en/media/photo/P-069850",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-05-29",
+      "targetYear": 2026
+    }
+  },
+  "hu-andras-baka": {
+    "current": {
+      "src": "persons/hu-andras-baka-current.jpg",
+      "title": "54",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2026
+    }
+  },
+  "id-prabowo-subianto": {
+    "current": {
+      "src": "persons/id-prabowo-subianto-current.jpg",
+      "title": "Prabowo Subianto 2024 official portrait.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prabowo_Subianto_2024_official_portrait.jpg",
+      "credit": "https://drive.google.com/drive/folders/129OfYcB7t4mdOZWutA05Flkij718oIpV",
+      "license": "Public domain",
+      "year": 2024,
+      "date": "2024-10-20",
+      "targetYear": 2024
+    },
+    "atStart": {
+      "src": "persons/id-prabowo-subianto-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prime_Minister_of_Bharat_Shri_Narendra_Damodardas_Modi_with_President_of_Indonesia_Mr._Prabowo_Subianto_(cropped).jpg",
+      "credit": "This file or its source was published by Press Information Bureau on behalf of Prime Minister's Office, Government of India under the ID 170651 . ( direct link ) This tag does not indicate the copyright status of the att",
+      "license": "GODL-India",
+      "year": 2024,
+      "date": "2024-11-18",
+      "targetYear": 2024
+    }
+  },
+  "il-gadi-eyzenkot": {
+    "current": {
+      "src": "persons/il-gadi-eyzenkot-current.jpg",
+      "title": "Gadi Eisenkot 2 (cropped2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+      "credit": "דוברות גדי איזנקוט",
+      "license": "CC BY-SA 3.0",
+      "year": 2026,
+      "date": "2026-06-07",
+      "targetYear": 2026
+    }
+  },
+  "il-izak-hertzog": {
+    "current": {
+      "src": "persons/il-izak-hertzog-current.jpg",
+      "title": "Isaac Herzog, July 2021 (D1233-049).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isaac_Herzog,_July_2021_(D1233-049).JPG",
+      "credit": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office ( link ), under the digital ID D1233-049 . This tag does not indicate the copyright status of the attached work. A nor",
+      "license": "CC BY-SA 3.0",
+      "year": 2021,
+      "date": "Taken on 1",
+      "targetYear": 2021
+    },
+    "atStart": {
+      "src": "persons/il-izak-hertzog-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isaac_Herzog_in_Kiryat_Moriya,_November_2021_(GPODBG_2876).jpg",
+      "credit": "Image courtesy of the Spokesperson unit of the President of Israel To view all images uploaded courtesy of the Israeli President's Spokesperson Unit, see Category:Pictures provided by the Spokesperson Unit of the Preside",
+      "license": "CC BY-SA 3.0",
+      "year": 2021,
+      "date": "Taken on 2",
+      "targetYear": 2021
+    }
+  },
+  "in-narendra-modi": {
+    "current": {
+      "src": "persons/in-narendra-modi-current.jpg",
+      "title": "ba",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2014
+    },
+    "atStart": {
+      "src": "persons/in-narendra-modi-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shaik_Mydeen_With_Mr._Narendra_Modi.jpg",
+      "credit": "Own work",
+      "license": "CC BY-SA 3.0",
+      "year": 2012,
+      "date": "2012-03-04",
+      "targetYear": 2014
+    }
+  },
+  "iq-nizar-amidi": {
+    "current": {
+      "src": "persons/iq-nizar-amidi-current.jpg",
+      "title": "نزار آميدي 2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%86%D8%B2%D8%A7%D8%B1_%D8%A2%D9%85%D9%8A%D8%AF%D9%8A_2026.jpg",
+      "credit": "[1]",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-04-30",
+      "targetYear": 2026
+    }
+  },
+  "ir-mesud-pezeskiyan": {
+    "current": {
+      "src": "persons/ir-mesud-pezeskiyan-current.jpg",
+      "title": "47",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2024
+    }
+  },
+  "ir-mucteba-hamaney": {
+    "current": {
+      "src": "persons/ir-mucteba-hamaney-current.jpg",
+      "title": "c6",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2026
+    }
+  },
+  "is-halla-tomasdottir": {
+    "current": {
+      "src": "persons/is-halla-tomasdottir-current.jpg",
+      "title": "Halla Tómasdóttir at Arctic Circle 2024 cropped.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halla_T%C3%B3masd%C3%B3ttir_at_Arctic_Circle_2024_cropped.jpg",
+      "credit": "This is cropped version of File:Halla Tómasdóttir at Arctic Circle 2024.jpg .",
+      "license": "CC BY 2.0",
+      "year": 2024,
+      "date": "2024-10-19",
+      "targetYear": 2024
+    }
+  },
+  "it-q451791": {
+    "current": {
+      "src": "persons/it-q451791-current.jpg",
+      "title": "96",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "it-sergio-mattarella": {
+    "current": {
+      "src": "persons/it-sergio-mattarella-current.jpg",
+      "title": "a3",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2015
+    }
+  },
+  "jm-iii-charles": {
+    "current": {
+      "src": "persons/jm-iii-charles-current.jpg",
+      "title": "ac",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "jo-cafer-hasan": {
+    "current": {
+      "src": "persons/jo-cafer-hasan-current.jpg",
+      "title": "HE Jafar Hassan (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HE_Jafar_Hassan_(cropped).jpg",
+      "credit": "دائرة الاتصال في رئاسة الوزراء عبر VTRs ticket",
+      "license": "CC BY 4.0",
+      "year": 2024,
+      "date": "2024-09-22",
+      "targetYear": 2024
+    }
+  },
+  "jp-sanae-takaici": {
+    "current": {
+      "src": "persons/jp-sanae-takaici-current.jpg",
+      "title": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Sanae_Takaichi,_Prime_Minister_of_Japan_(HD).jpg",
+      "credit": "https://www.instagram.com/p/DRUKSDzjHrs/",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "2025",
+      "targetYear": 2025
+    }
+  },
+  "jp-naruhito": {
+    "current": {
+      "src": "persons/jp-naruhito-current.jpg",
+      "title": "ec",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2019
+    }
+  },
+  "kg-adilbek-kasimaliyev": {
+    "current": {
+      "src": "persons/kg-adilbek-kasimaliyev-current.jpg",
+      "title": "Adylbek Kasymaliev (2024-14-05).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adylbek_Kasymaliev_(2024-14-05).jpg",
+      "credit": "Рустам Минниханов принял участие во встрече вице-премьера Правительства РФ Марата Хуснуллина с Первым заместителем Председателя Кабмина Кыргызской Республики Адылбеком Касымалиевым",
+      "license": "CC BY 4.0",
+      "year": 2024,
+      "date": "2024-07-14",
+      "targetYear": 2024
+    }
+  },
+  "kg-sadir-caparov": {
+    "current": {
+      "src": "persons/kg-sadir-caparov-current.jpg",
+      "title": "Official Photo of the President of the Kyrgyz Republic H.E. Mr. Sadyr Zhaparov.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_Photo_of_the_President_of_the_Kyrgyz_Republic_H.E._Mr._Sadyr_Zhaparov.jpg",
+      "credit": "Ticket:2023112810010481",
+      "license": "CC BY-SA 4.0",
+      "year": 2021,
+      "date": "2021-03-31",
+      "targetYear": 2021
+    }
+  },
+  "kh-norodom-sihamoni": {
+    "current": {
+      "src": "persons/kh-norodom-sihamoni-current.jpg",
+      "title": "47",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2004
+    }
+  },
+  "ki-taneti-maamau": {
+    "current": {
+      "src": "persons/ki-taneti-maamau-current.jpg",
+      "title": "Taneti Maamau Feb 2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taneti_Maamau_Feb_2023.jpg",
+      "credit": "https://multimedia.dfat.gov.au/fotoweb/background-tasks/9e785900-b356-11ed-8994-000d3aca7bad/0/000110114.jpg",
+      "license": "CC BY 4.0",
+      "year": 2023,
+      "date": "2023-02-21",
+      "targetYear": 2020
+    }
+  },
+  "km-azali-assoumani": {
+    "current": {
+      "src": "persons/km-azali-assoumani-current.jpg",
+      "title": "Azali Assoumani in New York City on September 19, 2023 - 53199606411 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azali_Assoumani_in_New_York_City_on_September_19,_2023_-_53199606411_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/9364837@N06/53199606411/",
+      "license": "Public domain",
+      "year": 2023,
+      "date": "2023-09-19",
+      "targetYear": 2019
+    }
+  },
+  "kn-terrance-drew": {
+    "current": {
+      "src": "persons/kn-terrance-drew-current.jpg",
+      "title": "1e",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "kn-iii-charles": {
+    "current": {
+      "src": "persons/kn-iii-charles-current.jpg",
+      "title": "ac",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "kp-pak-thae-song": {
+    "current": {
+      "src": "persons/kp-pak-thae-song-current.jpg",
+      "title": "Pak Thae-song in Moscow (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pak_Thae-song_in_Moscow_(cropped).jpg",
+      "credit": "duma.gov.ru",
+      "license": "CC BY 4.0",
+      "year": 2019,
+      "date": "2019-10-22",
+      "targetYear": 2024
+    }
+  },
+  "kp-kim-jong-un": {
+    "current": {
+      "src": "persons/kp-kim-jong-un-current.jpg",
+      "title": "Kim Jong-un and Vladimir Putin (2023-09-13) 12 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped).jpg",
+      "credit": "КНДР поддерживает курс России на справедливое мироустройство ( HQ ); TASS Mediabank (ID 62123259)",
+      "license": "CC BY 4.0",
+      "year": 2023,
+      "date": "2023-09-15",
+      "targetYear": 2012
+    }
+  },
+  "kz-olcas-bektenov": {
+    "current": {
+      "src": "persons/kz-olcas-bektenov-current.jpg",
+      "title": "Olzhas Bektenov (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olzhas_Bektenov_(cropped).jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "date": "Taken on 1",
+      "targetYear": 2024
+    }
+  },
+  "kz-kasim-comert-tokayev": {
+    "current": {
+      "src": "persons/kz-kasim-comert-tokayev-current.jpg",
+      "title": "President Masato Kanda meets with Kazakhstan President Kassym-Jomart Tokayev (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Masato_Kanda_meets_with_Kazakhstan_President_Kassym-Jomart_Tokayev_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/adbpresidentkanda/55123713222/",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-03-02",
+      "targetYear": 2019
+    }
+  },
+  "la-thongloun-sisoulith": {
+    "current": {
+      "src": "persons/la-thongloun-sisoulith-current.jpg",
+      "title": "Thongloun Sisoulith (2023) (cropped 2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thongloun_Sisoulith_(2023)_(cropped_2).jpg",
+      "credit": "Japan-Laos Summit Meeting (The Prime Minister in Action) | Prime Minister's Office of Japan",
+      "license": "CC BY 4.0",
+      "year": 2023,
+      "date": "2023-05-25",
+      "targetYear": 2021
+    }
+  },
+  "lb-nevvaf-selam": {
+    "current": {
+      "src": "persons/lb-nevvaf-selam-current.jpg",
+      "title": "Nawaf Salam phoenicia (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nawaf_Salam_phoenicia_(cropped).jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC0",
+      "year": 2025,
+      "date": "2025-06-03",
+      "targetYear": 2025
+    }
+  },
+  "lc-iii-charles": {
+    "current": {
+      "src": "persons/lc-iii-charles-current.jpg",
+      "title": "ac",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "li-ii-hans-adam": {
+    "current": {
+      "src": "persons/li-ii-hans-adam-current.jpg",
+      "title": "Ιωάννης Αδάμ Β΄ του Λίχτενσταϊν.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%CE%99%CF%89%CE%AC%CE%BD%CE%BD%CE%B7%CF%82_%CE%91%CE%B4%CE%AC%CE%BC_%CE%92%CE%84_%CF%84%CE%BF%CF%85_%CE%9B%CE%AF%CF%87%CF%84%CE%B5%CE%BD%CF%83%CF%84%CE%B1%CF%8A%CE%BD.jpg",
+      "credit": "commons.wikimedia.org/wiki/File:GuentherZ 2013-04-09 0221 Staatsbesuch Fuerst Hans-Adam Liechtenstein%2BUHBP Heinz Fischer.jpg",
+      "license": "CC BY-SA 3.0",
+      "year": 2013,
+      "date": "2013-04-09",
+      "targetYear": 1989
+    }
+  },
+  "lk-harini-amarasuriya": {
+    "current": {
+      "src": "persons/lk-harini-amarasuriya-current.jpg",
+      "title": "b4",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2024
+    }
+  },
+  "lk-anura-kumara-dissanayake": {
+    "current": {
+      "src": "persons/lk-anura-kumara-dissanayake-current.jpg",
+      "title": "63",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2024
+    }
+  },
+  "lv-andris-kulbergs": {
+    "current": {
+      "src": "persons/lv-andris-kulbergs-current.jpg",
+      "title": "Andris Kulbergs 2026 (cropped).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andris_Kulbergs_2026_(cropped).png",
+      "credit": "https://www.flickr.com/photos/saeima/55298622193/",
+      "license": "CC BY-SA 4.0",
+      "year": 2026,
+      "date": "2026-05-28",
+      "targetYear": 2026
+    }
+  },
+  "lv-edgars-rinkevics": {
+    "current": {
+      "src": "persons/lv-edgars-rinkevics-current.jpg",
+      "title": "Edgars Rinkēvičs as president-elect, 2023-05-31 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edgars_Rink%C4%93vi%C4%8Ds_as_president-elect,_2023-05-31_(cropped).jpg",
+      "credit": "Valsts prezidenta vēlēšanas",
+      "license": "CC BY-SA 2.0",
+      "year": 2023,
+      "date": "2023-05-31",
+      "targetYear": 2023
+    }
+  },
+  "ly-abdulhamid-dibeybe": {
+    "current": {
+      "src": "persons/ly-abdulhamid-dibeybe-current.jpg",
+      "title": "Visit of Abdul Hamid Dbeibah, Prime Minister of the Government of National Unity of Libya, to the European Commission 04 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visit_of_Abdul_Hamid_Dbeibah,_Prime_Minister_of_the_Government_of_National_Unity_of_Libya,_to_the_European_Commission_04_(cropped).jpg",
+      "credit": "EC Audiovisual Service",
+      "license": "CC BY 4.0",
+      "year": 2024,
+      "date": "15 May 202",
+      "targetYear": 2021
+    }
+  },
+  "ma-fatima-zahra-el-mansuri": {
+    "current": {
+      "src": "persons/ma-fatima-zahra-el-mansuri-current.jpg",
+      "title": "ef",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2026
+    }
+  },
+  "ma-vi-muhammed": {
+    "current": {
+      "src": "persons/ma-vi-muhammed-current.jpg",
+      "title": "7c",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 1999
+    }
+  },
+  "mc-ii-albert": {
+    "current": {
+      "src": "persons/mc-ii-albert-current.jpg",
+      "title": "Albert II - 08.06.2025 - Encontro com Sua Alteza o Príncipe de Mônaco, Alberto II (54574973880).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albert_II_-_08.06.2025_-_Encontro_com_Sua_Alteza_o_Pr%C3%ADncipe_de_M%C3%B4naco,_Alberto_II_(54574973880).jpg",
+      "credit": "08.06.2025 - Encontro com Sua Alteza o Príncipe de Mônaco, Alberto II",
+      "license": "CC BY-SA 2.0",
+      "year": 2025,
+      "date": "2025-06-08",
+      "targetYear": 2005
+    }
+  },
+  "md-vasile-tofan": {
+    "current": {
+      "src": "persons/md-vasile-tofan-current.jpg",
+      "title": "22",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2026
+    }
+  },
+  "md-maia-sandu": {
+    "current": {
+      "src": "persons/md-maia-sandu-current.jpg",
+      "title": "Maia Sandu, September 2025 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maia_Sandu,_September_2025_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/36612355@N08/54781561991/",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "2025-09-09",
+      "targetYear": 2020
+    }
+  },
+  "me-miloyko-spayic": {
+    "current": {
+      "src": "persons/me-miloyko-spayic-current.jpg",
+      "title": "Milojko Spajić at EU-Montenegro Intergovernmental Conference European Council on 26 June 2024 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Milojko_Spaji%C4%87_at_EU-Montenegro_Intergovernmental_Conference_European_Council_on_26_June_2024_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/199745783@N03/53817816789/",
+      "license": "CC BY 2.0",
+      "year": 2024,
+      "date": "2024-06-26",
+      "targetYear": 2023
+    }
+  },
+  "me-yakov-milatovic": {
+    "current": {
+      "src": "persons/me-yakov-milatovic-current.jpg",
+      "title": "a8",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2023
+    }
+  },
+  "mg-mamitiana-rajaonarison": {
+    "current": {
+      "src": "persons/mg-mamitiana-rajaonarison-current.jpg",
+      "title": "26",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2026
+    }
+  },
+  "mh-hilda-heine": {
+    "current": {
+      "src": "persons/mh-hilda-heine-current.jpg",
+      "title": "President of the Marshall Islands Hilda Cathy Heine.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_of_the_Marshall_Islands_Hilda_Cathy_Heine.jpg",
+      "credit": "https://rmigov.com/wp-content/uploads/2024/03/President-Heine-Official-Photo-1.jpg",
+      "license": "Public domain",
+      "year": 2024,
+      "date": "2024-01-17",
+      "targetYear": 2024
+    }
+  },
+  "mm-min-aung-hlaing": {
+    "current": {
+      "src": "persons/mm-min-aung-hlaing-current.jpg",
+      "title": "Min Aung Hlaing at the Kremlin on March 4, 2025 (cropped)(b).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Min_Aung_Hlaing_at_the_Kremlin_on_March_4,_2025_(cropped)(b).jpg",
+      "credit": "http://www.council.gov.ru/events/multimedia/photo/338474/",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "2025-03-04",
+      "targetYear": 2024
+    }
+  },
+  "mn-ukhnaagiin-khurelsukh": {
+    "current": {
+      "src": "persons/mn-ukhnaagiin-khurelsukh-current.jpg",
+      "title": "Ukhnaagiin Khürelsükh (Khürelsükh Ukhnaa) (Ухнаагийн Хүрэлсүх), President of Mongolia on 26 April 2024 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ukhnaagiin_Kh%C3%BCrels%C3%BCkh_(Kh%C3%BCrels%C3%BCkh_Ukhnaa)_(%D0%A3%D1%85%D0%BD%D0%B0%D0%B0%D0%B3%D0%B8%D0%B9%D0%BD_%D0%A5%D2%AF%D1%80%D1%8D%D0%BB%D1%81%D2%AF%D1%85),_President_of_Mongolia_on_26_April_2024_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/192333790@N05/53679750219/",
+      "license": "CC BY 2.0",
+      "year": 2024,
+      "date": "2024-04-26",
+      "targetYear": 2021
+    }
+  },
+  "mr-muhammed-veled-gazvani": {
+    "current": {
+      "src": "persons/mr-muhammed-veled-gazvani-current.jpg",
+      "title": "Mohamed Ould Ghazouani 2025.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohamed_Ould_Ghazouani_2025.png",
+      "credit": "https://www.flickr.com/photos/202101414@N05/54643410802/",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "9 July 202",
+      "targetYear": 2019
+    }
+  },
+  "mu-pravind-jugnauth": {
+    "current": {
+      "src": "persons/mu-pravind-jugnauth-current.jpg",
+      "title": "Pravind Jugnauth.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pravind_Jugnauth.jpg",
+      "credit": "File:Pravind Kumar Jugnauth.jpg",
+      "license": "Public domain",
+      "year": 2011,
+      "date": "2011-07-13",
+      "targetYear": 2019
+    }
+  },
+  "mu-dharam-gokhool": {
+    "current": {
+      "src": "persons/mu-dharam-gokhool-current.jpg",
+      "title": "04",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2024
+    }
+  },
+  "mv-muhammed-muizzu": {
+    "current": {
+      "src": "persons/mv-muhammed-muizzu-current.jpg",
+      "title": "Dr Muizzu in December 2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dr_Muizzu_in_December_2023.jpg",
+      "credit": "Official portrait at The President's Office",
+      "license": "CC BY 4.0",
+      "year": 2024,
+      "date": "2024-01-03",
+      "targetYear": 2023
+    }
+  },
+  "mw-lazarus-chakwera": {
+    "current": {
+      "src": "persons/mw-lazarus-chakwera-current.jpg",
+      "title": "Lazarus Chakwera 2017.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lazarus_Chakwera_2017.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2017,
+      "date": "2017-04-18",
+      "targetYear": 2010
+    }
+  },
+  "mx-q5771800": {
+    "current": {
+      "src": "persons/mx-q5771800-current.jpg",
+      "title": "Claudia Sheinbaum en su conferencia matutina (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_en_su_conferencia_matutina_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/eneas/54070528525/",
+      "license": "CC BY 2.0",
+      "year": 2024,
+      "date": "2024-10-15",
+      "targetYear": 2024
+    }
+  },
+  "my-ibrahim-iskender": {
+    "current": {
+      "src": "persons/my-ibrahim-iskender-current.jpg",
+      "title": "Sultan Ibrahim Ismail (48400998097) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sultan_Ibrahim_Ismail_(48400998097)_(cropped).jpg",
+      "credit": "Ambassador Kamala Lakhdhir visit Johor",
+      "license": "Public domain",
+      "year": 2019,
+      "date": "2019-07-27",
+      "targetYear": 2010
+    }
+  },
+  "na-elijah-ngurare": {
+    "current": {
+      "src": "persons/na-elijah-ngurare-current.jpg",
+      "title": "d6",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2025
+    }
+  },
+  "ng-bola-tinubu": {
+    "current": {
+      "src": "persons/ng-bola-tinubu-current.jpg",
+      "title": "Bola Tinubu portrait.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "date": "2023-05-29",
+      "targetYear": 2023
+    }
+  },
+  "ni-daniel-ortega": {
+    "current": {
+      "src": "persons/ni-daniel-ortega-current.jpg",
+      "title": "2d",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2025
+    }
+  },
+  "no-jonas-gahr-st-re": {
+    "current": {
+      "src": "persons/no-jonas-gahr-st-re-current.jpg",
+      "title": "Jonas Gahr Støre under åpningen av det nye regjeringskvartalet 130426 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jonas_Gahr_St%C3%B8re_under_%C3%A5pningen_av_det_nye_regjeringskvartalet_130426_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/statsministerenskontor/55205561919/in/album-72177720333087689",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-04-13",
+      "targetYear": 2021
+    }
+  },
+  "np-ram-chandra-poudel": {
+    "current": {
+      "src": "persons/np-ram-chandra-poudel-current.jpg",
+      "title": "8c",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2023
+    }
+  },
+  "nz-christopher-luxon": {
+    "current": {
+      "src": "persons/nz-christopher-luxon-current.jpg",
+      "title": "ed",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2023
+    }
+  },
+  "nz-iii-charles": {
+    "current": {
+      "src": "persons/nz-iii-charles-current.jpg",
+      "title": "ac",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "pe-keiko-fujimori": {
+    "current": {
+      "src": "persons/pe-keiko-fujimori-current.jpg",
+      "title": "260406-MITIN-KEIKO-PIURA-064 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:260406-MITIN-KEIKO-PIURA-064_(cropped).jpg",
+      "credit": "File:260406-MITIN-KEIKO-PIURA-064.jpg",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "5 April 20",
+      "targetYear": 2026
+    }
+  },
+  "pg-james-marape": {
+    "current": {
+      "src": "persons/pg-james-marape-current.jpg",
+      "title": "Papua New Guinea Prime Minister James Marape in Port Moresby, Papua New Guinea on July 27, 2023 - 230727-D-TT977-0140 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papua_New_Guinea_Prime_Minister_James_Marape_in_Port_Moresby,_Papua_New_Guinea_on_July_27,_2023_-_230727-D-TT977-0140_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/68842444@N03/53073814062/",
+      "license": "CC BY 2.0",
+      "year": 2023,
+      "date": "2023-07-27",
+      "targetYear": 2019
+    }
+  },
+  "pg-iii-charles": {
+    "current": {
+      "src": "persons/pg-iii-charles-current.jpg",
+      "title": "ac",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "ph-bongbong-marcos": {
+    "current": {
+      "src": "persons/ph-bongbong-marcos-current.jpg",
+      "title": "Portrait of President Ferdinand R. Marcos, Jr (cropped) (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_President_Ferdinand_R._Marcos,_Jr_(cropped)_(2).jpg",
+      "credit": "Bu dosya başka bir dosyadan çıkarıldı",
+      "license": "Public domain",
+      "year": 2023,
+      "date": "2023-07-24",
+      "targetYear": 2022
+    }
+  },
+  "pk-sahbaz-serif": {
+    "current": {
+      "src": "persons/pk-sahbaz-serif-current.jpg",
+      "title": "3c",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2018
+    }
+  },
+  "pk-asif-ali-zerdari": {
+    "current": {
+      "src": "persons/pk-asif-ali-zerdari-current.jpg",
+      "title": "50",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2024
+    }
+  },
+  "pl-donald-tusk": {
+    "current": {
+      "src": "persons/pl-donald-tusk-current.jpg",
+      "title": "Donald Tusk 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Donald_Tusk_2025.jpg",
+      "credit": "https://www.gov.pl/web/primeminister/european-union-stands-firm-for-ukraine",
+      "license": "CC BY 3.0 pl",
+      "year": 2025,
+      "date": "2025-02-25",
+      "targetYear": 2023
+    }
+  },
+  "pt-luis-montenegro": {
+    "current": {
+      "src": "persons/pt-luis-montenegro-current.jpg",
+      "title": "Luis Montenegro at EPP Summit, 21 March, Brussels.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luis_Montenegro_at_EPP_Summit,_21_March,_Brussels.jpg",
+      "credit": "EPP Summit, 21 March, Brussels",
+      "license": "CC BY 2.0",
+      "year": 2024,
+      "date": "2024-03-21",
+      "targetYear": 2024
+    }
+  },
+  "pt-antonio-jose-seguro": {
+    "current": {
+      "src": "persons/pt-antonio-jose-seguro-current.jpg",
+      "title": "53",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2026
+    }
+  },
+  "py-pedro-alliana": {
+    "current": {
+      "src": "persons/py-pedro-alliana-current.jpg",
+      "title": "b7",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2023
+    }
+  },
+  "qa-muhammed-bin-abdurrahman-es-sani": {
+    "current": {
+      "src": "persons/qa-muhammed-bin-abdurrahman-es-sani-current.jpg",
+      "title": "Mohammed bin Abdulrahman Al-Thani of Qatar on 25 January 2024 - 2 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohammed_bin_Abdulrahman_Al-Thani_of_Qatar_on_25_January_2024_-_2_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/192333790@N05/53487635765/",
+      "license": "CC BY 2.0",
+      "year": 2024,
+      "date": "2024-01-25",
+      "targetYear": 2023
+    }
+  },
+  "qa-temim-bin-hamed-es-sani": {
+    "current": {
+      "src": "persons/qa-temim-bin-hamed-es-sani-current.jpg",
+      "title": "Emir of Qatar, Feb. 19, 2025 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emir_of_Qatar,_Feb._19,_2025_(cropped).jpg",
+      "credit": "https://khl.ink/f/59382",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "2025-02-19",
+      "targetYear": 2013
+    }
+  },
+  "ro-nicusor-dan": {
+    "current": {
+      "src": "persons/ro-nicusor-dan-current.jpg",
+      "title": "b8",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2025
+    }
+  },
+  "rs-ana-brnabic": {
+    "current": {
+      "src": "persons/rs-ana-brnabic-current.jpg",
+      "title": "a8",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2024
+    }
+  },
+  "ru-mihail-misustin": {
+    "current": {
+      "src": "persons/ru-mihail-misustin-current.jpg",
+      "title": "Mikhail Mishustin (2026-02-25).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mikhail_Mishustin_(2026-02-25).jpg",
+      "credit": "duma.gov.ru",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-02-25",
+      "targetYear": 2020
+    }
+  },
+  "rw-paul-kagame": {
+    "current": {
+      "src": "persons/rw-paul-kagame-current.jpg",
+      "title": "Paul Kagame 2024 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paul_Kagame_2024_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/42130586@N02/54037416823/",
+      "license": "CC BY-SA 2.0",
+      "year": 2024,
+      "date": "2024-10-02",
+      "targetYear": 2000
+    }
+  },
+  "sa-salman-bin-abdulaziz-el-suud": {
+    "current": {
+      "src": "persons/sa-salman-bin-abdulaziz-el-suud-current.jpg",
+      "title": "03",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2015
+    }
+  },
+  "sb-iii-charles": {
+    "current": {
+      "src": "persons/sb-iii-charles-current.jpg",
+      "title": "ac",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "sd-abdullah-hamduk": {
+    "current": {
+      "src": "persons/sd-abdullah-hamduk-current.jpg",
+      "title": "Mark Green and Abdalla Hamdok at USAID HQ (2) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mark_Green_and_Abdalla_Hamdok_at_USAID_HQ_(2)_(cropped).jpg",
+      "credit": "https://twitter.com/USAIDMarkGreen/status/1202314511425921029",
+      "license": "Public domain",
+      "year": 2019,
+      "date": "2019-12-05",
+      "targetYear": 2019
+    }
+  },
+  "sd-abdulfettah-burhan": {
+    "current": {
+      "src": "persons/sd-abdulfettah-burhan-current.jpg",
+      "title": "37",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2021
+    }
+  },
+  "se-xvi-carl-gustaf": {
+    "current": {
+      "src": "persons/se-xvi-carl-gustaf-current.jpg",
+      "title": "42",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 1973
+    }
+  },
+  "sg-lawrence-wong": {
+    "current": {
+      "src": "persons/sg-lawrence-wong-current.jpg",
+      "title": "Prime Minister of Singapore Lawrence Wong 250530-D-PM193-4275 (2025).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prime_Minister_of_Singapore_Lawrence_Wong_250530-D-PM193-4275_(2025).jpg",
+      "credit": "https://www.flickr.com/photos/68842444@N03/54555581318/",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "30 May 202",
+      "targetYear": 2024
+    }
+  },
+  "sg-tharman-shanmugaratnam": {
+    "current": {
+      "src": "persons/sg-tharman-shanmugaratnam-current.jpg",
+      "title": "Tharman Shanmugaratnam Official photo 2023.tif",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tharman_Shanmugaratnam_Official_photo_2023.tif",
+      "credit": "Ministry of Communications and Information (MCI)",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "date": "2023-09-19",
+      "targetYear": 2023
+    }
+  },
+  "si-janez-jansa": {
+    "current": {
+      "src": "persons/si-janez-jansa-current.jpg",
+      "title": "Janez Janša official portrait 2026 (cropped 2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Janez_Jan%C5%A1a_official_portrait_2026_(cropped_2).jpg",
+      "credit": "https://www.flickr.com/photos/vladars/55344771748/",
+      "license": "Public domain",
+      "year": 2026,
+      "date": "2026-06-19",
+      "targetYear": 2026
+    }
+  },
+  "si-natasa-pirc-musar": {
+    "current": {
+      "src": "persons/si-natasa-pirc-musar-current.jpg",
+      "title": "97",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "sl-david-sengeh": {
+    "current": {
+      "src": "persons/sl-david-sengeh-current.jpg",
+      "title": "David Moinina Sengeh in Boston in 2013 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_Moinina_Sengeh_in_Boston_in_2013_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/joi/8479005485/",
+      "license": "CC BY 2.0",
+      "year": 2013,
+      "date": "2013-02-15",
+      "targetYear": 2023
+    }
+  },
+  "so-hamza-abdi-barre": {
+    "current": {
+      "src": "persons/so-hamza-abdi-barre-current.jpg",
+      "title": "HassanBarre.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HassanBarre.jpg",
+      "credit": "Facebook",
+      "license": "Public domain",
+      "year": 2022,
+      "date": "2022-06-15",
+      "targetYear": 2022
+    }
+  },
+  "so-hasan-seyh-mahmud": {
+    "current": {
+      "src": "persons/so-hasan-seyh-mahmud-current.jpg",
+      "title": "His Excellency President Hassan Sheikh Mohamud (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:His_Excellency_President_Hassan_Sheikh_Mohamud_(cropped).jpg",
+      "credit": "https://villasomalia.gov.so/en/the-presidency/the-president/",
+      "license": "Public domain",
+      "year": 2022,
+      "date": "2022-05-23",
+      "targetYear": 2022
+    }
+  },
+  "sr-jennifer-geerlings-simons": {
+    "current": {
+      "src": "persons/sr-jennifer-geerlings-simons-current.jpg",
+      "title": "Jennifer Simons in 2015.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jennifer_Simons_in_2015.jpg",
+      "credit": "Bu dosya başka bir dosyadan çıkarıldı",
+      "license": "CC BY 2.0",
+      "year": 2015,
+      "date": "2015-04-10",
+      "targetYear": 2025
+    }
+  },
+  "st-carlos-vila-nova": {
+    "current": {
+      "src": "persons/st-carlos-vila-nova-current.jpg",
+      "title": "WSIS FORUM 2015 Day 2 - Carlos Vila Nova (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WSIS_FORUM_2015_Day_2_-_Carlos_Vila_Nova_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/itupictures/18152227975/",
+      "license": "CC BY 2.0",
+      "year": 2015,
+      "date": "2015-05-26",
+      "targetYear": 2021
+    }
+  },
+  "sv-nayib-bukele": {
+    "current": {
+      "src": "persons/sv-nayib-bukele-current.jpg",
+      "title": "Presidente Nayib Bukele (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Presidente_Nayib_Bukele_(cropped).jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2019,
+      "date": "2019-06-03",
+      "targetYear": 2019
+    }
+  },
+  "sy-ahmed-sara": {
+    "current": {
+      "src": "persons/sy-ahmed-sara-current.jpg",
+      "title": "0a",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2025
+    }
+  },
+  "td-idris-debi": {
+    "current": {
+      "src": "persons/td-idris-debi-current.jpg",
+      "title": "cf",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2018
+    }
+  },
+  "tg-jean-lucien-savi-de-tove": {
+    "current": {
+      "src": "persons/tg-jean-lucien-savi-de-tove-current.jpg",
+      "title": "b8",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2025
+    }
+  },
+  "th-phumtham-wechayachai": {
+    "current": {
+      "src": "persons/th-phumtham-wechayachai-current.jpg",
+      "title": "Phumtham Wechayachai 30 May 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phumtham_Wechayachai_30_May_2025.jpg",
+      "credit": "https://www.flickr.com/photos/68842444@N03/54555581188/",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-05-30",
+      "targetYear": 2025
+    }
+  },
+  "th-vajiralongkorn": {
+    "current": {
+      "src": "persons/th-vajiralongkorn-current.jpg",
+      "title": "King Rama X official (crop).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Rama_X_official_(crop).png",
+      "credit": "https://oer.learn.in.th/search_detail/result/49360",
+      "license": "CC BY 3.0 th",
+      "year": 2017,
+      "date": "2017",
+      "targetYear": 2016
+    }
+  },
+  "tj-kahir-resulzade": {
+    "current": {
+      "src": "persons/tj-kahir-resulzade-current.jpg",
+      "title": "f5",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2013
+    }
+  },
+  "tl-xanana-gusmao": {
+    "current": {
+      "src": "persons/tl-xanana-gusmao-current.jpg",
+      "title": "ab",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2023
+    }
+  },
+  "tn-sara-zafarani": {
+    "current": {
+      "src": "persons/tn-sara-zafarani-current.jpg",
+      "title": "24",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2025
+    }
+  },
+  "tn-kays-said": {
+    "current": {
+      "src": "persons/tn-kays-said-current.jpg",
+      "title": "President Kais Saïed cropped.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Kais_Sa%C3%AFed_cropped.jpg",
+      "credit": "Bu dosya başka bir dosyadan çıkarıldı",
+      "license": "CC BY-SA 4.0",
+      "year": 2019,
+      "date": "2019-12-18",
+      "targetYear": 2019
+    }
+  },
+  "to-fatafehi-fakafanua": {
+    "current": {
+      "src": "persons/to-fatafehi-fakafanua-current.jpg",
+      "title": "Fatafehi Fakafānua January 2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fatafehi_Fakaf%C4%81nua_January_2026.jpg",
+      "credit": "https://multimedia.dfat.gov.au/fotoweb/archives/5019-PUBLIC-Library/PublicAssets/MasterArchive/000214072.jpg",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-01-27",
+      "targetYear": 2025
+    }
+  },
+  "to-vi-tupou": {
+    "current": {
+      "src": "persons/to-vi-tupou-current.jpg",
+      "title": "Tupou VI 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tupou_VI_2025.jpg",
+      "credit": "https://gg.govt.nz/image-galleries/10825/media?page=1",
+      "license": "CC0",
+      "year": 2025,
+      "date": "2025-11-06",
+      "targetYear": 2012
+    }
+  },
+  "tt-kamla-persad-bissessar": {
+    "current": {
+      "src": "persons/tt-kamla-persad-bissessar-current.jpg",
+      "title": "Kamla Persad-Bissesar 2013.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamla_Persad-Bissesar_2013.jpg",
+      "credit": "https://www.flickr.com/photos/controlarms/9936466353/",
+      "license": "CC BY 2.0",
+      "year": 2013,
+      "date": "2013-09-25",
+      "targetYear": 2025
+    }
+  },
+  "tt-christine-kangaloo": {
+    "current": {
+      "src": "persons/tt-christine-kangaloo-current.jpg",
+      "title": "The Hon Christine Kangaloo.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hon_Christine_Kangaloo.jpg",
+      "credit": "https://www.flickr.com/photos/trinidad_and_tobago_news/3349261767/",
+      "license": "CC BY 2.0",
+      "year": 2008,
+      "date": "2008-01-18",
+      "targetYear": 2023
+    }
+  },
+  "tv-feleti-teo": {
+    "current": {
+      "src": "persons/tv-feleti-teo-current.jpg",
+      "title": "Feleti Teo 2016 taken in Nadi, Fiji at the annual meeting of the Western and Central Pacific Fisheries Commission.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feleti_Teo_2016_taken_in_Nadi,_Fiji_at_the_annual_meeting_of_the_Western_and_Central_Pacific_Fisheries_Commission.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2016,
+      "date": "2016-12-08",
+      "targetYear": 2024
+    }
+  },
+  "tv-iii-charles": {
+    "current": {
+      "src": "persons/tv-iii-charles-current.jpg",
+      "title": "ac",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "tz-samia-suluhu": {
+    "current": {
+      "src": "persons/tz-samia-suluhu-current.jpg",
+      "title": "51",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2021
+    }
+  },
+  "ua-serhiy-koretski": {
+    "current": {
+      "src": "persons/ua-serhiy-koretski-current.jpg",
+      "title": "e3",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2026
+    }
+  },
+  "ua-volodimir-zelenski": {
+    "current": {
+      "src": "persons/ua-volodimir-zelenski-current.jpg",
+      "title": "41",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2019
+    }
+  },
+  "uy-yamandu-orsi": {
+    "current": {
+      "src": "persons/uy-yamandu-orsi-current.jpg",
+      "title": "Yamandú Orsi 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yamand%C3%BA_Orsi_2025.jpg",
+      "credit": "https://www.flickr.com/photos/197399771@N06/54440500237/",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-04-09",
+      "targetYear": 2025
+    }
+  },
+  "uz-sevket-mirziyoyev": {
+    "current": {
+      "src": "persons/uz-sevket-mirziyoyev-current.jpg",
+      "title": "cd",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2016
+    }
+  },
+  "va-raffaella-petrini": {
+    "current": {
+      "src": "persons/va-raffaella-petrini-current.jpg",
+      "title": "Secretary general Raffaella Petrini delivers remarks at Independence Day 2023 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary_general_Raffaella_Petrini_delivers_remarks_at_Independence_Day_2023_(cropped).jpg",
+      "credit": "https://va.usembassy.gov/remarks-by-ambassador-donnelly-at-the-independence-day-2023/ (immediate: https://va.usembassy.gov/wp-content/uploads/sites/9/2023/06/IMG_0737.jpg )",
+      "license": "Public domain",
+      "year": 2023,
+      "date": "2023-06-23",
+      "targetYear": 2025
+    }
+  },
+  "va-xiv-leo": {
+    "current": {
+      "src": "persons/va-xiv-leo-current.jpg",
+      "title": "Pope Leo XIV 3 (3x4 cropped).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_3_(3x4_cropped).png",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "date": "2025-05-12",
+      "targetYear": 2025
+    }
+  },
+  "vc-iii-charles": {
+    "current": {
+      "src": "persons/vc-iii-charles-current.jpg",
+      "title": "ac",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2022
+    }
+  },
+  "ve-delcy-rodriguez": {
+    "current": {
+      "src": "persons/ve-delcy-rodriguez-current.jpg",
+      "title": "Delcy Rodríguez - 02 (19-01-2026) (cropped 2) (b).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delcy_Rodr%C3%ADguez_-_02_(19-01-2026)_(cropped_2)_(b).jpg",
+      "credit": "https://prensapresidencialvenezuela.gob.ve/index.php/2026/01/19/reunion-de-trabajo-del-motor-industrias-basicas-y-mineria-lidera-la-presidenta-e-delcy-rodriguez-en-el-palacio-de-miraflores/",
+      "license": "Public domain",
+      "year": 2026,
+      "date": "2026-01-19",
+      "targetYear": 2018
+    }
+  },
+  "vn-pham-minh-chinh": {
+    "current": {
+      "src": "persons/vn-pham-minh-chinh-current.jpg",
+      "title": "Phạm Minh Chính at the 49th G7 summit.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ph%E1%BA%A1m_Minh_Ch%C3%ADnh_at_the_49th_G7_summit.jpg",
+      "credit": "21.05.2023 - Encontro com o Primeiro-Ministro da República Socialista do Vietnã, Pham Minh Chinh",
+      "license": "CC BY 2.0",
+      "year": 2023,
+      "date": "2023-05-21",
+      "targetYear": 2021
+    }
+  },
+  "ws-naomi-mata-afa": {
+    "current": {
+      "src": "persons/ws-naomi-mata-afa-current.jpg",
+      "title": "Fiamē Naomi Mataʻafa in 2024 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fiam%C4%93_Naomi_Mata%CA%BBafa_in_2024_(cropped).jpg",
+      "credit": "Prime Minister Keir Starmer attends CHOGM Summit in Samoa -Day 2",
+      "license": "CC BY 2.0",
+      "year": 2024,
+      "date": "2024-10-24",
+      "targetYear": 2021
+    }
+  },
+  "ws-ii-va-aletoa-sualauvi": {
+    "current": {
+      "src": "persons/ws-ii-va-aletoa-sualauvi-current.jpg",
+      "title": "2019 03 29 MT 0177 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_03_29_MT_0177_(cropped).jpg",
+      "credit": "File:2019_03_29_MT_0177.jpg",
+      "license": "CC BY 4.0",
+      "year": 2019,
+      "date": "2019-03-29",
+      "targetYear": 2017
+    }
+  },
+  "za-cyril-ramaphosa": {
+    "current": {
+      "src": "persons/za-cyril-ramaphosa-current.jpg",
+      "title": "Cyril Ramaphosa in 2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyril_Ramaphosa_in_2026.jpg",
+      "credit": "09.03.2026 - Chegada do Presidente da República da África do Sul ao Palácio do Planalto",
+      "license": "CC BY-SA 4.0",
+      "year": 2026,
+      "date": "2026-01-09",
+      "targetYear": 2018
+    }
+  },
+  "tr-mansur-yavas": {
+    "current": {
+      "src": "persons/tr-mansur-yavas-current.jpg",
+      "title": "5b",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2019
+    }
+  },
+  "tr-ekrem-imamoglu": {
+    "current": {
+      "src": "persons/tr-ekrem-imamoglu-current.jpg",
+      "title": "f1",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2019
+    }
+  },
+  "us-james-david-vance": {
+    "current": {
+      "src": "persons/us-james-david-vance-current.jpg",
+      "title": "March 2026 Official Vice Presidential Portrait of JD Vance.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg",
+      "credit": "The White House ( direct download )",
+      "license": "Public domain",
+      "year": 2026,
+      "date": "2026-03-25",
+      "targetYear": 2025
+    }
+  },
+  "us-muriel-bowser": {
+    "current": {
+      "src": "persons/us-muriel-bowser-current.jpg",
+      "title": "Mayor Bowser Headshot hi (cropped) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mayor_Bowser_Headshot_hi_(cropped)_(cropped).jpg",
+      "credit": "https://mayor.dc.gov/biography/muriel-bowser",
+      "license": "Public domain",
+      "year": 2024,
+      "date": "2024-11-05",
+      "targetYear": 2015
+    }
+  },
+  "us-zohran-mamdani": {
+    "current": {
+      "src": "persons/us-zohran-mamdani-current.jpg",
+      "title": "Zohran Mamdani 05.25.25 (b) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_05.25.25_(b)_(cropped).jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "date": "2025-05-25",
+      "targetYear": 2026
+    }
+  },
+  "cn-han-zheng": {
+    "current": {
+      "src": "persons/cn-han-zheng-current.jpg",
+      "title": "95",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2023
+    }
+  },
+  "de-kai-wegner": {
+    "current": {
+      "src": "persons/de-kai-wegner-current.jpg",
+      "title": "2025-12-18 Sitzung des Abgeordnetenhauses von Berlin by Sandro Halank–056.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-12-18_Sitzung_des_Abgeordnetenhauses_von_Berlin_by_Sandro_Halank%E2%80%93056.jpg",
+      "credit": "Self-photographed",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "date": "2025-12-18",
+      "targetYear": 2023
+    }
+  },
+  "gb-sadiq-khan": {
+    "current": {
+      "src": "persons/gb-sadiq-khan-current.jpg",
+      "title": "Sadiq Khan filming - 10yrsMOLfilming 0082PressMedia (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sadiq_Khan_filming_-_10yrsMOLfilming_0082PressMedia_(cropped).jpg",
+      "credit": "https://images.london.gov.uk/share/1F2F4D6A-2D3A-4A85-9C754A624234B4E9/",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-03-23",
+      "targetYear": 2016
+    }
+  },
+  "es-jose-luis-martinez-almeida": {
+    "current": {
+      "src": "persons/es-jose-luis-martinez-almeida-current.jpg",
+      "title": "(José Luis Martínez-Almeida). Pablo Casado asiste a la tradicional cena de Navidad del PP de Madrid. (45487287025). Diciembre de 2018 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(Jos%C3%A9_Luis_Mart%C3%ADnez-Almeida)._Pablo_Casado_asiste_a_la_tradicional_cena_de_Navidad_del_PP_de_Madrid._(45487287025)._Diciembre_de_2018_(cropped).jpg",
+      "credit": "Pablo Casado asiste a la tradicional cena de Navidad del PP de Madrid.",
+      "license": "CC BY 2.0",
+      "year": 2018,
+      "date": "2018-12-20",
+      "targetYear": 2019
+    }
+  },
+  "ru-sergey-sobyanin": {
+    "current": {
+      "src": "persons/ru-sergey-sobyanin-current.jpg",
+      "title": "Sergey Sobyanin 2018 official portrait.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sergey_Sobyanin_2018_official_portrait.jpg",
+      "credit": "https://www.mos.ru/mayor/biography/",
+      "license": "CC BY 4.0",
+      "year": 2018,
+      "date": "2018",
+      "targetYear": 2010
+    }
+  },
+  "br-geraldo-alckmin": {
+    "current": {
+      "src": "persons/br-geraldo-alckmin-current.jpg",
+      "title": "08.08.2026 - FOTOS OFICIAIS - 55450293534.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:08.08.2026_-_FOTOS_OFICIAIS_-_55450293534.jpg",
+      "credit": "https://www.flickr.com/photos/157736962@N05/55450293534/",
+      "license": "CC BY-SA 4.0",
+      "year": 2026,
+      "date": "Taken on 2",
+      "targetYear": 2023
+    },
+    "atStart": {
+      "src": "persons/br-geraldo-alckmin-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alckmin_e_Carlos_Siqueira_no_PSB_em_2022_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/partidosocialistabrasileiro/51958676613/",
+      "license": "CC BY 2.0",
+      "year": 2022,
+      "date": "2022-03-23",
+      "targetYear": 2023
+    }
+  },
+  "mx-clara-brugada": {
+    "current": {
+      "src": "persons/mx-clara-brugada-current.jpg",
+      "title": "Clara Marina Brugada Molina (cropped) 2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clara_Marina_Brugada_Molina_(cropped)_2.jpg",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "date": "2023-09-19",
+      "targetYear": 2024
+    }
+  },
+  "ca-mark-sutcliffe": {
+    "current": {
+      "src": "persons/ca-mark-sutcliffe-current.jpg",
+      "title": "Mark Sutcliffe (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mark_Sutcliffe_(cropped).jpg",
+      "credit": "Published with author's permission",
+      "license": "CC BY-SA 4.0",
+      "year": 2022,
+      "date": "2022-06-29",
+      "targetYear": 2022
+    }
+  },
+  "au-andrew-barr": {
+    "current": {
+      "src": "persons/au-andrew-barr-current.jpg",
+      "title": "Andrew Barr June 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrew_Barr_June_2025.jpg",
+      "credit": "https://wellington.govt.nz/news-and-events/news-and-information/our-wellington/2025/06/agreement-to-boost-cooperation-among-pacific-capital-cities",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "Taken on 6",
+      "targetYear": 2014
+    }
+  },
+  "id-gibran-rakabuming-raka": {
+    "current": {
+      "src": "persons/id-gibran-rakabuming-raka-current.jpg",
+      "title": "Gibran Rakabuming 2024 official portrait.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gibran_Rakabuming_2024_official_portrait.jpg",
+      "credit": "https://drive.google.com/drive/folders/129OfYcB7t4mdOZWutA05Flkij718oIpV",
+      "license": "Public domain",
+      "year": 2024,
+      "date": "2024-10-20",
+      "targetYear": 2024
+    }
+  },
+  "id-pramono-anung": {
+    "current": {
+      "src": "persons/id-pramono-anung-current.jpg",
+      "title": "Pramono Anung Gubernur DKI (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pramono_Anung_Gubernur_DKI_(cropped).jpg",
+      "credit": "jakarta.go.id",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-02-20",
+      "targetYear": 2025
+    }
+  },
+  "ph-francisco-moreno-domagoso": {
+    "current": {
+      "src": "persons/ph-francisco-moreno-domagoso-current.jpg",
+      "title": "68",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2025
+    }
+  },
+  "sa-mohammed-bin-salman": {
+    "current": {
+      "src": "persons/sa-mohammed-bin-salman-current.jpg",
+      "title": "الصورة الرسمية للأمير محمد بن سلمان بن عبدالعزيز آل سعود (مقصوصة).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%B5%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9_%D9%84%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D8%B3%D9%84%D9%85%D8%A7%D9%86_%D8%A8%D9%86_%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%A2%D9%84_%D8%B3%D8%B9%D9%88%D8%AF_(%D9%85%D9%82%D8%B5%D9%88%D8%B5%D8%A9).jpg",
+      "credit": "https://cc.spa.gov.sa/en/news/2265652",
+      "license": "CC BY-SA 4.0",
+      "year": 2016,
+      "date": "2016-06-01",
+      "targetYear": 2017
+    }
+  },
+  "il-moshe-lion": {
+    "current": {
+      "src": "persons/il-moshe-lion-current.jpg",
+      "title": "Moshe Lion 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moshe_Lion_1.jpg",
+      "credit": "שרון גבאי",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "date": "28 במרץ 20",
+      "targetYear": 2018
+    }
+  },
+  "ng-kashim-shettima": {
+    "current": {
+      "src": "persons/ng-kashim-shettima-current.jpg",
+      "title": "Kashim Shettima office portrait.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kashim_Shettima_office_portrait.jpg",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "date": "2023-08-09",
+      "targetYear": 2023
+    }
+  },
+  "ke-kithure-kindiki": {
+    "current": {
+      "src": "persons/ke-kithure-kindiki-current.jpg",
+      "title": "Kithure Kindiki.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kithure_Kindiki.jpg",
+      "credit": "https://deputypresident.go.ke/deputy-president",
+      "license": "Public domain",
+      "year": 2024,
+      "date": "2024-11-01",
+      "targetYear": 2024
+    }
+  },
+  "za-paul-mashatile": {
+    "current": {
+      "src": "persons/za-paul-mashatile-current.jpg",
+      "title": "Paul Mashatile, Deputy President of the Republic of South Africa - 2025 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paul_Mashatile,_Deputy_President_of_the_Republic_of_South_Africa_-_2025_(cropped).jpg",
+      "credit": "duma.gov.ru",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "2025-06-20",
+      "targetYear": 2023
+    }
+  },
+  "nl-femke-halsema": {
+    "current": {
+      "src": "persons/nl-femke-halsema-current.jpg",
+      "title": "Burgemeester Halsema-daphnechannahorn (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burgemeester_Halsema-daphnechannahorn_(cropped).jpg",
+      "credit": "Send to me by e-mail",
+      "license": "CC BY-SA 4.0",
+      "year": 2020,
+      "date": "2020-01-22",
+      "targetYear": 2018
+    }
+  },
+  "se-karin-wanngard": {
+    "current": {
+      "src": "persons/se-karin-wanngard-current.jpg",
+      "title": "Karin Wanngård in 2022.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karin_Wanng%C3%A5rd_in_2022.jpg",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "year": 2022,
+      "date": "2022-10-17",
+      "targetYear": 2022
+    }
+  },
+  "no-anne-lindboe": {
+    "current": {
+      "src": "persons/no-anne-lindboe-current.jpg",
+      "title": "Anne Lindboe (1).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anne_Lindboe_(1).jpg",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "date": "2023-05-31",
+      "targetYear": 2023
+    }
+  },
+  "fi-daniel-sazonov": {
+    "current": {
+      "src": "persons/fi-daniel-sazonov-current.jpg",
+      "title": "Daniel Sazonov 2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daniel_Sazonov_2023.jpg",
+      "credit": "Kuvaaja Pekka Mustonen on ottanut kuvan",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "date": "2023-03-30",
+      "targetYear": 2025
+    }
+  },
+  "pl-rafa-trzaskowski": {
+    "current": {
+      "src": "persons/pl-rafa-trzaskowski-current.jpg",
+      "title": "EPP Congress Bucharest - Day 1 IMG 8903 (53571547784) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EPP_Congress_Bucharest_-_Day_1_IMG_8903_(53571547784)_(cropped).jpg",
+      "credit": "IMG_8903",
+      "license": "CC BY 2.0",
+      "year": 2024,
+      "date": "2024-03-06",
+      "targetYear": 2018
+    }
+  },
+  "at-michael-ludwig": {
+    "current": {
+      "src": "persons/at-michael-ludwig-current.jpg",
+      "title": "Michael Ludwig - Veranstaltung „1. Tag des Wiener Wohnbaus“ (2).JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michael_Ludwig_-_Veranstaltung_%E2%80%9E1._Tag_des_Wiener_Wohnbaus%E2%80%9C_(2).JPG",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "year": 2020,
+      "date": "2020-09-04",
+      "targetYear": 2018
+    }
+  },
+  "gr-haris-doukas": {
+    "current": {
+      "src": "persons/gr-haris-doukas-current.jpg",
+      "title": "Χάρης Δούκας 2024-03-07 7535 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%CE%A7%CE%AC%CF%81%CE%B7%CF%82_%CE%94%CE%BF%CF%8D%CE%BA%CE%B1%CF%82_2024-03-07_7535_(cropped).jpg",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "date": "2024-03-07",
+      "targetYear": 2024
+    }
+  },
+  "cz-bohuslav-svoboda": {
+    "current": {
+      "src": "persons/cz-bohuslav-svoboda-current.jpg",
+      "title": "Praha, Nová radnice, ZHMP, Bohuslav Svoboda na ustavujícím zasedání (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Praha,_Nov%C3%A1_radnice,_ZHMP,_Bohuslav_Svoboda_na_ustavuj%C3%ADc%C3%ADm_zased%C3%A1n%C3%AD_(cropped).jpg",
+      "credit": "Own work",
+      "license": "CC BY-SA 4.0",
+      "year": 2022,
+      "date": "2022-11-03",
+      "targetYear": 2023
+    }
+  },
+  "ua-vitali-klicko": {
+    "current": {
+      "src": "persons/ua-vitali-klicko-current.jpg",
+      "title": "89",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2014
+    }
+  },
+  "co-francia-marquez": {
+    "current": {
+      "src": "persons/co-francia-marquez-current.jpg",
+      "title": "Vicepresidenta Francia Márquez en su despacho.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vicepresidenta_Francia_M%C3%A1rquez_en_su_despacho.jpg",
+      "credit": "https://andrescastilla.com/vicepresidencia-de-la-republica",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "date": "2023",
+      "targetYear": 2022
+    },
+    "atStart": {
+      "src": "persons/co-francia-marquez-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Francia_Marquez_Portrait.jpg",
+      "credit": "File:Gabriel Boric met with Colombian VP-elect Francia Márquez at La Moneda (1).jpg",
+      "license": "CC BY 3.0 cl",
+      "year": 2022,
+      "date": "2022",
+      "targetYear": 2022
+    }
+  },
+  "co-carlos-fernando-galan": {
+    "current": {
+      "src": "persons/co-carlos-fernando-galan-current.jpg",
+      "title": "Carlos Fernando Galan in 2025 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carlos_Fernando_Galan_in_2025_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/197399771@N06/54335353332/",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-02-18",
+      "targetYear": 2024
+    }
+  },
+  "ad-josep-lluis-serrano-pentinat": {
+    "current": {
+      "src": "persons/ad-josep-lluis-serrano-pentinat-current.jpg",
+      "title": "b6",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2025
+    }
+  },
+  "af-hibetullah-ahundzade": {
+    "current": {
+      "src": "persons/af-hibetullah-ahundzade-current.jpg",
+      "title": "10",
+      "sourceUrl": "",
+      "credit": "",
+      "license": "",
+      "year": null,
+      "date": null,
+      "targetYear": 2021
+    }
+  },
+  "al-bajram-begaj": {
+    "current": {
+      "src": "persons/al-bajram-begaj-current.jpg",
+      "title": "Prime Minister Keir Starmer meets Albania President Bajram Begaj (54521430145) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Albania_President_Bajram_Begaj_(54521430145)_(cropped).jpg",
+      "credit": "Prime Minister Keir Starmer meets Albania President Bajram Begaj",
+      "license": "OGL 3",
+      "year": 2025,
+      "date": "2025-05-15",
+      "targetYear": 2022
+    }
+  },
+  "gb-andy-burnham": {
+    "current": {
+      "src": "persons/gb-andy-burnham-current.jpg",
+      "title": "Prime Minister Andy Burnham portrait (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Andy_Burnham_portrait_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/number10gov/55442254920/",
+      "license": "OGL 3",
+      "year": 2026,
+      "date": "Taken on 2",
+      "targetYear": 2026
+    }
+  },
+  "in-draupadi-murmu": {
+    "current": {
+      "src": "persons/in-draupadi-murmu-current.jpg",
+      "title": "Droupadi Murmu POI official portrait.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Droupadi_Murmu_POI_official_portrait.jpg",
+      "credit": "https://presidentofindia.gov.in/president-india-smt-droupadi-murmu",
+      "license": "GODL-India",
+      "year": 2025,
+      "date": "2025-04-29",
+      "targetYear": 2022
+    },
+    "atStart": {
+      "src": "persons/in-draupadi-murmu-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Droupadi_Murmu_official_portrait,_2022.jpg",
+      "credit": "Profile Picture of the President of India as warped (with bad aspect ratio from https://presidentofindia.nic.in/writereaddata/Portal/Images/president-profile1.jpg ) and linked on https://presidentofindia.nic.in/",
+      "license": "GODL-India",
+      "year": 2022,
+      "date": "2022-08-01",
+      "targetYear": 2022
+    }
+  },
+  "iq-muhammed-sii-sudani": {
+    "current": {
+      "src": "persons/iq-muhammed-sii-sudani-current.jpg",
+      "title": "Iraq Prime Minister Al-Sudani (3x4 cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iraq_Prime_Minister_Al-Sudani_(3x4_cropped).jpg",
+      "credit": "Prime Minister Keir Starmer meets Iraq Prime Minister Al-Sudani",
+      "license": "OGL 3",
+      "year": 2025,
+      "date": "2025-01-14",
+      "targetYear": 2022
+    }
+  },
+  "nl-rob-jetten": {
+    "current": {
+      "src": "persons/nl-rob-jetten-current.jpg",
+      "title": "Prime Minister Keir Starmer with Prime Minister Rob Jetten while attending NATO Summit in Türkiye (Jetten Crop 3x4).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_with_Prime_Minister_Rob_Jetten_while_attending_NATO_Summit_in_T%C3%BCrkiye_(Jetten_Crop_3x4).jpg",
+      "credit": "Prime Minister Keir Starmer attends NATO Summit in Türkiye",
+      "license": "OGL 3",
+      "year": 2026,
+      "date": "2026-07-07",
+      "targetYear": 2026
+    }
+  },
+  "om-heysem-bin-tarik-el-said": {
+    "current": {
+      "src": "persons/om-heysem-bin-tarik-el-said-current.jpg",
+      "title": "Haitham bin Tariq Al Said in 2024 ( هَيْثَم بْن طَارِق آل سَعِيد ) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haitham_bin_Tariq_Al_Said_in_2024_(_%D9%87%D9%8E%D9%8A%D9%92%D8%AB%D9%8E%D9%85_%D8%A8%D9%92%D9%86_%D8%B7%D9%8E%D8%A7%D8%B1%D9%90%D9%82_%D8%A2%D9%84_%D8%B3%D9%8E%D8%B9%D9%90%D9%8A%D8%AF_)_(cropped).jpg",
+      "credit": "Prime Minister Keir Starmer meets Sultan of Oman",
+      "license": "OGL 3",
+      "year": 2024,
+      "date": "2024-08-06",
+      "targetYear": 2020
+    }
+  },
+  "in-c-p-radhakrishnan": {
+    "current": {
+      "src": "persons/in-c-p-radhakrishnan-current.jpg",
+      "title": "Shri C P Radhakrishnan, Honourable Vice President of India.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_C_P_Radhakrishnan,_Honourable_Vice_President_of_India.jpg",
+      "credit": "VP Profile Direct link",
+      "license": "GODL-India",
+      "year": 2025,
+      "date": "2025-09-12",
+      "targetYear": 2025
+    },
+    "atStart": {
+      "src": "persons/in-c-p-radhakrishnan-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shri_C_P_Radhakrishnan,_Honourable_Vice_President_of_India.jpg",
+      "credit": "VP Profile Direct link",
+      "license": "GODL-India",
+      "year": 2025,
+      "date": "2025-09-12",
+      "targetYear": 2025
+    }
+  },
+  "ml-abdoulaye-maiga": {
+    "current": {
+      "src": "persons/ml-abdoulaye-maiga-current.jpg",
+      "title": "Deputy PM Abdoulaye Maïga in 2024 (cropped).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deputy_PM_Abdoulaye_Ma%C3%AFga_in_2024_(cropped).png",
+      "credit": "YouTube (Time: 0m02s) – View/save archived versions on archive.org",
+      "license": "Public domain",
+      "year": 2024,
+      "date": "2024-09-28",
+      "targetYear": 2024
+    }
+  },
+  "eg-abdulfettah-sisi": {
+    "current": {
+      "src": "persons/eg-abdulfettah-sisi-current.jpg",
+      "title": "Abdel Fattah el-Sisi - 2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abdel_Fattah_el-Sisi_-_2023.jpg",
+      "credit": "https://www.flickr.com/photos/number10gov/53272212230/",
+      "license": "CC BY 2.0",
+      "year": 2023,
+      "date": "2023-10-20",
+      "targetYear": 2014
+    },
+    "atStart": {
+      "src": "persons/eg-abdulfettah-sisi-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abdel_Fattah_El-Sisi.jpg",
+      "credit": "Own work",
+      "license": "Public domain",
+      "year": 2014,
+      "date": "10 Februar",
+      "targetYear": 2014
+    }
+  },
+  "tr-cevdet-yilmaz": {
+    "current": {
+      "src": "persons/tr-cevdet-yilmaz-current.jpg",
+      "title": "Cevdet Yılmaz in May 2024 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cevdet_Y%C4%B1lmaz_in_May_2024_(cropped).jpg",
+      "credit": "https://audiovisual.ec.europa.eu/en/photo-details/P-063870~2F00-10",
+      "license": "CC BY 4.0",
+      "year": 2024,
+      "date": "2024-05-23",
+      "targetYear": 2023
+    }
+  },
+  "sl-julius-maada-bio": {
+    "current": {
+      "src": "persons/sl-julius-maada-bio-current.jpg",
+      "title": "Julius Maada Bio - 2023 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Julius_Maada_Bio_-_2023_(cropped).jpg",
+      "credit": "https://audiovisual.ec.europa.eu/en/photo/P-060230~2F00-01",
+      "license": "CC BY 4.0",
+      "year": 2023,
+      "date": "2023-02-13",
+      "targetYear": 2025
+    }
+  },
+  "ar-victoria-villarruel": {},
+  "at-alexander-van-der-bellen": {
+    "current": {
+      "src": "persons/at-alexander-van-der-bellen-current.jpg",
+      "title": "Am 23. September 2025 nahm Außenministerin Beate Meinl-Reisinger gemeinsam mit Bundespräsident Alexander Van der Bellen (M) und Bundeskanzler Christian Stocker (L) (54813003241) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Am_23._September_2025_nahm_Au%C3%9Fenministerin_Beate_Meinl-Reisinger_gemeinsam_mit_Bundespr%C3%A4sident_Alexander_Van_der_Bellen_(M)_und_Bundeskanzler_Christian_Stocker_(L)_(54813003241)_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/minoritenplatz8/54813003241/",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-02-08",
+      "targetYear": 2017
+    }
+  },
+  "at-christian-stocker": {
+    "current": {
+      "src": "persons/at-christian-stocker-current.jpg",
+      "title": "Christian Stocker.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christian_Stocker.jpg",
+      "credit": "https://www.flickr.com/photos/stenbockimaja/55372334428/in/album-72177720334501055/",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-07-03",
+      "targetYear": 2025
+    }
+  },
+  "au-anthony-albanese": {
+    "atStart": {
+      "src": "persons/au-anthony-albanese-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anthony_Albanese_Official_Portrait.jpg",
+      "credit": "https://multimedia.dfat.gov.au/fotoweb/archives/5019-PUBLIC-Library/MasterArchive/000075265.jpg.info",
+      "license": "CC BY 4.0",
+      "year": 2022,
+      "date": "2022-02-14",
+      "targetYear": 2022
+    },
+    "current": {
+      "src": "persons/au-anthony-albanese-current.jpg",
+      "title": "Anthony Albanese portrait (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anthony_Albanese_portrait_(cropped).jpg",
+      "credit": "This photo is the same work as ( https://www.pmc.gov.au/sites/default/files/styles/minister_photo/public/minister/anthony-albanese.jpg ), which was published by the Australian Government under the CC-BY-4.0 licence on th",
+      "license": "CC BY 4.0",
+      "year": 2022,
+      "date": "2022-02-28",
+      "targetYear": 2022
+    }
+  },
+  "bd-mirza-fahrul-islam-alamgir": {
+    "current": {
+      "src": "persons/bd-mirza-fahrul-islam-alamgir-current.jpg",
+      "title": "Mirza Fakhrul Islam Alamgir-2023 (cropped2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mirza_Fakhrul_Islam_Alamgir-2023_(cropped2).jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "date": "2023-07-04",
+      "targetYear": 2026
+    }
+  },
+  "bd-tarik-rahman": {
+    "current": {
+      "src": "persons/bd-tarik-rahman-current.jpg",
+      "title": "Tarique Rahman at Bangladesh Secretariat, Dhaka 2026-02-18 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tarique_Rahman_at_Bangladesh_Secretariat,_Dhaka_2026-02-18_(cropped).jpg",
+      "credit": "pressinform.gov.bd ( archive )",
+      "license": "Public domain",
+      "year": 2026,
+      "date": "18 Şubat 2",
+      "targetYear": 2026
+    }
+  },
+  "cn-li-ciang": {
+    "atStart": {
+      "src": "persons/cn-li-ciang-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Li_Qiang_2022.jpg",
+      "credit": "YouTube : https://www.youtube.com/watch?v=yAjvpyJqVkw – View/save archived versions on archive.org",
+      "license": "CC BY 3.0",
+      "year": 2022,
+      "date": "2022-10-23",
+      "targetYear": 2023
+    }
+  },
+  "cn-si-cinping": {
+    "atStart": {
+      "src": "persons/cn-si-cinping-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mouzerat_Shengdanjie_(11236809605).jpg",
+      "credit": "Mouzerat Shengdanjie",
+      "license": "CC BY-SA 2.0",
+      "year": 2013,
+      "date": "2013-12-06",
+      "targetYear": 2013
+    }
+  },
+  "eg-mustafa-medbuli": {
+    "current": {
+      "src": "persons/eg-mustafa-medbuli-current.jpg",
+      "title": "Mostafa Madbouly (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mostafa_Madbouly_(cropped).jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "Public domain",
+      "year": 2018,
+      "date": "2018-06-07",
+      "targetYear": 2018
+    }
+  },
+  "es-pedro-sanchez": {
+    "atStart": {
+      "src": "persons/es-pedro-sanchez-at-start.jpg",
+      "title": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mateusz_Morawiecki_i_Pedro_S%C3%A1nchez_o_polsko-hiszpa%C5%84skich_konsultacjach_mi%C4%99dzyrz%C4%85dowych_w_Warszawie_(2022.07.27)_04_(cropped).jpg",
+      "credit": "https://www.gov.pl/web/premier/premier-o-polsko-hiszpanskich-konsultacjach-miedzyrzadowych-mozna-byc-na-przeciwleglych-krancach-kontynentu-i-znakomicie-sie-ze-soba-rozumiec-we-wszystkich-sprawach",
+      "license": "CC BY 3.0 pl",
+      "year": 2022,
+      "date": "2022-07-27",
+      "targetYear": 2023
+    }
+  },
+  "gr-konstantinos-tasulas": {},
+  "dj-abdoulkader-kamil-mohamed": {
+    "current": {
+      "src": "persons/dj-abdoulkader-kamil-mohamed-current.jpg",
+      "title": "Djiboutian PM Mohamed at the MOD 2019 (1) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Djiboutian_PM_Mohamed_at_the_MOD_2019_(1)_(cropped).jpg",
+      "credit": "https://www.mod.go.jp/j/profile/minister/kono/2019_10.html",
+      "license": "CC BY 4.0",
+      "year": 2019,
+      "date": "Taken on 2",
+      "targetYear": 2013
+    }
+  },
+  "dz-abdulmecid-tebbun": {
+    "current": {
+      "src": "persons/dz-abdulmecid-tebbun-current.jpg",
+      "title": "Premier dr. Golob na uradnem in prijateljskem obisku v Ljudski demokratični republiki Alžiriji (53750002104) portrait.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Premier_dr._Golob_na_uradnem_in_prijateljskem_obisku_v_Ljudski_demokrati%C4%8Dni_republiki_Al%C5%BEiriji_(53750002104)_portrait.jpg",
+      "credit": "Premier dr. Golob na uradnem in prijateljskem obisku v Ljudski demokratični republiki Alžiriji",
+      "license": "CC BY 4.0",
+      "year": 2024,
+      "date": "2024-05-27",
+      "targetYear": 2019
+    }
+  },
+  "by-alyaksandar-lukasenka": {
+    "current": {
+      "src": "persons/by-alyaksandar-lukasenka-current.jpg",
+      "title": "Meeting of the Supreme State Council of the Union State - February 2026 - 4 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meeting_of_the_Supreme_State_Council_of_the_Union_State_-_February_2026_-_4_(cropped).jpg",
+      "credit": "http://en.kremlin.ru/events/president/news/79225/photos",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-02-26",
+      "targetYear": 1994
+    }
+  },
+  "by-alyaksandar-turcin": {
+    "current": {
+      "src": "persons/by-alyaksandar-turcin-current.jpg",
+      "title": "Александр Турчин (07-04-2025).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%A2%D1%83%D1%80%D1%87%D0%B8%D0%BD_(07-04-2025).jpg",
+      "credit": "http://government.ru/news/54695/",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "2025-04-07",
+      "targetYear": 2025
+    }
+  },
+  "az-ali-esedov": {
+    "current": {
+      "src": "persons/az-ali-esedov-current.jpg",
+      "title": "Ali Asadov (2019-12-17).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ali_Asadov_(2019-12-17).jpg",
+      "credit": "https://www.president.gov.ua/ru/photos/oficijnij-vizit-prezidenta-ukrayini-do-azerbajdzhanu-3265 (Официальный визит Президента Украины в Азербайджан) ( https://www.president.gov.ua )",
+      "license": "CC BY 4.0",
+      "year": 2019,
+      "date": "2019-12-17",
+      "targetYear": 2019
+    }
+  },
+  "ne-ali-lamine-zeine": {
+    "current": {
+      "src": "persons/ne-ali-lamine-zeine-current.jpg",
+      "title": "Ali Lamine Zeine (2024) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ali_Lamine_Zeine_(2024)_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/statephotos/53665289654/",
+      "license": "Public domain",
+      "year": 2024,
+      "date": "2024-04-19",
+      "targetYear": 2023
+    }
+  },
+  "ht-alix-didier-fils-aime": {
+    "current": {
+      "src": "persons/ht-alix-didier-fils-aime-current.jpg",
+      "title": "Alix Didier Fils-Aimé - Premier ministre 3x4 portrait.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alix_Didier_Fils-Aim%C3%A9_-_Premier_ministre_3x4_portrait.jpg",
+      "credit": "https://communication.gouv.ht/wp-content/uploads/2024/11/alix-didier-fils-aime.jpeg via https://communication.gouv.ht/personnalites/alix-didier-fils-aime/",
+      "license": "CC0",
+      "year": 2024,
+      "date": "2024-11-11",
+      "targetYear": 2024
+    }
+  },
+  "st-americo-ramos": {
+    "current": {
+      "src": "persons/st-americo-ramos-current.jpg",
+      "title": "Américo Ramos (14-01-2025).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Am%C3%A9rico_Ramos_(14-01-2025).jpg",
+      "credit": "https://www.voaportugues.com/a/pr-e-pm-s%C3%A3o-tomenses-prometem-nova-largada-apesar-da-crise-na-adi/7936613.html",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-01-14",
+      "targetYear": 2025
+    }
+  },
+  "ml-assimi-goita": {
+    "current": {
+      "src": "persons/ml-assimi-goita-current.jpg",
+      "title": "Assimi Goïta in July 2023.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assimi_Go%C3%AFta_in_July_2023.jpg",
+      "credit": "http://en.kremlin.ru/events/president/news/71842",
+      "license": "CC BY 4.0",
+      "year": 2023,
+      "date": "2023-07-01",
+      "targetYear": 2021
+    }
+  },
+  "sn-bassirou-diomaye-faye": {
+    "current": {
+      "src": "persons/sn-bassirou-diomaye-faye-current.jpg",
+      "title": "Bassirou Diomaye Faye in Yokohama (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bassirou_Diomaye_Faye_in_Yokohama_(cropped).jpg",
+      "credit": "TICAD9 -Day 1- (1) (The Prime Minister in Action) | Prime Minister's Office of Japan",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "2025-08-20",
+      "targetYear": 2024
+    }
+  },
+  "ga-brice-clotaire-oligui-nguema": {
+    "current": {
+      "src": "persons/ga-brice-clotaire-oligui-nguema-current.jpg",
+      "title": "Brice Oligui Nguema in 2024 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brice_Oligui_Nguema_in_2024_(cropped).jpg",
+      "credit": "Secretary Blinken Meets with Gabon Transition President",
+      "license": "Public domain",
+      "year": 2024,
+      "date": "2024-10-01",
+      "targetYear": 2023
+    }
+  },
+  "ie-catherine-connolly": {
+    "current": {
+      "src": "persons/ie-catherine-connolly-current.jpg",
+      "title": "President Connolly hosts a Reception celebrating Seachtain na Gaeilge “Ciorcal Comhrá an Árais” 2 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Connolly_hosts_a_Reception_celebrating_Seachtain_na_Gaeilge_%E2%80%9CCiorcal_Comhr%C3%A1_an_%C3%81rais%E2%80%9D_2_(cropped).jpg",
+      "credit": "https://president.ie/en/",
+      "license": "Public domain",
+      "year": 2026,
+      "date": "13/03/2026",
+      "targetYear": 2025
+    }
+  },
+  "mc-christophe-mirmand": {
+    "current": {
+      "src": "persons/mc-christophe-mirmand-current.jpg",
+      "title": "Christophe Mirmand (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christophe_Mirmand_(cropped).jpg",
+      "credit": "https://audiovisual.ec.europa.eu/en/media/photo/P-059618/00-01",
+      "license": "CC BY 4.0",
+      "year": 2022,
+      "date": "2022-01-12",
+      "targetYear": 2025
+    }
+  },
+  "nr-david-adeang": {
+    "current": {
+      "src": "persons/nr-david-adeang-current.jpg",
+      "title": "David Adeang (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_Adeang_(cropped).jpg",
+      "credit": "http://ministers.dfat.gov.au/Pages/Archive-DisplayAlbum.aspx?MinisterID=4&amp;Album=Governor-General%E2%80%99s%20visit%20to%20Pacific%20Nations,%2026%20March%20%E2%80%93%203%20April%202012 ( http://ministers.dfat.gov.au/",
+      "license": "CC BY 4.0",
+      "year": 2012,
+      "date": "2012-04-02",
+      "targetYear": 2023
+    }
+  },
+  "my-enver-ibrahim": {
+    "current": {
+      "src": "persons/my-enver-ibrahim-current.jpg",
+      "title": "Anwar Ibrahim in June 2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim_in_June_2026.jpg",
+      "credit": "Japan-Malaysia Summit Meeting | Prime Minister in Action | Prime Minister's Office of Japan",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-06-10",
+      "targetYear": 2022
+    }
+  },
+  "mk-hristijan-mickoski": {
+    "current": {
+      "src": "persons/mk-hristijan-mickoski-current.jpg",
+      "title": "Hristijan Mickoski official portrait 2024 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hristijan_Mickoski_official_portrait_2024_(cropped).jpg",
+      "credit": "https://vlada.mk/sites/default/files/img/2024/06/28/vlada_hristijan-mickoski.jpg https://vlada.mk/pretsedatel",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "date": "2024-06-28",
+      "targetYear": 2024
+    }
+  },
+  "jo-ii-abdullah": {
+    "current": {
+      "src": "persons/jo-ii-abdullah-current.jpg",
+      "title": "Abdullah II portrait crop 2 at 10 Downing Street June 2025.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abdullah_II_portrait_crop_2_at_10_Downing_Street_June_2025.jpg",
+      "credit": "Prime Minister Keir Starmer meets King of Jordan Abdullah II",
+      "license": "OGL 3",
+      "year": 2025,
+      "date": "2025-06-05",
+      "targetYear": 1999
+    }
+  },
+  "bt-jigme-khesar-namgyel-wangchuck": {
+    "current": {
+      "src": "persons/bt-jigme-khesar-namgyel-wangchuck-current.jpg",
+      "title": "Prime Minister of Bharat Shri Narendra Damodardas Modi with Jigme Khesar Namgyel Wangchuck and Jetsun Pema (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prime_Minister_of_Bharat_Shri_Narendra_Damodardas_Modi_with_Jigme_Khesar_Namgyel_Wangchuck_and_Jetsun_Pema_(cropped).jpg",
+      "credit": "This file or its source was published by Press Information Bureau on behalf of Prime Minister's Office, Government of India under the ID 172282 . ( direct link ) This tag does not indicate the copyright status of the att",
+      "license": "GODL-India",
+      "year": 2024,
+      "date": "2024-12-05",
+      "targetYear": 2006
+    }
+  },
+  "kr-lee-jae-myung": {
+    "current": {
+      "src": "persons/kr-lee-jae-myung-current.jpg",
+      "title": "President Lee Jae Myung 20260306.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Lee_Jae_Myung_20260306.jpg",
+      "credit": "https://www.flickr.com/photos/koreanet/55129045647/in/dateposted/",
+      "license": "CC BY-SA 4.0",
+      "year": 2026,
+      "date": "2026-03-06",
+      "targetYear": 2025
+    }
+  },
+  "gn-mamadi-doumbouya": {
+    "current": {
+      "src": "persons/gn-mamadi-doumbouya-current.jpg",
+      "title": "Mamadi Doumbouya 2022.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mamadi_Doumbouya_2022.jpg",
+      "credit": "https://www.facebook.com/photo/?fbid=303743871782884",
+      "license": "Public domain",
+      "year": 2022,
+      "date": "2022-01-29",
+      "targetYear": 2021
+    }
+  },
+  "ly-muhammed-menfi": {
+    "current": {
+      "src": "persons/ly-muhammed-menfi-current.jpg",
+      "title": "Mohamed al-Menfi Summit of NAM Contact Group on fight against COVID-19 73 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohamed_al-Menfi_Summit_of_NAM_Contact_Group_on_fight_against_COVID-19_73_(cropped).jpg",
+      "credit": "Ilham Aliyev attends Summit of NAM Contact Group on fight against COVID-19",
+      "license": "CC BY 4.0",
+      "year": 2023,
+      "date": "2023-03-02",
+      "targetYear": 2021
+    }
+  },
+  "mr-muhtar-veled-ejey": {
+    "current": {
+      "src": "persons/mr-muhtar-veled-ejey-current.jpg",
+      "title": "Moctar Ould Diay, Ouagadougou, 4 Feb 2019 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moctar_Ould_Diay,_Ouagadougou,_4_Feb_2019_(cropped).jpg",
+      "credit": "https://www.voaafrique.com/a/r%C3%A9union-du-g5-sahel-%C3%A0-ouagadougou/4771871.html",
+      "license": "Public domain",
+      "year": 2019,
+      "date": "2019-02-04",
+      "targetYear": 2024
+    }
+  },
+  "lc-philip-pierre": {
+    "current": {
+      "src": "persons/lc-philip-pierre-current.jpg",
+      "title": "Philip Pierre 2025 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philip_Pierre_2025_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/9364837@N06/54502120964/",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-05-06",
+      "targetYear": 2021
+    }
+  },
+  "sk-robert-fico": {
+    "current": {
+      "src": "persons/sk-robert-fico-current.jpg",
+      "title": "Robert Fico in 2026.02.11 (P-068857-00-12) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robert_Fico_in_2026.02.11_(P-068857-00-12)_(cropped).jpg",
+      "credit": "Visit of Raffaele Fitto, Executive Vice-President of the European Commission, to Slovakia",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "Taken on 1",
+      "targetYear": 2023
+    }
+  },
+  "fj-sitiveni-rabuka": {
+    "current": {
+      "src": "persons/fj-sitiveni-rabuka-current.jpg",
+      "title": "Sitiveni Rabuka 2020.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sitiveni_Rabuka_2020.jpg",
+      "credit": "https://www.facebook.com/usembassysuva/photos/a.190433949555/10157977728734556",
+      "license": "Public domain",
+      "year": 2020,
+      "date": "2020-03-05",
+      "targetYear": 2022
+    }
+  },
+  "dm-sylvanie-burton": {
+    "current": {
+      "src": "persons/dm-sylvanie-burton-current.jpg",
+      "title": "Sylvanie Burton (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sylvanie_Burton_(cropped).jpg",
+      "credit": "https://www.facebook.com/USEmbassyBarbados/posts/pfbid02UdBKjR9sjyMPQ4Cj9cC5U4rjVo2qCb5Krt9kL6jXn4dhmNNaF9XTygfwisode1cgl",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-05-21",
+      "targetYear": 2023
+    }
+  },
+  "ee-ulle-madise": {
+    "current": {
+      "src": "persons/ee-ulle-madise-current.jpg",
+      "title": "Ülle Madise 2015 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%9Clle_Madise_2015_(cropped).jpg",
+      "credit": "Õiguskantsleri kantselei",
+      "license": "CC BY-SA 4.0",
+      "year": 2015,
+      "date": "Taken on 3",
+      "targetYear": 2026
+    }
+  },
+  "ge-irakli-kobahidze": {
+    "current": {
+      "src": "persons/ge-irakli-kobahidze-current.jpg",
+      "title": "Irakli Kobakhidze 2024b (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irakli_Kobakhidze_2024b_(cropped).jpg",
+      "credit": "https://audiovisual.ec.europa.eu/en/photo/P-063135~2F00-04",
+      "license": "CC BY 4.0",
+      "year": 2024,
+      "date": "2024-02-20",
+      "targetYear": 2024
+    }
+  },
+  "mm-myint-swe": {
+    "current": {
+      "src": "persons/mm-myint-swe-current.jpg",
+      "title": "Myint Swe - 02 (13-12-2018).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Myint_Swe_-_02_(13-12-2018).jpg",
+      "credit": "https://x.com/rashtrapatibhvn/status/1073119596834476032/photo/4",
+      "license": "GODL-India",
+      "year": 2018,
+      "date": "2018-12-13",
+      "targetYear": 2021
+    }
+  },
+  "dz-seyfi-garip": {
+    "current": {
+      "src": "persons/dz-seyfi-garip-current.jpg",
+      "title": "Sifi Ghrieb, August 2026.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sifi_Ghrieb,_August_2026.png",
+      "credit": "YouTube – Algeria Press Service, https://www.youtube.com/watch?v=NcL8lNc5ePU (0:11)",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-08-05",
+      "targetYear": 2025
+    }
+  },
+  "tr-mp-abdurrahman-baskan": {
+    "current": {
+      "src": "persons/tr-mp-abdurrahman-baskan-current.jpg",
+      "title": "Abdurrahman Başkan.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abdurrahman_Ba%C5%9Fkan.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2010,
+      "date": "2010-04-13",
+      "targetYear": 2018
+    }
+  },
+  "tr-mp-abdurrahman-tutdere": {
+    "current": {
+      "src": "persons/tr-mp-abdurrahman-tutdere-current.jpg",
+      "title": "Abdurrahman Tutdere.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abdurrahman_Tutdere.jpg",
+      "credit": "https://www.voaturkce.com/a/ak-parti-adiyaman-20-yillik-iktidari-nasil-degisti/7553699.html",
+      "license": "Public domain",
+      "year": 2024,
+      "date": "2024-04-02",
+      "targetYear": 2018
+    }
+  },
+  "tr-mp-ahmet-akin": {
+    "current": {
+      "src": "persons/tr-mp-ahmet-akin-current.jpg",
+      "title": "Ahmet Akın (cropped).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahmet_Ak%C4%B1n_(cropped).png",
+      "credit": "YouTube : https://www.youtube.com/watch?v=szAXv9pujvU – View/save archived versions on archive.org",
+      "license": "CC BY 3.0",
+      "year": 2021,
+      "date": "2021-01-13",
+      "targetYear": 2018
+    }
+  },
+  "tr-mp-ahmet-kamil-erozan": {
+    "current": {
+      "src": "persons/tr-mp-ahmet-kamil-erozan-current.jpg",
+      "title": "Ahmet erozan.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahmet_erozan.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2019,
+      "date": "2019-05-10",
+      "targetYear": 2018
+    }
+  },
+  "tr-mp-ahmet-kaya": {
+    "current": {
+      "src": "persons/tr-mp-ahmet-kaya-current.jpg",
+      "title": "Ahmet Kaya.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahmet_Kaya.jpg",
+      "credit": "tr:Dosya:Ahmet Kaya.jpg on Turkish Wikipedia, originally official website of Ahmet Kaya (www.ahmetkaya.com)",
+      "license": "CC BY-SA 3.0",
+      "year": 2013,
+      "date": "2013-05-24",
+      "targetYear": 2018
+    }
+  },
+  "tr-mp-ahmet-sik": {
+    "current": {
+      "src": "persons/tr-mp-ahmet-sik-current.jpg",
+      "title": "Ahmet Şık.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahmet_%C5%9E%C4%B1k.jpg",
+      "credit": "Gazeteci Ahmet Şık Tutuklandı",
+      "license": "Public domain",
+      "year": 2016,
+      "date": "2016-12-30",
+      "targetYear": 2023
+    }
+  },
+  "tr-mp-ahmet-vehbi-bakirlioglu": {
+    "current": {
+      "src": "persons/tr-mp-ahmet-vehbi-bakirlioglu-current.jpg",
+      "title": "Ahmet Vehbi Bakırlıoğlu.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahmet_Vehbi_Bak%C4%B1rl%C4%B1o%C4%9Flu.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "date": "2025-12-15",
+      "targetYear": 2018
+    }
+  },
+  "tr-mp-akif-cagatay-kilic": {
+    "current": {
+      "src": "persons/tr-mp-akif-cagatay-kilic-current.jpg",
+      "title": "Çağatay Kılıç 1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%87a%C4%9Fatay_K%C4%B1l%C4%B1%C3%A7_1.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2021,
+      "date": "2021-01-19",
+      "targetYear": 2018
+    }
+  },
+  "tr-mp-ali-ihsan-yavuz": {
+    "current": {
+      "src": "persons/tr-mp-ali-ihsan-yavuz-current.jpg",
+      "title": "Ali İhsan Yavuz.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ali_%C4%B0hsan_Yavuz.JPG",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2016,
+      "date": "2016-03-15",
+      "targetYear": 2018
+    }
+  },
+  "tr-mp-asu-kaya": {
+    "current": {
+      "src": "persons/tr-mp-asu-kaya-current.jpg",
+      "title": "Asu Kaya.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asu_Kaya.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "date": "2025-12-03",
+      "targetYear": 2023
+    }
+  },
+  "tr-mp-ayse-acar-basaran": {
+    "current": {
+      "src": "persons/tr-mp-ayse-acar-basaran-current.jpg",
+      "title": "Ayşe Acar Başaran.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ay%C5%9Fe_Acar_Ba%C5%9Faran.jpg",
+      "credit": "VoA Kurdish",
+      "license": "Public domain",
+      "year": 2017,
+      "date": "2017-01-20",
+      "targetYear": 2018
+    }
+  },
+  "tr-mp-ayse-sibel-ersoy": {
+    "current": {
+      "src": "persons/tr-mp-ayse-sibel-ersoy-current.jpg",
+      "title": "Ayşe Sibel Ersoy.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ay%C5%9Fe_Sibel_Ersoy.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "6 Mart 202",
+      "targetYear": 2018
+    }
+  },
+  "tr-mp-aysu-bankoglu": {
+    "current": {
+      "src": "persons/tr-mp-aysu-bankoglu-current.jpg",
+      "title": "Aysu Bankoğlu.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aysu_Banko%C4%9Flu.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "date": "2024-01-16",
+      "targetYear": 2018
+    }
+  },
+  "tr-mp-bahadir-yenisehirlioglu": {
+    "current": {
+      "src": "persons/tr-mp-bahadir-yenisehirlioglu-current.jpg",
+      "title": "BahadirYenisehirlioglu.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BahadirYenisehirlioglu.jpg",
+      "credit": "https://www.flickr.com/photos/187809368@N05/49748357798/in/dateposted-public/",
+      "license": "Public domain",
+      "year": 2018,
+      "date": "2018-07-22",
+      "targetYear": 2023
+    }
+  },
+  "tr-mp-bulent-tezcan": {
+    "current": {
+      "src": "persons/tr-mp-bulent-tezcan-current.jpg",
+      "title": "Bülent Tezcan adalet.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%BClent_Tezcan_adalet.jpg",
+      "credit": "YouTube : https://www.youtube.com/watch?v=4Akhn_b1JeQ – View/save archived versions on archive.org",
+      "license": "CC BY 4.0",
+      "year": 2017,
+      "date": "2017-08-27",
+      "targetYear": 2018
+    }
+  },
+  "tr-mp-cem-sahin": {
+    "current": {
+      "src": "persons/tr-mp-cem-sahin-current.jpg",
+      "title": "Cem Şahin Karabük.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cem_%C5%9Eahin_Karab%C3%BCk.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2025,
+      "date": "2025-04-28",
+      "targetYear": 2023
+    }
+  },
+  "tr-mp-cemal-enginyurt": {
+    "current": {
+      "src": "persons/tr-mp-cemal-enginyurt-current.jpg",
+      "title": "Cemal Enginyurt.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cemal_Enginyurt.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2026,
+      "date": "2026-05-26",
+      "targetYear": 2020
+    }
+  },
+  "tr-mp-cengiz-cicek": {
+    "current": {
+      "src": "persons/tr-mp-cengiz-cicek-current.jpg",
+      "title": "Cengiz Çiçek (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cengiz_%C3%87i%C3%A7ek_(cropped).jpg",
+      "credit": "YouTube : https://www.youtube.com/watch?v=O0OyrbATnxo – View/save archived versions on archive.org",
+      "license": "CC BY 3.0",
+      "year": 2025,
+      "date": "03/03/2025",
+      "targetYear": 2023
+    }
+  },
+  "tr-mp-ceylan-akca-cupolo": {
+    "current": {
+      "src": "persons/tr-mp-ceylan-akca-cupolo-current.jpg",
+      "title": "Ceylan Akça Cupolo.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceylan_Ak%C3%A7a_Cupolo.png",
+      "credit": "YouTube : https://www.youtube.com/watch?v=CYFONCwcCYg – View/save archived versions on archive.org",
+      "license": "CC BY 3.0",
+      "year": 2023,
+      "date": "2023-04-16",
+      "targetYear": 2023
+    }
+  },
+  "tr-mp-derya-bakbak": {
+    "current": {
+      "src": "persons/tr-mp-derya-bakbak-current.jpg",
+      "title": "Dr Derya Bakbak.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dr_Derya_Bakbak.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2019,
+      "date": "2019-10-09",
+      "targetYear": 2018
+    }
+  },
+  "tr-mp-dirayet-tasdemir": {
+    "current": {
+      "src": "persons/tr-mp-dirayet-tasdemir-current.jpg",
+      "title": "Dirayet Dilan Tasdemir (HDP).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dirayet_Dilan_Tasdemir_(HDP).png",
+      "credit": "YouTube : https://www.youtube.com/watch?v=8jeOTL0CFHU – View/save archived versions on archive.org",
+      "license": "CC BY 3.0",
+      "year": 2018,
+      "date": "2018-05-03",
+      "targetYear": 2018
+    }
+  },
+  "ag-gaston-browne": {
+    "current": {
+      "src": "persons/ag-gaston-browne-current.jpg",
+      "title": "10 06 2022 Segunda Sessão Plenária da IX Cúpula das Américas (52137201805) (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:10_06_2022_Segunda_Sess%C3%A3o_Plen%C3%A1ria_da_IX_C%C3%BApula_das_Am%C3%A9ricas_(52137201805)_(cropped).jpg",
+      "credit": "10/06/2022 Segunda Sessão Plenária da IX Cúpula das Américas",
+      "license": "CC BY 2.0",
+      "year": 2022,
+      "date": "2022-06-10",
+      "targetYear": 2014
+    }
+  },
+  "al-edi-rama": {
+    "current": {
+      "src": "persons/al-edi-rama-current.jpg",
+      "title": "Japan-Albania Summit Meeting (1)(cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japan-Albania_Summit_Meeting_(1)(cropped).jpg",
+      "credit": "https://japan.kantei.go.jp/105/actions/202605/22albania.html",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-05-22",
+      "targetYear": 2013
+    }
+  },
+  "bf-apollinaire-joachim-kyelem-de-tambela": {
+    "current": {
+      "src": "persons/bf-apollinaire-joachim-kyelem-de-tambela-current.jpg",
+      "title": "Apollinaire Kyelem de Tambèla (cropped).png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollinaire_Kyelem_de_Tamb%C3%A8la_(cropped).png",
+      "credit": "https://www.voaafrique.com/a/burkina-faso-un-gouvernement-de-23-membres-nomm%C3%A9-pour-diriger-la-transition/6805728.html",
+      "license": "Public domain",
+      "year": 2022,
+      "date": "2022-10-26",
+      "targetYear": 2022
+    }
+  },
+  "bj-romuald-wadagni": {
+    "current": {
+      "src": "persons/bj-romuald-wadagni-current.jpg",
+      "title": "Romuald Wadagni March 2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Romuald_Wadagni_March_2026.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2026,
+      "date": "2026-03-01",
+      "targetYear": 2026
+    }
+  },
+  "bs-philip-davis": {
+    "current": {
+      "src": "persons/bs-philip-davis-current.jpg",
+      "title": "Philip Brave Davis Upscaled.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Philip_Brave_Davis_Upscaled.jpg",
+      "credit": "https://bs.usembassy.gov/wp-content/uploads/sites/118/2015/07/southwest.jpg ( U.S. Embassy in the Bahamas )",
+      "license": "Public domain",
+      "year": 2015,
+      "date": "2015-07-02",
+      "targetYear": 2021
+    }
+  },
+  "bt-tshering-tobgay": {
+    "current": {
+      "src": "persons/bt-tshering-tobgay-current.jpg",
+      "title": "Prime Minister of Bhutan Tshering Tobgay on September 26, 2024 in New York City, USA (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prime_Minister_of_Bhutan_Tshering_Tobgay_on_September_26,_2024_in_New_York_City,_USA_(cropped).jpg",
+      "credit": "Under Secretary Verma Meets with Bhutanese Prime Minister",
+      "license": "Public domain",
+      "year": 2024,
+      "date": "2024-09-26",
+      "targetYear": 2024
+    }
+  },
+  "bw-duma-boko": {
+    "current": {
+      "src": "persons/bw-duma-boko-current.jpg",
+      "title": "Duma Boko 2025 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Duma_Boko_2025_(cropped).jpg",
+      "credit": "https://www.flickr.com/photos/9364837@N06/54371412631/",
+      "license": "Public domain",
+      "year": 2025,
+      "date": "2025-03-07",
+      "targetYear": 2024
+    }
+  },
+  "cu-manuel-marrero-cruz": {
+    "current": {
+      "src": "persons/cu-manuel-marrero-cruz-current.jpg",
+      "title": "Manuel Marrero Cruz before the funeral of Shinzo Abe.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manuel_Marrero_Cruz_before_the_funeral_of_Shinzo_Abe.jpg",
+      "credit": "https://www.kantei.go.jp/jp/101_kishida/actions/202209/28kaidan4.html",
+      "license": "CC BY 4.0",
+      "year": 2022,
+      "date": "2022-09-28",
+      "targetYear": 2019
+    }
+  },
+  "dm-roosevelt-skerrit": {
+    "current": {
+      "src": "persons/dm-roosevelt-skerrit-current.jpg",
+      "title": "RooseveltSkerrit.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RooseveltSkerrit.jpg",
+      "credit": "photo taken in PM's office",
+      "license": "CC BY-SA 3.0",
+      "year": 2010,
+      "date": "2010-06-01",
+      "targetYear": 2004
+    }
+  },
+  "ga-raymond-ndong-sima": {
+    "current": {
+      "src": "persons/ga-raymond-ndong-sima-current.jpg",
+      "title": "Raymond Ndong Sima 2024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Raymond_Ndong_Sima_2024.jpg",
+      "credit": ": 17 AOÛT - RAYMOND NDONG SIMA PRÉSIDE LA CÉRÉMONIE DE REMISE DE DÉCORATIONS HONORIFIQUES&amp;t=12s YouTube (Time: 12s) – View/save archived versions on : 17 AOÛT - RAYMOND NDONG SIMA PRÉSIDE LA CÉRÉMONIE DE REMISE DE DÉ",
+      "license": "CC BY 3.0",
+      "year": 2024,
+      "date": "2024-08-17",
+      "targetYear": 2023
+    }
+  },
+  "kw-sabah-el-halid-el-sabah": {
+    "current": {
+      "src": "persons/kw-sabah-el-halid-el-sabah-current.jpg",
+      "title": "Sabah Al-Khalid Al-Sabah 2014 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sabah_Al-Khalid_Al-Sabah_2014_(cropped).jpg",
+      "credit": "Συνάντηση Αντιπροέδρου της Κυβέρνησης και ΥΠΕΞ Ευ. Βενιζέλου με Πρώτο Αντιπρόεδρο της Κυβέρνησης και ΥΠΕΞ Κουβέιτ Σεΐχη Sabah Khaled Al-Hamad Al-Sabah",
+      "license": "CC BY-SA 2.0",
+      "year": 2014,
+      "date": "2014-06-12",
+      "targetYear": 2006
+    }
+  },
+  "mk-gordana-siljanovska-davkova": {
+    "current": {
+      "src": "persons/mk-gordana-siljanovska-davkova-current.jpg",
+      "title": "Gordana Siljanovska-Davkova in 2025 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gordana_Siljanovska-Davkova_in_2025_(cropped).jpg",
+      "credit": "Official welcome ceremony was held for President of North Macedonia Gordana Siljanovska-Davkova",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "2025-03-11",
+      "targetYear": 2024
+    }
+  },
+  "mz-daniel-chapo": {
+    "current": {
+      "src": "persons/mz-daniel-chapo-current.jpg",
+      "title": "Daniel Chapo 2016 (Cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daniel_Chapo_2016_(Cropped).jpg",
+      "credit": "Bu dosya başka bir dosyadan çıkarıldı",
+      "license": "CC BY-SA 4.0",
+      "year": 2024,
+      "date": "2024-10-08",
+      "targetYear": 2025
+    }
+  },
+  "sb-jeremiah-manele": {
+    "current": {
+      "src": "persons/sb-jeremiah-manele-current.jpg",
+      "title": "Jeremiah Manele.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeremiah_Manele.jpg",
+      "credit": "Bu dosya başka bir dosyadan çıkarıldı",
+      "license": "CC BY-SA 3.0",
+      "year": 2020,
+      "date": "2020-02-20",
+      "targetYear": 2024
+    }
+  },
+  "sc-patrick-herminie": {
+    "current": {
+      "src": "persons/sc-patrick-herminie-current.jpg",
+      "title": "Patrick Herminie (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patrick_Herminie_(cropped).jpg",
+      "credit": "[1]",
+      "license": "CC BY 4.0",
+      "year": 2014,
+      "date": "2014-06-10",
+      "targetYear": 2025
+    }
+  },
+  "se-ulf-kristersson": {
+    "current": {
+      "src": "persons/se-ulf-kristersson-current.jpg",
+      "title": "Ulf Kristersson June 2025 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulf_Kristersson_June_2025_(cropped).jpg",
+      "credit": "https://commons.wikimedia.org/wiki/File:Statsminister_Ulf_Kristersson_och_Liberalernas_partiledare_och_utbildnings-_och_integrationsminister_Simona_Mohamsson.jpg",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "19 juni 20",
+      "targetYear": 2022
+    }
+  },
+  "sk-peter-pellegrini": {
+    "current": {
+      "src": "persons/sk-peter-pellegrini-current.jpg",
+      "title": "Peter Pellegrini, 2024 (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peter_Pellegrini,_2024_(cropped).jpg",
+      "credit": "https://audiovisual.ec.europa.eu/en/photo/P-062874~2F00-01",
+      "license": "CC BY 4.0",
+      "year": 2024,
+      "date": "2024-01-24",
+      "targetYear": 2018
+    }
+  },
+  "sm-denise-bronzetti": {
+    "current": {
+      "src": "persons/sm-denise-bronzetti-current.jpg",
+      "title": "Denise Bronzetti.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denise_Bronzetti.jpg",
+      "credit": "https://audiovisual.ec.europa.eu/en/media/photo/P-067897",
+      "license": "CC BY 4.0",
+      "year": 2025,
+      "date": "2025-09-30",
+      "targetYear": 2025
+    }
+  },
+  "ss-salva-kiir-mayardit": {
+    "current": {
+      "src": "persons/ss-salva-kiir-mayardit-current.jpg",
+      "title": "Salva Kiir Mayardit.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salva_Kiir_Mayardit.jpg",
+      "credit": "jenny.rockett@journalist.com",
+      "license": "CC BY-SA 3.0",
+      "year": 2007,
+      "date": "2007",
+      "targetYear": 2005
+    }
+  },
+  "sz-iii-mswati": {
+    "current": {
+      "src": "persons/sz-iii-mswati-current.jpg",
+      "title": "King Mswati III 2014.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Mswati_III_2014.jpg",
+      "credit": "https://www.flickr.com/photos/statephotos/14817480726/",
+      "license": "Public domain",
+      "year": 2014,
+      "date": "2014-08-05",
+      "targetYear": 1986
+    }
+  },
+  "td-muhammed-idris-debi-itno": {
+    "current": {
+      "src": "persons/td-muhammed-idris-debi-itno-current.jpg",
+      "title": "Mahamat Idriss Déby in 2022.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahamat_Idriss_D%C3%A9by_in_2022.jpg",
+      "credit": "https://audiovisual.ec.europa.eu/en/photo-details/P-054643~2F00-06",
+      "license": "CC BY 4.0",
+      "year": 2022,
+      "date": "2022-02-17",
+      "targetYear": 2021
+    }
+  },
+  "tg-faure-gnassingbe": {
+    "current": {
+      "src": "persons/tg-faure-gnassingbe-current.jpg",
+      "title": "Faure Gnassingbé 2014.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faure_Gnassingb%C3%A9_2014.png",
+      "credit": "File:Faure Gnassingbé with Obamas 2014.jpg",
+      "license": "Public domain",
+      "year": 2014,
+      "date": "2014-08-28",
+      "targetYear": 2005
+    }
+  },
+  "tj-imamali-rahman": {
+    "current": {
+      "src": "persons/tj-imamali-rahman-current.jpg",
+      "title": "Emomali Rahmon in 2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emomali_Rahmon_in_2026.jpg",
+      "credit": "https://www.flickr.com/photos/adbpresidentkanda/55129642413/in/photolist-2rZBQ16-2r2PvHV-2r2Rjkp-2pMvAhC-2pMxrZ9-2pMxXEc-2pMxXLe-2pMxs3W-2m2ViGR-szDDsz-jrdBtd-2mc1y7s-axZJET-ay3o4C-ay3pKL-axZmVx-axKmUv-axKnhx-axKo8t-axKo",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-03-04",
+      "targetYear": 1994
+    }
+  },
+  "tl-jose-ramos-horta": {
+    "current": {
+      "src": "persons/tl-jose-ramos-horta-current.jpg",
+      "title": "José Ramos-Horta (2023).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Ramos-Horta_(2023).jpg",
+      "credit": "https://www.flickr.com/photos/51178866@N04/52621910656/",
+      "license": "CC BY 2.0",
+      "year": 2023,
+      "date": "2023-01-04",
+      "targetYear": 2022
+    }
+  },
+  "ke-johnson-sakaja": {
+    "current": {
+      "src": "persons/ke-johnson-sakaja-current.jpg",
+      "title": "Sakaja in 2024.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sakaja_in_2024.jpg",
+      "credit": "Own work",
+      "license": "CC0",
+      "year": 2024,
+      "date": "2024-10-01",
+      "targetYear": 2022
+    }
+  },
+  "fr-francois-hollande": {
+    "current": {
+      "src": "persons/fr-francois-hollande-current.jpg",
+      "title": "François Hollande - 2017 (27869823159) (cropped 2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hollande_-_2017_(27869823159)_(cropped_2).jpg",
+      "credit": "https://www.flickr.com/photos/websummit/27869823159/",
+      "license": "CC BY 2.0",
+      "year": 2017,
+      "date": "2017-11-30",
+      "targetYear": 2012
+    }
+  },
+  "fr-charles-de-gaulle": {
+    "current": {
+      "src": "persons/fr-charles-de-gaulle-current.jpg",
+      "title": "De Gaulle-OWI.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI.jpg",
+      "credit": "Bu Görüntü, Amerika Birleşik Devletleri Kongre Kütüphanesi 'nin dijital ID numarası cph.3b42159 olan Baskılar ve Fotoğraflar Bölümü içerisinden ulaşılabilir. Bu etiket, ekli çalışmanın telif hakkı durumunu göstermez. Nor",
+      "license": "Public domain",
+      "year": 1942,
+      "date": "circa 1942",
+      "targetYear": 1959
+    }
+  },
+  "fr-vincent-auriol": {
+    "current": {
+      "src": "persons/fr-vincent-auriol-current.jpg",
+      "title": "Portrait officiel Vincent Auriol (cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_officiel_Vincent_Auriol_(cropped).jpg",
+      "credit": "bibliotheques-specialisees.paris.fr",
+      "license": "Public domain",
+      "year": 1947,
+      "date": "1947-01",
+      "targetYear": 1947
+    }
+  },
+  "fr-francois-mitterrand": {
+    "current": {
+      "src": "persons/fr-francois-mitterrand-current.jpg",
+      "title": "President François Mitterrand in 1983.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Fran%C3%A7ois_Mitterrand_in_1983.jpg",
+      "credit": "doi.org",
+      "license": "CC BY-SA 4.0",
+      "year": 1983,
+      "date": "1983",
+      "targetYear": 1981
+    }
+  },
+  "fr-valery-giscard-d-estaing": {
+    "current": {
+      "src": "persons/fr-valery-giscard-d-estaing-current.jpg",
+      "title": "Valéry Giscard d’Estaing 1978(3).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Val%C3%A9ry_Giscard_d%E2%80%99Estaing_1978(3).jpg",
+      "credit": "Image:Valéry Giscard d’Estaing 1978.jpg",
+      "license": "Public domain",
+      "year": 1978,
+      "date": "1978",
+      "targetYear": 1974
+    }
+  },
+  "fr-rene-coty": {
+    "current": {
+      "src": "persons/fr-rene-coty-current.jpg",
+      "title": "René Coty - 1954.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Coty_-_1954.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC0",
+      "year": 2019,
+      "date": "2019-03-23",
+      "targetYear": 1954
+    }
+  },
+  "de-joachim-gauck": {
+    "current": {
+      "src": "persons/de-joachim-gauck-current.jpg",
+      "title": "2023-11-28-Joachim Gauck-Maischberger-1624.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023-11-28-Joachim_Gauck-Maischberger-1624.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 4.0",
+      "year": 2023,
+      "date": "2023-11-28",
+      "targetYear": 2012
+    }
+  },
+  "de-horst-kohler": {
+    "current": {
+      "src": "persons/de-horst-kohler-current.jpg",
+      "title": "Horst Köhler.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horst_K%C3%B6hler.jpg",
+      "credit": "IMF website",
+      "license": "Public domain",
+      "year": 2005,
+      "date": "2005-04-18",
+      "targetYear": 2004
+    }
+  },
+  "de-horst-seehofer": {
+    "current": {
+      "src": "persons/de-horst-seehofer-current.jpg",
+      "title": "12-07-17-landtagsprojekt-bayern-RalfR-001.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:12-07-17-landtagsprojekt-bayern-RalfR-001.jpg",
+      "credit": "Yükleyenin kendi çalışması",
+      "license": "CC BY-SA 3.0 de",
+      "year": 2012,
+      "date": "2012-07-17",
+      "targetYear": 2012
+    }
+  },
+  "de-karl-arnold": {
+    "current": {
+      "src": "persons/de-karl-arnold-current.jpg",
+      "title": "Karl Arnold Poster (colour correction) (3x4 cropped).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karl_Arnold_Poster_(colour_correction)_(3x4_cropped).jpg",
+      "credit": "This file was provided to Wikimedia Commons by the Konrad-Adenauer-Stiftung , a German political foundation, as part of a cooperation project .",
+      "license": "CC BY-SA 3.0 de",
+      "year": 1954,
+      "date": "1954",
+      "targetYear": 1949
+    }
+  },
+  "cn-mao-zedung": {
+    "current": {
+      "src": "persons/cn-mao-zedung-current.jpg",
+      "title": "Mao Tse Tung.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mao_Tse_Tung.jpg",
+      "credit": "https://newsroom.ap.org/editorial-photos-videos/detail?itemid=dfab0b3b1ce5da11af9f0014c2589dfb&amp;mediatype=photo",
+      "license": "Public domain",
+      "year": 1950,
+      "date": "1950-11-10",
+      "targetYear": 1949
+    }
+  },
+  "cn-hu-cintao": {
+    "current": {
+      "src": "persons/cn-hu-cintao-current.jpg",
+      "title": "Hu Jintao Cannes2011.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hu_Jintao_Cannes2011.jpg",
+      "credit": "Cannes - França Uploaded by ASDFGH",
+      "license": "CC BY-SA 2.0",
+      "year": 2011,
+      "date": "2011-11-02",
+      "targetYear": 2003
+    }
+  },
+  "cn-liu-saoci": {
+    "current": {
+      "src": "persons/cn-liu-saoci-current.jpg",
+      "title": "Liu Shaoqi in 1959.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liu_Shaoqi_in_1959.jpg",
+      "credit": "Chinese book \"10th Anniversary Photo Collection of the People's Republic of China 1949-1959\" published by 10th Anniversary Photo Collection of the People's Republic of China Editorial Committee.",
+      "license": "Public domain",
+      "year": 1959,
+      "date": "1959",
+      "targetYear": 1959
+    }
+  },
+  "cn-song-cingling": {
+    "current": {
+      "src": "persons/cn-song-cingling-current.jpg",
+      "title": "Soong Ching-ling.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soong_Ching-ling.jpg",
+      "credit": "English: (Shōwa 16 [1941]) Saishin Shina yōjinden [The Most Recent Biographies of Important Chinese People], Tokyo: Asahi Shimbun OCLC: 23310651.",
+      "license": "Public domain",
+      "year": 1941,
+      "date": "No later t",
+      "targetYear": 1968
+    }
+  },
+  "cn-cu-de": {
+    "current": {
+      "src": "persons/cn-cu-de-current.jpg",
+      "title": "Zhu De, Commander of PLA.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zhu_De,_Commander_of_PLA.jpg",
+      "credit": "From old photos",
+      "license": "Public domain",
+      "year": 2023,
+      "date": "2023-10-16",
+      "targetYear": 1975
+    }
+  },
+  "cn-yeh-chien-ying": {
+    "current": {
+      "src": "persons/cn-yeh-chien-ying-current.jpg",
+      "title": "Ye Jianying.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ye_Jianying.jpg",
+      "credit": "http://www.usqiaobao.com/images/2009-09/25/xin_2209062514323901426120.jpg",
+      "license": "Public domain",
+      "year": 1955,
+      "date": "1955-08-31",
+      "targetYear": 1978
+    }
+  },
+  "cn-dong-biwu": {
+    "current": {
+      "src": "persons/cn-dong-biwu-current.jpg",
+      "title": "董必武主席.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%91%A3%E5%BF%85%E6%AD%A6%E4%B8%BB%E5%B8%AD.jpg",
+      "credit": "http://xztzb.gov.cn/renshi/162242541025.shtml",
+      "license": "Public domain",
+      "year": 1970,
+      "date": "早于1970年代",
+      "targetYear": 1968
+    }
+  },
+  "ru-dmitri-medvedev": {
+    "current": {
+      "src": "persons/ru-dmitri-medvedev-current.jpg",
+      "title": "Dmitry Medvedev (2026-02-06).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dmitry_Medvedev_(2026-02-06).jpg",
+      "credit": "http://kremlin.ru/events/president/news/79109/photos/85235",
+      "license": "CC BY 4.0",
+      "year": 2026,
+      "date": "2026-02-06",
+      "targetYear": 2008
+    }
+  },
+  "gb-ii-elizabeth": {
+    "current": {
+      "src": "persons/gb-ii-elizabeth-current.jpg",
+      "title": "Queen Elizabeth II official portrait for 1959 tour (retouched) (cropped) (3-to-4 aspect ratio).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped)_(3-to-4_aspect_ratio).jpg",
+      "credit": "Flickr : Queen Elizabeth II wearing crown, blue sash and pink gown Bu rötuşlanmış bir resim olup, resmin özgün hâli üzerinde oynama yapılarak elde edilmiştir. Resimdeki düzenlemeler nagualdesign tarafından yapılmıştır.",
+      "license": "Public domain",
+      "year": 1958,
+      "date": "Aralık 195",
+      "targetYear": 1952
+    }
+  },
+  "gb-vi-george": {
+    "current": {
+      "src": "persons/gb-vi-george-current.jpg",
+      "title": "King George VI LOC matpc.14736 (cleaned).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_George_VI_LOC_matpc.14736_(cleaned).jpg",
+      "credit": "Bu Görüntü, Amerika Birleşik Devletleri Kongre Kütüphanesi 'nin dijital ID numarası matpc.14736 olan Baskılar ve Fotoğraflar Bölümü içerisinden ulaşılabilir. Bu etiket, ekli çalışmanın telif hakkı durumunu göstermez. Nor",
+      "license": "Public domain",
+      "year": 1938,
+      "date": "Orijinal: ",
+      "targetYear": 1936
+    }
+  }
+}

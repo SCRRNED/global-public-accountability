@@ -1,0 +1,5 @@
+// Top-level build file. Versions are pinned; everything is free/open tooling
+// (Android Gradle Plugin + Google Maven, no paid services, no proprietary SDKs).
+plugins {
+    id 'com.android.application' version '8.5.2' apply false
+}
