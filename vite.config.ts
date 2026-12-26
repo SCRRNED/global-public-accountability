@@ -36,7 +36,11 @@ export default defineConfig({
           { src: "icons/icon-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
         ],
       },
+      // `mode: "development"` keeps the generated service worker unminified.
+      // The minifier crashes on low-memory Android/Termux builds; the SW is a
+      // few KB, so shipping it unminified is harmless.
       workbox: {
+        mode: "development",
         maximumFileSizeToCacheInBytes: 12 * 1024 * 1024,
         globPatterns: ["**/*.{js,css,html,svg,png,woff2,json}"],
         navigateFallback: "index.html",
@@ -45,7 +49,7 @@ export default defineConfig({
       devOptions: {
         enabled: false,
       },
-    }),
+    } as never),
   ],
   build: {
     target: "es2019",

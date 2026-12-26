@@ -76,6 +76,19 @@ export interface PersonImages {
   atStart?: PersonImage;
 }
 
+export interface SocialAccount {
+  label: string;
+  url: string;
+}
+
+/** A publicly declared asset statement (only stored when a source is known). */
+export interface AssetDeclaration {
+  year: number;
+  url?: string;
+  sourceId?: string;
+  note?: string;
+}
+
 export interface Person {
   id: string;
   name: string;
@@ -87,6 +100,12 @@ export interface Person {
   /** Portraits fetched by scripts/fetch-person-images.py (merged at data build). */
   images?: PersonImages;
   wikipedia?: string;
+  /** Official website, only when the office/person publishes one. */
+  officialWebsite?: string;
+  /** Public social-media accounts, only when officially published. */
+  socialMedia?: SocialAccount[];
+  /** Published asset declarations, only when a source document is known. */
+  assetDeclarations?: AssetDeclaration[];
 }
 
 /** A held office (president, PM, minister, ...) over a date range. */
@@ -176,6 +195,55 @@ export interface PresentValueInput {
   isUSD?: boolean;
 }
 
+// ----------------------------------------------------------------------------
+// Verification — one status per record, derived from its cited sources.
+// ----------------------------------------------------------------------------
+export type VerificationStatus =
+  | "official-verified"
+  | "multi-source"
+  | "citizen-reported"
+  | "pending"
+  | "insufficient"
+  | "conflicting"
+  | "stale";
+
+export interface VerificationRecord {
+  status: VerificationStatus;
+  /** Where the verification comes from, e.g. "Sayıştay 2022 report p.44". */
+  method?: string;
+  officialDocument?: boolean;
+  sourceIds?: string[];
+  secondSourceIds?: string[];
+  lastChecked?: string;
+  note?: string;
+}
+
+export interface PublicDocumentRef {
+  title: string;
+  url: string;
+  date?: string;
+  sourceId?: string;
+  kind?: "tender" | "contract" | "audit" | "statement" | "report" | "other";
+}
+
+export interface BudgetRevision {
+  year: number;
+  amountLocal?: number;
+  amountUSD?: number;
+  currency?: string;
+  note?: string;
+  sourceId?: string;
+}
+
+/** How an actor relates to a project (a project can outlive one office term). */
+export type ProjectActorRole = "proposed" | "implemented" | "completed" | "supervised" | "involved";
+
+export interface ProjectActorLink {
+  personId: string;
+  role: ProjectActorRole;
+  note?: string;
+}
+
 export interface Decision {
   id: string;
   countryId: string;
@@ -215,6 +283,35 @@ export interface Decision {
   assumptions: string[];
   sourceIds: string[];
   relatedDecisionIds?: string[];
+  /** Explicit actor roles (proposer, implementer, completer) when documented. */
+  actorRoles?: ProjectActorLink[];
+  subContractors?: string[];
+  tenderDocuments?: PublicDocumentRef[];
+  /** Documented budget revisions over time. */
+  budgetRevisions?: BudgetRevision[];
+  /** Record-level verification, overrides the source-derived status. */
+  verification?: VerificationRecord;
+}
+
+/** Runtime institution profile, derived from projects and promises. */
+export interface Institution {
+  key: string;
+  name: string;
+  countryIds: string[];
+  actorIds: string[];
+  projectIds: string[];
+  promiseIds: string[];
+  announcedUSD: number;
+  realizedUSD: number;
+  excessUSD: number;
+  completed: number;
+  ongoing: number;
+  cancelled: number;
+  delayed: number;
+  other: number;
+  sourceIds: string[];
+  years: number[];
+  categories: string[];
 }
 
 /** Annual macro time-series used by the calculation engine. */
@@ -272,7 +369,17 @@ export interface Dataset {
 // Runtime helper types
 // ----------------------------------------------------------------------------
 export interface SearchHit {
-  kind: "country" | "person" | "decision" | "year" | "promise" | "institution";
+  kind:
+    | "country"
+    | "person"
+    | "decision"
+    | "year"
+    | "promise"
+    | "institution"
+    | "contractor"
+    | "city"
+    | "source"
+    | "complaint";
   id: string;
   title: string;
   subtitle: string;

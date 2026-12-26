@@ -33,6 +33,7 @@ export function AssistantScreen() {
       promises: repo.promises,
       years,
       terms: repo.terms,
+      sources: repo.sources,
     };
   }, [repo]);
 
@@ -58,8 +59,8 @@ export function AssistantScreen() {
   };
 
   const chips = tr
-    ? ["En çok zarar verenler", "Geciken projeler", "Recep Tayyip Erdoğan'ın projeleri", "Türkiye ekonomisi", "Eksik veriler", "Marmaray aşımı"]
-    : ["Most damaging", "Delayed projects", "Donald Trump projects", "United States economy", "Missing data", "HS2 overrun"];
+    ? ["Geciken projeler", "Dönem karşılaştır", "Recep Tayyip Erdoğan'ın projeleri", "Türkiye ekonomisi", "Eksik veriler", "Marmaray aşımı"]
+    : ["Delayed projects", "Compare terms", "Donald Trump projects", "United States economy", "Missing data", "HS2 overrun"];
 
   return (
     <div>
@@ -74,7 +75,7 @@ export function AssistantScreen() {
 
       <div className="chat-box card-block" aria-live="polite">
         {msgs.length === 0 && (
-          <p className="muted">{tr ? "Bir kişinin adını, bir projeyi veya bir ülkeyi sorun. Örnek: \"Marmaray\", \"En çok zarar verenler\", \"Türkiye ekonomisi\", \"Eksik veriler\"." : "Ask about a person, a project or a country. E.g. \"HS2\", \"Most damaging\", \"United States economy\", \"Missing data\"."}</p>
+          <p className="muted">{tr ? "Bir kişinin adını, bir projeyi veya bir ülkeyi sorun. Örnek: \"Marmaray\", \"Dönem karşılaştır\", \"Türkiye ekonomisi\", \"Eksik veriler\"." : "Ask about a person, a project or a country. E.g. \"HS2\", \"Compare terms\", \"United States economy\", \"Missing data\"."}</p>
         )}
         {msgs.map((m, i) => (
           <div key={i} className={`chat-msg ${m.role}`}>

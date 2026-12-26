@@ -396,3 +396,16 @@ textarea { resize: vertical; width: 100%; }
 @media (max-width: 640px) { .form-row { grid-template-columns: 1fr; } }
 .error-text { color: #f87171; font-size: .9rem; }
 .rank-person-line { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
+
+/* ---- Extended modules: actors / budgets / institutions / compare ---- */
+.actors-table { min-width: 1050px; }
+.token-missing { color: var(--warn); font-size: .82em; font-style: italic; }
+.overrun-pos { color: var(--danger); font-weight: 700; }
+.selected-row td { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.complaint-history { margin-top: .5rem; }
+.complaint-history summary { cursor: pointer; }
+.badge-verification { white-space: nowrap; }
+@media (max-width: 640px) {
+  .hero-stats > div { min-width: 88px; padding: 10px 12px; }
+  .data-table { font-size: .85rem; }
+}

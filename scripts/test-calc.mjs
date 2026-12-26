@@ -24,6 +24,11 @@ async function bundleLib(entry, name) {
 const actorStats = await bundleLib("src/lib/actorStats.ts", "actorstats");
 const complaintsLib = await bundleLib("src/lib/complaints.ts", "complaints");
 const assistant = await bundleLib("src/lib/assistant.ts", "assistant");
+const verification = await bundleLib("src/lib/verification.ts", "verification");
+const institutionsLib = await bundleLib("src/lib/institutions.ts", "institutions");
+const metricsLib = await bundleLib("src/lib/metrics.ts", "metrics");
+const compareLib = await bundleLib("src/lib/compare.ts", "compare");
+const budgetLib = await bundleLib("src/lib/budget.ts", "budget");
 
 const data = JSON.parse(readFileSync("public/data/dataset.json", "utf8"));
 const macroOf = (id) => data.macro.find((m) => m.countryId === id);
@@ -111,15 +116,86 @@ const sim = complaintsLib.findSimilar(
   [{ id: "c1", title: "Kaldırım işgali yayaları zorluyor", description: "Kaldırımlar araçlar tarafından işgal ediliyor yaya güvenliği tehlikede", category: "transport", status: "open", supports: 0, createdAt: "", updatedAt: "" }],
   "Kaldırım işgali ve yaya güvenliği", "Araçlar kaldırımları işgal ediyor yayalar zorlanıyor");
 check("similar complaint detection", sim.length === 1 && sim[0].score >= 0.25);
-const aData = { persons: data.persons, countries: data.countries, decisions: data.decisions, promises: data.promises ?? [], years: data.years, terms: data.terms };
+const aData = { persons: data.persons, countries: data.countries, decisions: data.decisions, promises: data.promises ?? [], years: data.years, terms: data.terms, sources: data.sources };
 const aPerson = assistant.answerQuestion("Recep Tayyip Erdoğan projeleri", aData, "tr");
 check("assistant person summary mentions name", aPerson.text.includes("Erdoğan") && aPerson.intent.startsWith("person"), aPerson.intent);
 const aMissing = assistant.answerQuestion("Eksik veriler neler", aData, "tr");
 check("assistant missing-data report", aMissing.intent === "missing-data" && aMissing.text.includes("Toplam kişi"), aMissing.intent);
 const aUnknown = assistant.answerQuestion("Bugün hava nasıl olacak", aData, "tr");
 check("assistant refuses unknown (no fabrication)", aUnknown.intent === "fallback", aUnknown.intent);
-const aRank = assistant.answerQuestion("En çok zarar verenler", aData, "tr");
-check("assistant ranking intent", aRank.intent === "ranking" && aRank.cites.length >= 1, aRank.intent);
+const aRank = assistant.answerQuestion("En büyük bütçeli projeler", aData, "tr");
+check("assistant largest-budget intent", aRank.intent === "largest-budget" && aRank.cites.length >= 1, aRank.intent);
+const aCompare = assistant.answerQuestion("Dönem karşılaştır", aData, "tr");
+check("assistant term comparison intent", aCompare.intent === "term-compare" && aCompare.cites.length >= 1, aCompare.intent);
+
+// --- Extended modules: verification, institutions, metrics, compare, budget ---
+console.log("\nExtended module tests\n");
+const sourceMap = new Map(data.sources.map((s) => [s.id, s]));
+const countryMap = new Map(data.countries.map((c) => [c.id, c]));
+const marmarayDecision = decOf("tr-marmaray");
+const vMarmaray = verification.recordVerification(marmarayDecision, sourceMap, 2026, { ongoing: false });
+check("verification: sourced project is verified", ["official-verified", "multi-source"].includes(vMarmaray.status), vMarmaray.status);
+const vEmpty = verification.recordVerification({ sourceIds: [] }, sourceMap, 2026);
+check("verification: no source => insufficient", vEmpty.status === "insufficient", vEmpty.status);
+const gaps = verification.projectGaps(marmarayDecision, sourceMap);
+check("gaps: contractor listed as missing", gaps.items.some((g) => g.key === "contractor" && g.state === "missing"));
+
+const institutions = institutionsLib.buildInstitutions(data.decisions, data.promises ?? [], new Map(data.persons.map((p) => [p.id, p])), 2026);
+check("institutions built", institutions.length > 10, String(institutions.length));
+check("institution keys unique", new Set(institutions.map((i) => i.key)).size === institutions.length);
+check("every institution has a project or promise", institutions.every((i) => i.projectIds.length + i.promiseIds.length > 0));
+check("no institution has negative budget", institutions.every((i) => i.announcedUSD >= 0 && i.realizedUSD >= 0));
+
+const termsByPerson = new Map();
+for (const t of data.terms) {
+  if (!termsByPerson.has(t.personId)) termsByPerson.set(t.personId, []);
+  termsByPerson.get(t.personId).push(t);
+}
+const met = metricsLib.actorMetrics({
+  personId: "tr-erdogan",
+  person: data.persons.find((p) => p.id === "tr-erdogan"),
+  currentYear: 2026,
+  terms: termsByPerson.get("tr-erdogan") ?? [],
+  decisions: data.decisions,
+  promises: data.promises ?? [],
+  sourceMap,
+  complaints: [],
+});
+check("metrics: project count matches actorStats", met.projectsTotal === erStats.projectsTotal, `${met.projectsTotal}/${erStats.projectsTotal}`);
+check("metrics: coverage between 0 and 1", met.gaps.ratio >= 0 && met.gaps.ratio <= 1);
+check("metrics: all numbers finite", Object.values(met).every((v) => typeof v !== "number" || Number.isFinite(v)));
+
+const cmp = compareLib.compareTerms({
+  countryId: "TR",
+  terms: data.terms,
+  decisions: data.decisions,
+  promises: data.promises ?? [],
+  personMap: new Map(data.persons.map((p) => [p.id, p])),
+  sourceMap,
+  complaints: [],
+  currentYear: 2026,
+});
+check("term comparison: TR rows exist", cmp.length > 0, String(cmp.length));
+check("term comparison: sorted by start year", cmp.every((r, i) => i === 0 || cmp[i - 1].startYear <= r.startYear));
+check("term comparison: coverage bounded", cmp.every((r) => r.coverage >= 0 && r.coverage <= 1));
+
+const brows = budgetLib.budgetRows(data.decisions, countryMap, sourceMap, 2026);
+check("budget rows cover all decisions", brows.length === data.decisions.length);
+const btot = budgetLib.budgetTotals(brows);
+check("budget totals: withBoth <= count", btot.withBoth <= btot.count && btot.withBoth >= 1);
+check("budget totals: overrun only when both budgets exist", btot.overrunCount <= btot.withBoth);
+
+// --- Referential integrity ---
+console.log("\nData integrity tests\n");
+const knownPersonIds = new Set(data.persons.map((p) => p.id));
+const knownSourceIds = new Set(data.sources.map((s) => s.id));
+check("decision ids unique", new Set(data.decisions.map((d) => d.id)).size === data.decisions.length);
+check("all decision actors exist", data.decisions.every((d) => d.actorIds.every((a) => knownPersonIds.has(a))));
+check("all decision sources exist", data.decisions.every((d) => d.sourceIds.every((s) => knownSourceIds.has(s))));
+check("all promise persons exist", (data.promises ?? []).every((p) => knownPersonIds.has(p.personId)));
+check("all promise sources exist", (data.promises ?? []).every((p) => p.sourceIds.every((s) => knownSourceIds.has(s))));
+check("all term persons exist", data.terms.every((t) => knownPersonIds.has(t.personId)));
+check("all term parties exist", data.terms.every((t) => !t.partyId || data.parties.some((p) => p.id === t.partyId)));
 
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

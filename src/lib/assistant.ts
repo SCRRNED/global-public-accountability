@@ -4,11 +4,13 @@
 // says so explicitly and lists what it can answer instead. Every numeric
 // claim is traceable to a record page via the returned citations.
 // ============================================================================
-import type { Country, Decision, Person, Promise as PromiseRec, Term, YearRecord } from "@/data/types";
+import type { Country, Decision, Person, Promise as PromiseRec, Source, Term, YearRecord } from "@/data/types";
 import { formatCompactUSD, formatPercent } from "@/lib/format";
 import { actorStats } from "@/lib/actorStats";
-import { rankPersons, displayScore } from "@/lib/score";
+import { buildInstitutions } from "@/lib/institutions";
+import { compareTerms } from "@/lib/compare";
 import { COMPLAINT_CATEGORIES } from "@/lib/complaints";
+import { recordVerification } from "@/lib/verification";
 
 export interface AssistantData {
   persons: Person[];
@@ -17,6 +19,7 @@ export interface AssistantData {
   promises: PromiseRec[];
   years: YearRecord[];
   terms: Term[];
+  sources: Source[];
 }
 
 export interface AssistantCite {
@@ -45,6 +48,7 @@ export function answerQuestion(rawQ: string, data: AssistantData, lang: "tr" | "
   const q = fold(rawQ || "");
   const personById = new Map(data.persons.map((p) => [p.id, p]));
   const countryById = new Map(data.countries.map((c) => [c.id, c]));
+  const sourceMap = new Map(data.sources.map((s) => [s.id, s]));
 
   const findPerson = (): Person | null => {
     let best: Person | null = null;
@@ -93,14 +97,6 @@ export function answerQuestion(rawQ: string, data: AssistantData, lang: "tr" | "
         `Documented budgets: announced ${money(st.announcedBudgetUSD)}, realized ${money(st.realizedUSD)}, documented excess ${money(st.excessUSD)} (${st.overrunCount} projects over budget), documented loss ${money(st.lossUSD)}.`
       ));
     }
-    if (st.projectsTotal > 0) {
-      const dmg = displayScore(actorStatsScore(p.id, data));
-      lines.push(L(
-        `Kamu zararı puanı (belgeli rakamlardan): ${dmg}. Negatif puan büyüdükçe belgeli zarar artar; yöntem sıralama sayfasında açıklanmıştır.`,
-        `Public-damage score (from documented figures): ${dmg}. More negative means greater documented harm; the method is explained on the ranking page.`
-      ));
-      cites.push({ label: L("Zarar sıralaması", "Damage ranking"), url: "/ranking" });
-    }
     if (st.promisesTotal > 0) {
       lines.push(L(
         `Vaat takibi: ${st.promisesTotal} vaat — ${st.promisesCompleted} tamamlanan, ${st.promisesInProgress} sürüyor/planlı, ${st.promisesPartial} kısmi, ${st.promisesCancelled} iptal, ${st.promisesUnverified} doğrulanamadı.`,
@@ -121,11 +117,6 @@ export function answerQuestion(rawQ: string, data: AssistantData, lang: "tr" | "
     }
     return { text: lines.join("\n"), cites };
   };
-
-  function actorStatsScore(personId: string, d: AssistantData): number {
-    const deaths = rankPersons(d.decisions, "total").find((r) => r.personId === personId);
-    return deaths ? deaths.totalPoints : 0;
-  }
 
   const person = findPerson();
 
@@ -170,16 +161,77 @@ export function answerQuestion(rawQ: string, data: AssistantData, lang: "tr" | "
     return { text: s.text, cites: s.cites, intent: "person-summary" };
   }
 
-  // 2) Ranking
-  if (/(en cok zarar|most damaging|damage ranking|zarar siralamasi|en zararli)/.test(q)) {
-    const top = rankPersons(data.decisions, "total").slice(0, 5);
+  // 2) Objective largest records (no subjective verdict)
+  if (/(en buyuk butce|en yuksek butce|largest budget|highest budget|en cok harcama)/.test(q)) {
+    const top = [...data.decisions]
+      .filter((d) => d.realizedCostUSD || d.initialBudgetUSD)
+      .sort((a, b) => (b.realizedCostUSD ?? b.initialBudgetUSD ?? 0) - (a.realizedCostUSD ?? a.initialBudgetUSD ?? 0))
+      .slice(0, 5);
     const text = top
-      .map((r, i) => {
-        const p = personById.get(r.personId);
-        return `${i + 1}. ${p?.name ?? r.personId} — ${displayScore(r.totalPoints)} (${L("aşım", "excess")} ${money(r.excessUSD)})`;
-      })
+      .map((d, i) => `${i + 1}. ${d.title} (${d.year}) — ${money(d.realizedCostUSD ?? d.initialBudgetUSD)}`)
       .join("\n");
-    return { text: L("Belgeli kamu zararı en yüksek ilk 5:\n", "Top 5 by documented public damage:\n") + text, cites: [{ label: L("Tam sıralama", "Full ranking"), url: "/ranking" }], intent: "ranking" };
+    return {
+      text: L("Belgeli tutarı en yüksek 5 proje (bu bir başarı sıralaması değildir):\n", "Top 5 projects by documented amount (this is not a success ranking):\n") + text,
+      cites: [{ label: L("Veri tabloları", "Data tables"), url: "/ranking" }],
+      intent: "largest-budget",
+    };
+  }
+
+  // 2b) Term comparison
+  if (/(donem karsilastir|term comparison|karsilastir|compare terms)/.test(q)) {
+    const country = findCountry();
+    const cid = country?.id ?? "TR";
+    const rows = compareTerms({
+      countryId: cid,
+      terms: data.terms,
+      decisions: data.decisions,
+      promises: data.promises,
+      personMap: personById,
+      sourceMap,
+      complaints: [],
+      currentYear: 2026,
+    }).slice(-8);
+    if (!rows.length) return { text: L("Bu ülke için görev dönemi kaydı yok.", "No office-term records for this country."), cites: [], intent: "term-compare-none" };
+    const text = rows.map((r) => `• ${r.personName} — ${r.position} (${r.startYear}–${r.endYear ?? "…"}): ${r.projectsAttributed} ${L("proje", "projects")}, ${money(r.announcedUSD)} ${L("açıklanan", "announced")}, ${money(r.realizedUSD)} ${L("gerçekleşen", "realized")}`).join("\n");
+    return {
+      text: L(`${country?.name ?? cid} — son dönemlerin belgeli kayıtları:\n`, `${country?.name ?? cid} — documented records of recent terms:\n`) + text,
+      cites: [{ label: L("Dönem karşılaştırması", "Term comparison"), url: `/compare?country=${cid}` }],
+      intent: "term-compare",
+    };
+  }
+
+  // 2c) Budget changes / revisions
+  if (/(butce degis|butce revizyon|budget revision|butce artis|butce artisi)/.test(q)) {
+    const revised = data.decisions.filter((d) => (d.budgetRevisions ?? []).length > 0);
+    if (!revised.length) {
+      return {
+        text: L("Sistemde belgeli bütçe revizyonu kaydı bulunmuyor. Bütçe revizyonları yalnızca resmî belgeyle eklenir.", "No documented budget revisions exist in the dataset. Revisions are added only with an official document."),
+        cites: [{ label: L("Bütçe", "Budget"), url: "/budgets" }],
+        intent: "budget-revisions-none",
+      };
+    }
+    const text = revised.slice(0, 8).map((d) => `• ${d.title}: ${(d.budgetRevisions ?? []).map((r) => `${r.year} ${r.amountUSD ? money(r.amountUSD) : r.amountLocal ?? ""}`).join(", ")}`).join("\n");
+    return { text: L("Belgeli bütçe revizyonları:\n", "Documented budget revisions:\n") + text, cites: [{ label: L("Bütçe", "Budget"), url: "/budgets" }], intent: "budget-revisions" };
+  }
+
+  // 2d) Institution profile
+  const institutions = buildInstitutions(data.decisions, data.promises, personById, 2026);
+  let bestInst: (typeof institutions)[number] | null = null;
+  let bestInstScore = 0;
+  for (const inst of institutions) {
+    const nf = fold(inst.name);
+    if (nf.length >= 5 && q.includes(nf) && nf.length > bestInstScore) {
+      bestInst = inst;
+      bestInstScore = nf.length;
+    }
+  }
+  if (bestInst) {
+    const lines = [
+      L(`${bestInst.name} — ${bestInst.projectIds.length} proje, ${bestInst.promiseIds.length} vaat kaydı.`, `${bestInst.name} — ${bestInst.projectIds.length} project, ${bestInst.promiseIds.length} promise records.`),
+      L(`Açıklanan bütçe: ${money(bestInst.announcedUSD)}, gerçekleşen: ${money(bestInst.realizedUSD)}, belgeli aşım: ${money(bestInst.excessUSD)}.`, `Announced budget: ${money(bestInst.announcedUSD)}, realized: ${money(bestInst.realizedUSD)}, documented overrun: ${money(bestInst.excessUSD)}.`),
+      L(`Durum: ${bestInst.completed} tamamlanan, ${bestInst.ongoing} süren, ${bestInst.delayed} gecikmede, ${bestInst.cancelled} iptal.`, `Status: ${bestInst.completed} completed, ${bestInst.ongoing} ongoing, ${bestInst.delayed} delayed, ${bestInst.cancelled} cancelled.`),
+    ];
+    return { text: lines.join("\n"), cites: [{ label: bestInst.name, url: `/institution/${bestInst.key}` }], intent: "institution" };
   }
 
   // 3) Delayed projects
@@ -248,6 +300,15 @@ export function answerQuestion(rawQ: string, data: AssistantData, lang: "tr" | "
     const templateBio = data.persons.filter((p) => (p.bio || "").includes("olarak görev yapmaktadır")).length;
     const countriesWithProjects = new Set(data.decisions.map((d) => d.countryId)).size;
     const yearsWithSpending = data.years.filter((y) => (y.spending ?? []).length > 0).length;
+    let official = 0;
+    let insufficient = 0;
+    let pending = 0;
+    for (const d of data.decisions) {
+      const v = recordVerification(d, sourceMap, 2026, { ongoing: d.status === "ongoing" });
+      if (v.status === "official-verified" || v.status === "multi-source") official++;
+      else if (v.status === "insufficient" || v.status === "conflicting") insufficient++;
+      else pending++;
+    }
     const text = [
       L("Veri kapsamı raporu:", "Data coverage report:"),
       `${L("Toplam kişi", "Total persons")}: ${data.persons.length} · ${L("güncel fotoğrafı olmayan", "without current photo")}: ${noPhoto}`,
@@ -255,6 +316,10 @@ export function answerQuestion(rawQ: string, data: AssistantData, lang: "tr" | "
       `${L("Projesi olan ülke", "Countries with projects")}: ${countriesWithProjects}/${data.countries.length}`,
       `${L("Harcama dökümlü yıl kaydı", "Year records with spending breakdown")}: ${yearsWithSpending}/${data.years.length}`,
       `${L("Proje kaydı", "Project records")}: ${data.decisions.length} · ${L("Vaat kaydı", "Promise records")}: ${data.promises.length}`,
+      L(
+        `Kaynak durumu: ${official} proje resmî/çok kaynaklı, ${pending} proje doğrulama bekliyor, ${insufficient} projede kaynak yetersiz. Eksik alanlar tahminle doldurulmaz.`,
+        `Source status: ${official} projects official/multi-source, ${pending} pending verification, ${insufficient} with insufficient sources. Missing fields are never filled by guessing.`
+      ),
     ].join("\n");
     return { text, cites: [{ label: L("Kaynaklar ve kapsam", "Sources & coverage"), url: "/sources" }], intent: "missing-data" };
   }
@@ -283,8 +348,8 @@ export function answerQuestion(rawQ: string, data: AssistantData, lang: "tr" | "
   void COMPLAINT_CATEGORIES;
   return {
     text: L(
-      "Bu sorunun cevabı sistemdeki verilerde bulunamadı. Veri uydurmak yerine şunu yapabilirim:\n• Bir kişinin adını yazın → profil özeti, projeleri ve vaatleri\n• Bir proje adı yazın → bütçe ve aşım bilgisi\n• \"En çok zarar verenler\", \"geciken projeler\" yazın\n• Bir ülke adı + \"ekonomisi\" yazın → güncel makro veriler\n• \"Eksik veriler\" yazın → kapsam raporu",
-      "The answer to this question was not found in the dataset. Instead of inventing data, I can:\n• Type a person's name → profile summary, projects and promises\n• Type a project name → budget and overrun info\n• Type \"most damaging\" or \"delayed projects\"\n• Type a country name + \"economy\" → latest macro data\n• Type \"missing data\" → coverage report"
+      "Bu sorunun cevabı sistemdeki verilerde bulunamadı. Veri uydurmak yerine şunu yapabilirim:\n• Bir kişinin adını yazın → profil özeti, projeleri ve vaatleri\n• Bir proje veya kurum adı yazın → bütçe ve aşım bilgisi\n• \"Geciken projeler\", \"dönem karşılaştır\" veya \"bütçe revizyonu\" yazın\n• Bir ülke adı + \"ekonomisi\" yazın → güncel makro veriler\n• \"Eksik veriler\" yazın → kapsam raporu",
+      "The answer to this question was not found in the dataset. Instead of inventing data, I can:\n• Type a person's name → profile summary, projects and promises\n• Type a project or institution name → budget and overrun info\n• Type \"delayed projects\", \"compare terms\" or \"budget revisions\"\n• Type a country name + \"economy\" → latest macro data\n• Type \"missing data\" → coverage report"
     ),
     cites: [],
     intent: "fallback",

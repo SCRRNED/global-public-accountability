@@ -17,13 +17,35 @@ on Android (same code base, bundled in a zero-dependency WebView shell).
 
 ## Features
 
+- **Actor directory (all offices)** — head of state, head of government, ministers,
+  MPs/senators, mayors, governors, party leaders and local councils in one searchable
+  list. Filter by office category, country, term period and project category; sort only
+  by explicitly named counts/sums (project count, documented budget, overrun, promises,
+  data coverage).
+- **Actor profiles** — offices and terms (history preserved), party, photos, biography,
+  related projects with raw budget figures, promises with evidence, office chain
+  (predecessor/successor), co-actors, related institutions, device-local complaints,
+  and a field-by-field **data-gap indicator** (recorded / not disclosed / unverified).
+- **Public budget & spending module** — announced vs realized amounts kept apart,
+  original currency preserved, USD shown only via documented amounts or documented FX
+  rates, documented overruns, financing source, contractor, and annual documented
+  spending from country year-records with quality flags.
+- **Institution pages** — generated only from institutions named in project/promise
+  records: projects, documented budgets, related actors, sources and missing-field list.
+- **Term comparison** — the same office or country across successive administrations:
+  projects inside the term, budgets, promises, complaints. No winner is declared and no
+  delta score is invented.
+- **Verification system** — every record gets a source-derived status: official-verified,
+  multi-source, citizen-reported, pending, insufficient, conflicting or stale (ongoing
+  records whose newest source is older than 5 years).
 - **Country + year explorer** — pick a country and a year; see head of state /
   government, ruling parties, system of government, economy (GDP, inflation, debt,
   growth, unemployment), spending breakdown by category, and notable events.
-- **Politician profiles** — full office history (past + current), governments served,
-  related decisions, and the economic context during their tenure.
-- **Decision case pages** — purpose, institution, actors, initial budget vs realised
-  cost, cost overrun, completion, benefits, sources.
+- **Project case pages** — purpose, institution, actor roles (proposer/implementer/
+  completer), initial budget vs realised cost, budget revisions, tender documents,
+  subcontractors, completion, benefits, data gaps, sources.
+- **Project directory** — filter by country, status (11 states), category, verification
+  status and free text; sort by year, amount or overrun rate.
 - **Present-value engine (methods A–G):**
   - **A** Inflation update to today (purchasing-power equivalent)
   - **B** FX equivalent (past vs current exchange rates)
@@ -35,7 +57,17 @@ on Android (same code base, bundled in a zero-dependency WebView shell).
   
   Every calculation shows its formula, source series, period and assumptions.
   Sparse macro series are linearly interpolated between anchors and flagged.
-- **Global search** — countries, people, decisions, years ("Türkiye 2010", "HS2", …).
+- **Global search** — countries, actors, projects, years, promises, institutions,
+  contractors, cities, sources and your own local complaints, grouped by category.
+- **Citizen complaints** — 16 categories, attach actor/institution/project, photo/video/
+  document links, support counter, follow switch, official reply + reply date, update
+  history, duplicate suggestion, and petition export. Stored on the device only and
+  never published; personal data is masked before saving.
+- **Promise tracker** — promise statuses with evidence notes and source links; never
+  presented as fulfilled without a document or project record.
+- **Data assistant** — deterministic, source-cited answers over the bundled dataset:
+  profiles, budgets, largest documented amounts, delays, term comparisons, institutions,
+  budget revisions and data coverage. It refuses to invent data and gives no verdicts.
 - **Sources & evidence library** — World Bank, IMF, OECD, national statistics
   offices, audit institutions (Sayıştay, NAO…), parliaments, open data.
 - **Hold to account** — share research, suggest documents / report data errors via
@@ -57,7 +89,7 @@ Production build (type-checks, then builds the static site + PWA):
 ```bash
 npm run build          # -> dist/
 npm run preview        # serve dist/ locally on :4173
-npm test               # calculation-engine smoke tests (17 assertions)
+npm test               # engine + module + data-integrity tests (62 assertions)
 ```
 
 ## Publish free (static hosting, no server cost)
@@ -110,9 +142,23 @@ side-loading / F-Droid (free) work without it.
 ## Data
 
 Single source of truth: [`scripts/build-data.mjs`](scripts/build-data.mjs) →
-`public/data/dataset.json` (8 countries, 33 people, 17 decision cases, 24
-year-records, 30 sources in the seed). Run `npm run data:build` after editing;
-the script fails on broken references.
+`public/data/dataset.json` (194 countries, 2 752 people, 3 205 office terms,
+160 project records, 36 promises, 985 year-records, 176 sources in the seed).
+Run `npm run data:build` after editing; `npm test` also verifies referential
+integrity and the new module logic.
+
+### Data model extensions
+
+Records can carry optional, fully backwards-compatible fields:
+
+- projects: `actorRoles` (proposer/implementer/completer), `subContractors`,
+  `tenderDocuments`, `budgetRevisions`, `verification`;
+- people: `officialWebsite`, `socialMedia`, `assetDeclarations`;
+- complaints (device): `attachments`, `history`, `following`, `responseDate`.
+
+These fields are **not** filled with invented values. When a field is absent the UI
+prints "not disclosed" in the data-gap panel. Institutions, verification statuses and
+actor metrics are derived at runtime — there is no fake table behind them.
 
 Seed honesty notes: macro figures are approximate annual values from the cited
 multilateral/national sources; category spending splits that could not be

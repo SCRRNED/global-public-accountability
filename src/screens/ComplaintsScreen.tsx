@@ -14,6 +14,7 @@ import {
   redactPII,
   saveComplaints,
   validateComplaintInput,
+  withHistory,
   type Complaint,
   type ComplaintStatus,
 } from "@/lib/complaints";
@@ -32,6 +33,9 @@ export function ComplaintsScreen() {
   const [city, setCity] = useState("");
   const [countryId, setCountryId] = useState("TR");
   const [evidenceUrl, setEvidenceUrl] = useState("");
+  const [photoUrl, setPhotoUrl] = useState("");
+  const [videoUrl, setVideoUrl] = useState("");
+  const [noteDraft, setNoteDraft] = useState<Record<string, string>>({});
   const [description, setDescription] = useState("");
   const [errors, setErrors] = useState<string[]>([]);
   const [similar, setSimilar] = useState<{ complaint: Complaint; score: number }[]>([]);
@@ -87,20 +91,36 @@ export function ComplaintsScreen() {
       city: city.trim() || undefined,
       countryId,
       evidenceUrl: evidenceUrl.trim() || undefined,
+      attachments: [
+        ...(photoUrl.trim() ? [{ type: "photo" as const, url: photoUrl.trim() }] : []),
+        ...(videoUrl.trim() ? [{ type: "video" as const, url: videoUrl.trim() }] : []),
+        ...(evidenceUrl.trim() ? [{ type: "link" as const, url: evidenceUrl.trim() }] : []),
+      ],
       status: "open",
       supports: 0,
+      following: true,
       createdAt: now,
       updatedAt: now,
+      history: [{ at: now, note: tr ? "Kayıt oluşturuldu" : "Record created" }],
     };
     setSimilar(findSimilar(list, c.title, c.description));
     setList([c, ...list]);
     setTitle("");
     setDescription("");
     setEvidenceUrl("");
+    setPhotoUrl("");
+    setVideoUrl("");
   };
 
-  const update = (id: string, patch: Partial<Complaint>) =>
-    setList(list.map((c) => (c.id === id ? { ...c, ...patch, updatedAt: new Date().toISOString() } : c)));
+  /** Patch a complaint; a note (when given) is appended to its history. */
+  const update = (id: string, patch: Partial<Complaint>, note?: string) =>
+    setList(
+      list.map((c) => {
+        if (c.id !== id) return c;
+        const next = { ...c, ...patch, updatedAt: new Date().toISOString() };
+        return note ? withHistory(next, note) : next;
+      }),
+    );
 
   const downloadPetition = (c: Complaint) => {
     const blob = new Blob([complaintToPetitionText(c, lang)], { type: "text/plain;charset=utf-8" });
@@ -185,8 +205,18 @@ export function ComplaintsScreen() {
               </select>
             </label>
           </div>
+          <div className="form-row">
+            <label>
+              {tr ? "Fotoğraf bağlantısı (varsa)" : "Photo link (optional)"}
+              <input type="url" value={photoUrl} onChange={(e) => setPhotoUrl(e.target.value)} placeholder="https://…" />
+            </label>
+            <label>
+              {tr ? "Video bağlantısı (varsa)" : "Video link (optional)"}
+              <input type="url" value={videoUrl} onChange={(e) => setVideoUrl(e.target.value)} placeholder="https://…" />
+            </label>
+          </div>
           <label>
-            {tr ? "Kanıt bağlantısı (varsa)" : "Evidence link (optional)"}
+            {tr ? "Belge / kanıt bağlantısı (varsa)" : "Document / evidence link (optional)"}
             <input type="url" value={evidenceUrl} onChange={(e) => setEvidenceUrl(e.target.value)} placeholder="https://…" />
           </label>
           <label>
@@ -234,22 +264,39 @@ export function ComplaintsScreen() {
                 {` · ${c.createdAt.slice(0, 10)}`}
               </p>
               <p className="complaint-desc">{c.description}</p>
-              {c.evidenceUrl && (
+              {(c.attachments ?? []).length > 0 && (
                 <p className="muted small">
-                  {tr ? "Kanıt: " : "Evidence: "}<a href={c.evidenceUrl} target="_blank" rel="noopener noreferrer">{c.evidenceUrl}</a>
+                  {tr ? "Kanıtlar: " : "Evidence: "}
+                  {(c.attachments ?? []).map((a) => (
+                    <a key={a.url} href={a.url} target="_blank" rel="noopener noreferrer" className="src-chip-sm">
+                      {a.type === "photo" ? "📷" : a.type === "video" ? "🎬" : a.type === "document" ? "📄" : "🔗"} {a.url.slice(0, 40)} ↗
+                    </a>
+                  ))}
                 </p>
               )}
               {c.officialResponse && (
                 <div className="note-box">
                   <strong>{tr ? "Resmi yanıt:" : "Official response:"}</strong>
+                  {c.responseDate && <span className="muted small"> · {c.responseDate.slice(0, 10)}</span>}
                   <p>{c.officialResponse}</p>
                 </div>
               )}
+              {(c.history ?? []).length > 0 && (
+                <details className="complaint-history">
+                  <summary className="muted small">{tr ? "Güncelleme geçmişi" : "Update history"} ({(c.history ?? []).length})</summary>
+                  <ul className="plain-list">
+                    {(c.history ?? []).slice().reverse().map((h, idx) => (
+                      <li key={idx} className="small">{h.at.slice(0, 16).replace("T", " ")} — {h.note}</li>
+                    ))}
+                  </ul>
+                </details>
+              )}
               <div className="filter-row complaint-actions">
                 <button type="button" className="chip-btn" onClick={() => update(c.id, { supports: c.supports + 1 })}>👍 {c.supports}</button>
+                <button type="button" className={"chip-btn" + (c.following ? " active" : "")} onClick={() => update(c.id, { following: !c.following })}>{c.following ? "🔔 " + (tr ? "Takipte" : "Following") : "🔕 " + (tr ? "Takip et" : "Follow")}</button>
                 <label className="muted small">
                   {tr ? "Durum" : "Status"}{" "}
-                  <select value={c.status} onChange={(e) => update(c.id, { status: e.target.value as ComplaintStatus })}>
+                  <select value={c.status} onChange={(e) => update(c.id, { status: e.target.value as ComplaintStatus }, tr ? "Durum değişti: " + e.target.value : "Status changed: " + e.target.value)}>
                     <option value="open">{tr ? "Yanıt bekliyor" : "Awaiting reply"}</option>
                     <option value="responded">{tr ? "Yanıtlandı" : "Responded"}</option>
                     <option value="resolved">{tr ? "Çözüldü" : "Resolved"}</option>
@@ -272,10 +319,36 @@ export function ComplaintsScreen() {
                     className="chip-btn"
                     onClick={() => {
                       const txt = (responseDraft[c.id] ?? "").trim();
-                      if (txt) update(c.id, { officialResponse: redactPII(txt), status: "responded" });
+                      if (txt) {
+                        const at = new Date().toISOString();
+                        update(c.id, { officialResponse: redactPII(txt), status: "responded", responseDate: at }, tr ? "Resmi yanıt kaydedildi" : "Official response recorded");
+                      }
                     }}
                   >
                     {tr ? "Kaydet" : "Save"}
+                  </button>
+                </span>
+              </label>
+              <label className="muted small complaint-response-label">
+                {tr ? "Takip notu ekle (güncelleme geçmişine yazılır):" : "Add a follow-up note (appended to history):"}
+                <span className="complaint-response-row">
+                  <input
+                    value={noteDraft[c.id] ?? ""}
+                    onChange={(e) => setNoteDraft({ ...noteDraft, [c.id]: e.target.value })}
+                    placeholder={tr ? "Örn. kuruma 12.03'te yeniden başvurdum" : "E.g. resubmitted to the institution on 12 Mar"}
+                  />
+                  <button
+                    type="button"
+                    className="chip-btn"
+                    onClick={() => {
+                      const txt = (noteDraft[c.id] ?? "").trim();
+                      if (txt) {
+                        update(c.id, {}, txt);
+                        setNoteDraft({ ...noteDraft, [c.id]: "" });
+                      }
+                    }}
+                  >
+                    {tr ? "Ekle" : "Add"}
                   </button>
                 </span>
               </label>

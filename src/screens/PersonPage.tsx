@@ -1,3 +1,4 @@
+import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { useRepo } from "@/data/RepoContext";
 import { useI18n } from "@/i18n";
@@ -5,19 +6,43 @@ import { DecisionCard, PersonAvatar } from "@/components/Cards";
 import { PartyChips } from "@/components/PartyChip";
 import { PageHeader } from "@/components/Layout";
 import { ShareButtons } from "@/components/ShareButtons";
-import { formatPercent, formatCompactUSD } from "@/lib/format";
-import { personDamage, displayScore } from "@/lib/score";
+import { formatPercent, formatCompactUSD, formatLocal } from "@/lib/format";
 import { actorStats, officeNetwork } from "@/lib/actorStats";
-import type { PersonImage } from "@/data/types";
+import { actorGaps, recordVerification, verificationLabel, gapShort } from "@/lib/verification";
+import { loadComplaints, type Complaint } from "@/lib/complaints";
+import type { PersonImage, VerificationStatus } from "@/data/types";
+
+const VERIF_CLASS: Record<VerificationStatus, string> = {
+  "official-verified": "badge-official",
+  "multi-source": "badge-verified",
+  "citizen-reported": "badge-estimated",
+  pending: "badge-estimated",
+  insufficient: "badge-missing",
+  conflicting: "badge-missing",
+  stale: "badge-estimated",
+};
 
 export function PersonScreen() {
   const { id } = useParams<{ id: string }>();
   const { repo, loading, error } = useRepo();
   const { t, lang } = useI18n();
+  const tr = lang === "tr";
+  const [complaints, setComplaints] = useState<Complaint[]>([]);
+
+  useEffect(() => setComplaints(loadComplaints()), []);
+
+  const person = id && repo ? repo.personMap.get(id) : undefined;
+
+  const related = useMemo(
+    () =>
+      repo && person
+        ? [...repo.decisionMap.values()].filter((d) => d.actorIds.includes(person.id)).sort((a, b) => b.year - a.year)
+        : [],
+    [repo, person],
+  );
 
   if (loading) return <div className="state-box">{t("loading")}</div>;
   if (error) return <div className="state-box error">⚠ {error}</div>;
-  const person = id ? repo?.personMap.get(id) : undefined;
   if (!repo || !person) {
     return (
       <div>
@@ -29,17 +54,29 @@ export function PersonScreen() {
 
   const country = repo.countryMap.get(person.countryId);
   const terms = [...(repo.termsByPerson.get(person.id) ?? [])].sort((a, b) => a.startYear - b.startYear);
-  const related = [...repo.decisionMap.values()].filter((d) => d.actorIds.includes(person.id)).sort((a, b) => b.year - a.year);
   const partyIds = Array.from(new Set(terms.map((x) => x.partyId).filter(Boolean) as string[]));
-  const damage = personDamage(person.id, repo.decisionMap.values());
-  const dScore = displayScore(damage.totalPoints);
-  const stats = actorStats(person.id, repo.decisionMap.values(), repo.promises);
+  const stats = actorStats(person.id, related, repo.promises);
   const network = officeNetwork(person.id, repo.termsByPerson, repo.personMap, repo.terms);
   const myPromises = repo.promisesByPerson.get(person.id) ?? [];
+  const myComplaints = complaints.filter((c) => c.personId === person.id);
+  const gaps = actorGaps({
+    person,
+    terms,
+    decisions: related,
+    promises: myPromises,
+    sourceMap: repo.sourceMap,
+    citizenComplaints: myComplaints.length,
+    citizenResponses: myComplaints.filter((c) => c.status !== "open").length,
+  });
+  const institutions = Array.from(new Set(related.map((d) => d.institution))).map((name) =>
+    repo.institutions.find((i) => i.name === name),
+  ).filter(Boolean);
+  const coActors = Array.from(
+    new Set(related.flatMap((d) => d.actorIds).filter((aid) => aid !== person.id)),
+  ).map((aid) => repo.personMap.get(aid)).filter(Boolean).slice(0, 12);
 
-  // Economic context: year-records overlapping this person's tenure
   const contextYears = (repo.yearsByCountry.get(person.countryId) ?? []).filter((y) =>
-    terms.some((term) => term.startYear <= y.year && y.year <= (term.endYear ?? repo.currentYear))
+    terms.some((term) => term.startYear <= y.year && y.year <= (term.endYear ?? repo.currentYear)),
   );
 
   return (
@@ -50,41 +87,65 @@ export function PersonScreen() {
         <div>
           <div className="profile-sub">
             {country && <Link to={`/country/${country.id}`}>{country.flag} {country.name}</Link>}
-            {person.born && <span className="muted"> · {lang === "tr" ? "Doğum" : "Born"} {person.born}</span>}
+            {person.born && <span className="muted"> · {tr ? "Doğum" : "Born"} {person.born}</span>}
           </div>
           <PartyChips ids={partyIds} />
           <div className="profile-roles">
             {terms.map((term) => (
-              <span key={term.id} className="tag">{term.position}: {term.startYear}–{term.endYear ?? (lang === "tr" ? "günümüz" : "present")}</span>
+              <span key={term.id} className="tag">{term.position}: {term.startYear}–{term.endYear ?? (tr ? "günümüz" : "present")}</span>
             ))}
           </div>
           <ShareButtons title={person.name + " — " + t("app.name")} />
           <div className="filter-row" style={{ marginTop: 8 }}>
             <Link className="chip-btn" to={`/complaints?person=${person.id}`}>⚠ {t("actor.complainBtn")}</Link>
-            <Link className="chip-btn" to={`/accountability?subject=${encodeURIComponent(lang === "tr" ? "Düzeltme: " + person.name : "Correction: " + person.name)}`}>✏ {t("actor.correctBtn")}</Link>
+            <Link className="chip-btn" to={`/accountability?subject=${encodeURIComponent((tr ? "Düzeltme: " : "Correction: ") + person.name)}`}>✏ {t("actor.correctBtn")}</Link>
           </div>
         </div>
       </div>
+
+      {/* Data-gap indicator — one block per profile */}
+      <section className="card-block">
+        <h2>{tr ? "Veri eksikliği göstergesi" : "Data-gap indicator"}</h2>
+        <p className="muted small">
+          {tr
+            ? "Aşağıdaki alanlar bu profilde kayıtlı, kamuya açıklanmamış veya doğrulanamamış olarak ayrı gösterilir. Eksik alanlar tahminle doldurulmaz."
+            : "Each field below is marked as recorded, not publicly disclosed, or not verified. Missing fields are never filled by guessing."}
+        </p>
+        <div className="kpi-grid">
+          <div className="kpi"><div className="kpi-label">{tr ? "Kayıtlı alan" : "Recorded fields"}</div><div className="kpi-value">{gaps.present}/{gaps.items.length}</div></div>
+          <div className="kpi"><div className="kpi-label">{tr ? "Kamuya açıklanmamış" : "Not disclosed"}</div><div className="kpi-value">{gaps.missing}</div></div>
+          <div className="kpi"><div className="kpi-label">{tr ? "Doğrulanamamış" : "Not verified"}</div><div className="kpi-value">{gaps.unverified}</div></div>
+        </div>
+        <div className="table-wrap">
+          <table className="data-table">
+            <thead><tr><th>{tr ? "Alan" : "Field"}</th><th>{tr ? "Durum" : "Status"}</th><th>{tr ? "Not" : "Note"}</th></tr></thead>
+            <tbody>
+              {gaps.items.map((g) => (
+                <tr key={g.key}>
+                  <td>{tr ? g.labelTr : g.labelEn}</td>
+                  <td>
+                    <span className={"badge " + (g.state === "present" ? "badge-official" : g.state === "unverified" ? "badge-estimated" : "badge-missing")}>
+                      <span className="dot" />
+                      {g.state === "present" ? (tr ? "kayıtlı" : "recorded") : g.state === "unverified" ? (tr ? "doğrulanamadı" : "unverified") : (tr ? "açıklanmadı" : "not disclosed")}
+                    </span>
+                  </td>
+                  <td className="muted small">{g.detail ?? "—"}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
 
       {(person.images?.atStart || person.images?.current) && (
         <section className="card-block">
           <h2>{t("person.photos")}</h2>
           <div className="photo-grid">
             {person.images?.atStart && (
-              <PhotoFigure
-                rec={person.images.atStart}
-                label={t("person.photoStart")}
-                sub={terms[0] ? `${terms[0].position}, ${terms[0].startYear}` : undefined}
-                altName={person.name}
-              />
+              <PhotoFigure rec={person.images.atStart} label={t("person.photoStart")} sub={terms[0] ? `${terms[0].position}, ${terms[0].startYear}` : undefined} altName={person.name} />
             )}
             {person.images?.current && (
-              <PhotoFigure
-                rec={person.images.current}
-                label={t("person.photoCurrent")}
-                sub={terms.length ? `${terms[terms.length - 1].position}, ${terms[terms.length - 1].startYear}–${terms[terms.length - 1].endYear ?? (lang === "tr" ? "günümüz" : "present")}` : undefined}
-                altName={person.name}
-              />
+              <PhotoFigure rec={person.images.current} label={t("person.photoCurrent")} sub={terms.length ? `${terms[terms.length - 1].position}, ${terms[terms.length - 1].startYear}–${terms[terms.length - 1].endYear ?? (tr ? "günümüz" : "present")}` : undefined} altName={person.name} />
             )}
           </div>
           <p className="muted small">{t("person.photoNote")}</p>
@@ -94,23 +155,26 @@ export function PersonScreen() {
       <section className="card-block">
         <h2>{t("person.bio")}</h2>
         <p>{person.bio}</p>
-        {person.otherRoles && person.otherRoles.length > 0 && (
-          <p className="muted">{person.otherRoles.join(" · ")}</p>
-        )}
+        {person.otherRoles && person.otherRoles.length > 0 && <p className="muted">{person.otherRoles.join(" · ")}</p>}
+        <div className="kv-table">
+          <div className="kv-row"><span className="kv-label">{tr ? "Resmî internet sitesi" : "Official website"}</span><span className="kv-value">{person.officialWebsite ? <a href={person.officialWebsite} target="_blank" rel="noopener noreferrer">{person.officialWebsite} ↗</a> : <span className="token-missing">{tr ? "kamuya açıklanmamış" : "not disclosed"}</span>}</span></div>
+          <div className="kv-row"><span className="kv-label">{tr ? "Sosyal medya" : "Social media"}</span><span className="kv-value">{(person.socialMedia ?? []).length ? person.socialMedia!.map((s) => <a key={s.url} href={s.url} target="_blank" rel="noopener noreferrer" style={{ marginRight: 10 }}>{s.label} ↗</a>) : <span className="token-missing">{tr ? "kamuya açıklanmamış" : "not disclosed"}</span>}</span></div>
+          <div className="kv-row"><span className="kv-label">{tr ? "Mal varlığı beyanı" : "Asset declaration"}</span><span className="kv-value">{(person.assetDeclarations ?? []).length ? person.assetDeclarations!.map((a) => <span key={a.year} style={{ marginRight: 10 }}>{a.year}{a.url ? <> · <a href={a.url} target="_blank" rel="noopener noreferrer">{tr ? "belge" : "document"} ↗</a></> : ""}</span>) : <span className="token-missing">{tr ? "kayıtlı beyan yok" : "no recorded declaration"}</span>}</span></div>
+        </div>
       </section>
 
       <section className="card-block">
         <h2>{t("person.terms")}</h2>
         <div className="table-wrap">
           <table className="data-table">
-            <thead><tr><th>{lang === "tr" ? "Görev" : "Position"}</th><th>{t("person.tenure")}</th><th>{lang === "tr" ? "Parti" : "Party"}</th><th>{t("person.governments")}</th></tr></thead>
+            <thead><tr><th>{tr ? "Görev" : "Position"}</th><th>{t("person.tenure")}</th><th>{tr ? "Parti" : "Party"}</th><th>{t("person.governments")}</th></tr></thead>
             <tbody>
               {terms.map((term) => {
                 const party = term.partyId ? repo.partyMap.get(term.partyId) : undefined;
                 return (
                   <tr key={term.id}>
                     <td>{term.position}{term.note && <span className="muted small"> — {term.note}</span>}</td>
-                    <td>{term.startYear}{term.startMonth ? "/" + term.startMonth : ""} – {term.endYear ? term.endYear + (term.endMonth ? "/" + term.endMonth : "") : (lang === "tr" ? "günümüz" : "present")}</td>
+                    <td>{term.startYear}{term.startMonth ? "/" + term.startMonth : ""} – {term.endYear ? term.endYear + (term.endMonth ? "/" + term.endMonth : "") : (tr ? "günümüz" : "present")}</td>
                     <td>{party ? party.abbreviation ?? party.name : "—"}</td>
                     <td>{term.governmentLabel ?? "—"}</td>
                   </tr>
@@ -119,31 +183,33 @@ export function PersonScreen() {
             </tbody>
           </table>
         </div>
-        <p className="muted small">ℹ {lang === "tr"
-          ? "Bu profil geçmiş görevleri de gösterir. Bir kararın mali sonucu belgelenmişse karar sayfasında gösterilir; doğrudan sorumluluk kanıtlanmamış zararlar kişiye otomatik yüklenmez."
-          : "This profile shows past offices too. A decision's financial result is shown on its decision page when documented; unproven harm is never auto-attributed to a person."}</p>
+        <p className="muted small"><Link to={`/compare?country=${person.countryId}`}>{tr ? "Aynı görevi yürüten diğer dönemlerle karşılaştır" : "Compare with other terms of the same office"} →</Link></p>
       </section>
 
       <section className="card-block">
         <h2>{t("actor.statsTitle")}</h2>
         <div className="kpi-grid">
           <div><strong>{stats.projectsTotal}</strong><span>{t("rank.projectsN")}</span></div>
-          <div><strong>{stats.completed}</strong><span>{lang === "tr" ? "Tamamlanan" : "Completed"}</span></div>
-          <div><strong>{stats.ongoing}</strong><span>{lang === "tr" ? "Devam eden" : "Ongoing"}</span></div>
-          <div><strong>{stats.cancelled}</strong><span>{lang === "tr" ? "İptal" : "Cancelled"}</span></div>
-          <div><strong>{stats.delayedOrStalled}</strong><span>{lang === "tr" ? "Gecikmede/durdu" : "Delayed/stalled"}</span></div>
-          <div><strong>{stats.announcedBudgetUSD > 0 ? formatCompactUSD(stats.announcedBudgetUSD) : "—"}</strong><span>{lang === "tr" ? "Açıklanan bütçe toplamı" : "Announced budgets total"}</span></div>
-          <div><strong>{stats.realizedUSD > 0 ? formatCompactUSD(stats.realizedUSD) : "—"}</strong><span>{lang === "tr" ? "Gerçekleşen harcama" : "Realized spending"}</span></div>
-          <div><strong>{stats.excessUSD > 0 ? formatCompactUSD(stats.excessUSD) : "—"}</strong><span>{t("person.scoreExcess")}</span></div>
-          <div><strong>{stats.lossUSD > 0 ? formatCompactUSD(stats.lossUSD) : "—"}</strong><span>{t("person.scoreLoss")}</span></div>
-          <div><strong>{stats.promisesTotal > 0 ? `${stats.promisesCompleted}/${stats.promisesTotal}` : "—"}</strong><span>{lang === "tr" ? "Vaat: tamamlanan/toplam" : "Promises: completed/total"}</span></div>
+          <div><strong>{stats.completed}</strong><span>{tr ? "Tamamlanan" : "Completed"}</span></div>
+          <div><strong>{stats.ongoing}</strong><span>{tr ? "Devam eden" : "Ongoing"}</span></div>
+          <div><strong>{stats.cancelled}</strong><span>{tr ? "İptal" : "Cancelled"}</span></div>
+          <div><strong>{stats.delayedOrStalled}</strong><span>{tr ? "Gecikmede/durdu" : "Delayed/stalled"}</span></div>
+          <div><strong>{stats.announcedBudgetUSD > 0 ? formatCompactUSD(stats.announcedBudgetUSD) : "—"}</strong><span>{tr ? "Açıklanan bütçe toplamı" : "Announced budgets total"}</span></div>
+          <div><strong>{stats.realizedUSD > 0 ? formatCompactUSD(stats.realizedUSD) : "—"}</strong><span>{tr ? "Gerçekleşen harcama" : "Realized spending"}</span></div>
+          <div><strong>{stats.excessUSD > 0 ? formatCompactUSD(stats.excessUSD) : "—"}</strong><span>{tr ? "Belgeli bütçe aşımı" : "Documented overrun"}</span></div>
+          <div><strong>{myPromises.length > 0 ? `${stats.promisesCompleted}/${stats.promisesTotal}` : "—"}</strong><span>{tr ? "Vaat: tamamlanan/toplam" : "Promises: completed/total"}</span></div>
+          <div><strong>{myComplaints.length}</strong><span>{tr ? "Bu cihazdaki başvuru" : "Complaints on this device"}</span></div>
         </div>
         <p className="muted small">{t("actor.statsNote")}</p>
+        <p className="muted small">
+          {tr ? "Bağlı kaynak sayısı: " : "Linked sources: "}
+          {new Set([...related.flatMap((d) => d.sourceIds), ...myPromises.flatMap((p) => p.sourceIds)]).size}
+        </p>
       </section>
 
       {(network.predecessors.length > 0 || network.successors.length > 0) && (
         <section className="card-block">
-          <h2>{lang === "tr" ? "Görev zinciri" : "Office chain"}</h2>
+          <h2>{tr ? "Görev zinciri" : "Office chain"}</h2>
           {network.predecessors.length > 0 && (
             <p><span className="muted small">{t("actor.predecessors")}: </span>
               {network.predecessors.map((pp) => (
@@ -158,38 +224,49 @@ export function PersonScreen() {
               ))}
             </p>
           )}
-          <p className="muted small">{lang === "tr" ? "Bir proje birden fazla yönetici döneminde gerçekleşmiş olabilir; sorumluluk dönemlere göre değerlendirilmelidir." : "A project may span several office-holders; responsibility should be assessed by period."}</p>
+          {coActors.length > 0 && (
+            <p style={{ marginTop: 10 }}><span className="muted small">{tr ? "Aynı projelerde kayıtlı diğer aktörler" : "Other actors on the same projects"}: </span>
+              {coActors.map((pp) => (
+                <span key={pp!.id} className="src-chip-sm"><Link to={`/person/${pp!.id}`}><PersonAvatar person={pp!} className="xs" /> {pp!.name}</Link></span>
+              ))}
+            </p>
+          )}
+          {institutions.length > 0 && (
+            <p style={{ marginTop: 10 }}><span className="muted small">{tr ? "İlgili kurumlar" : "Related institutions"}: </span>
+              {institutions.map((inst) => (
+                <span key={inst!.key} className="src-chip-sm"><Link to={`/institution/${inst!.key}`}>{inst!.name}</Link></span>
+              ))}
+            </p>
+          )}
+          <p className="muted small">{tr ? "Bir proje birden fazla yönetici döneminde gerçekleşmiş olabilir; sorumluluk dönemlere göre değerlendirilmelidir." : "A project may span several office-holders; responsibility should be assessed by period."}</p>
         </section>
       )}
 
       {related.length > 0 && (
-        <section className="card-block score-card">
-          <h2>{t("person.scoreTitle")}</h2>
-          <div className="score-head">
-            <span className={"score-badge big" + (dScore < 0 ? " neg" : dScore > 0 ? " pos" : "")}>{dScore > 0 ? `+${dScore}` : dScore}</span>
-            <div className="kpi-grid score-kpis">
-              <div><strong>{damage.excessUSD > 0 ? formatCompactUSD(damage.excessUSD) : "—"}</strong><span>{t("person.scoreExcess")}</span></div>
-              <div><strong>{damage.lossUSD > 0 ? formatCompactUSD(damage.lossUSD) : "—"}</strong><span>{t("person.scoreLoss")}</span></div>
-              <div><strong>{damage.decisionCount}</strong><span>{t("person.scoreProjects")} ({damage.costedCount} {t("person.scoreCosted")})</span></div>
-            </div>
-          </div>
+        <section className="card-block">
+          <h2>{tr ? "Belgeli mali veriler" : "Documented financial data"}</h2>
+          <p className="muted small">{tr ? "Bu tablo puan değil, proje kayıtlarındaki ham tutarları ve doğrulama durumunu gösterir." : "This table shows raw amounts and verification status from project records, not a score."}</p>
           <div className="table-wrap">
             <table className="data-table">
-              <thead><tr><th>{t("rank.projects")}</th><th>{t("rank.overrun")}</th><th>{t("rank.excess")}</th><th>{t("rank.loss")}</th><th>{t("rank.score")}</th></tr></thead>
+              <thead><tr><th>{t("rank.projects")}</th><th>{tr ? "İlk bütçe" : "Initial budget"}</th><th>{tr ? "Gerçekleşen" : "Realized"}</th><th>{t("rank.overrun")}</th><th>{tr ? "Doğrulama" : "Verification"}</th></tr></thead>
               <tbody>
-                {[...damage.byDecision].sort((a, b) => b.points - a.points).map((x) => (
-                  <tr key={x.decisionId}>
-                    <td><Link to={`/decision/${x.decisionId}`}>{x.decision.title}</Link></td>
-                    <td>{x.overrunPct != null ? formatPercent(x.overrunPct) : "—"}</td>
-                    <td>{x.excessUSD != null && x.excessUSD > 0 ? formatCompactUSD(x.excessUSD) : "—"}</td>
-                    <td>{x.lossUSD > 0 ? formatCompactUSD(x.lossUSD) : "—"}</td>
-                    <td>{displayScore(x.points)}</td>
-                  </tr>
-                ))}
+                {related.map((d) => {
+                  const excess = d.initialBudgetUSD && d.realizedCostUSD ? d.realizedCostUSD - d.initialBudgetUSD : null;
+                  const ver = recordVerification(d, repo.sourceMap, repo.currentYear, { ongoing: d.status === "ongoing" });
+                  return (
+                    <tr key={d.id}>
+                      <td><Link to={`/decision/${d.id}`}>{d.title}</Link> <span className="muted small">· {d.year}</span></td>
+                      <td>{d.initialBudgetUSD ? formatCompactUSD(d.initialBudgetUSD) : d.initialBudgetLocal ? formatLocal(d.initialBudgetLocal, country?.currency.code ?? "USD") : "—"}</td>
+                      <td>{d.realizedCostUSD ? formatCompactUSD(d.realizedCostUSD) : d.realizedCostLocal ? formatLocal(d.realizedCostLocal, country?.currency.code ?? "USD") : "—"}</td>
+                      <td>{excess != null && d.initialBudgetUSD ? `${formatPercent((excess / d.initialBudgetUSD) * 100)}${excess > 0 ? ` · ${formatCompactUSD(excess)}` : ""}` : "—"}</td>
+                      <td><span className={`badge ${VERIF_CLASS[ver.status]}`}><span className="dot" /> {verificationLabel(ver.status, lang)}</span></td>
+                    </tr>
+                  );
+                })}
               </tbody>
             </table>
           </div>
-          <p className="muted small">{t("person.scoreNote")} <Link to="/ranking">{t("rank.title")} →</Link></p>
+          <p className="muted small">{tr ? "Veri kapsamı: " : "Data coverage: "}{gapShort(gaps, lang)}</p>
         </section>
       )}
 
@@ -204,14 +281,38 @@ export function PersonScreen() {
               </div>
               <p>{pr.description}</p>
               <p className="muted small">
-                {lang === "tr" ? "Açıklanma" : "Announced"} {pr.announcedYear}
-                {pr.targetYear ? ` · ${lang === "tr" ? "Hedef" : "Target"} ${pr.targetYear}` : ""}
+                {tr ? "Açıklanma" : "Announced"} {pr.announcedYear}
+                {pr.targetYear ? ` · ${tr ? "Hedef" : "Target"} ${pr.targetYear}` : ""}
                 {pr.plannedBudgetUSD ? ` · ${formatCompactUSD(pr.plannedBudgetUSD)}` : ""}
               </p>
-              {pr.evidenceNote && <p className="note-box small"><strong>{lang === "tr" ? "Kanıt: " : "Evidence: "}</strong>{pr.evidenceNote}</p>}
+              {pr.evidenceNote && <p className="note-box small"><strong>{tr ? "Kanıt: " : "Evidence: "}</strong>{pr.evidenceNote}</p>}
+              {pr.sourceIds.length > 0 && (
+                <p className="muted small">
+                  {tr ? "Kaynaklar: " : "Sources: "}
+                  {pr.sourceIds.map((sid) => {
+                    const src = repo.sourceMap.get(sid);
+                    return src ? <a key={sid} href={src.url} target="_blank" rel="noopener noreferrer" className="src-chip-sm">{src.title} ↗</a> : null;
+                  })}
+                </p>
+              )}
             </article>
           ))}
           <p className="muted small"><Link to="/promises">{t("promises.title")} →</Link></p>
+        </section>
+      )}
+
+      {myComplaints.length > 0 && (
+        <section className="card-block">
+          <h2>{tr ? "Bu cihazdaki başvurular" : "Complaints on this device"} ({myComplaints.length})</h2>
+          <ul className="plain-list">
+            {myComplaints.map((c) => (
+              <li key={c.id}>
+                <strong>{c.title}</strong> <span className={`badge badge-complaint-${c.status}`}>{c.status}</span>
+                <span className="muted small"> · {c.createdAt.slice(0, 10)}{c.officialResponse ? ` · ${tr ? "resmi yanıt var" : "official reply received"}` : ""}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="muted small">{tr ? "Bu kayıtlar yalnızca bu cihazda saklanır ve platformda yayımlanmaz." : "These records are stored on this device only and are not published by the platform."}</p>
         </section>
       )}
 
@@ -220,7 +321,7 @@ export function PersonScreen() {
         {contextYears.length ? (
           <div className="table-wrap">
             <table className="data-table">
-              <thead><tr><th>{lang === "tr" ? "Yıl" : "Year"}</th><th>{lang === "tr" ? "GSYİH" : "GDP"}</th><th>{t("chart.inflation")}</th><th>{t("chart.debt")}</th><th>{lang === "tr" ? "Büyüme" : "Growth"}</th></tr></thead>
+              <thead><tr><th>{tr ? "Yıl" : "Year"}</th><th>{tr ? "GSYİH" : "GDP"}</th><th>{t("chart.inflation")}</th><th>{t("chart.debt")}</th><th>{tr ? "Büyüme" : "Growth"}</th></tr></thead>
               <tbody>
                 {contextYears.map((y) => (
                   <tr key={y.year}>

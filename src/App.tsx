@@ -16,6 +16,10 @@ import { PromisesScreen } from "@/screens/PromisesScreen";
 import { AssistantScreen } from "@/screens/AssistantScreen";
 import { SourcesScreen } from "@/screens/SourcesPage";
 import { AboutScreen, AccountabilityScreen } from "@/screens/InfoScreens";
+import { ActorsScreen } from "@/screens/Actors";
+import { BudgetsScreen } from "@/screens/Budgets";
+import { InstitutionScreen, InstitutionsScreen } from "@/screens/Institutions";
+import { CompareScreen } from "@/screens/Compare";
 
 // HashRouter: works on any free static host (no server rewrites) and inside
 // the Android WebView assets — deep links never 404.
@@ -40,6 +44,11 @@ export default function App() {
               <Routes>
                 <Route path="/" element={<HomeScreen />} />
                 <Route path="/countries" element={<CountriesScreen />} />
+                <Route path="/actors" element={<ActorsScreen />} />
+                <Route path="/budgets" element={<BudgetsScreen />} />
+                <Route path="/institutions" element={<InstitutionsScreen />} />
+                <Route path="/institution/:key" element={<InstitutionScreen />} />
+                <Route path="/compare" element={<CompareScreen />} />
                 <Route path="/country/:id" element={<CountryDetailScreen />} />
                 <Route path="/country/:id/:year" element={<CountryDetailScreen />} />
                 <Route path="/person/:id" element={<PersonScreen />} />

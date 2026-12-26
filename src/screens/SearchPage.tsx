@@ -4,8 +4,21 @@ import { useRepo } from "@/data/RepoContext";
 import { useI18n } from "@/i18n";
 import { search } from "@/data/repo";
 import { PageHeader } from "@/components/Layout";
+import { loadComplaints } from "@/lib/complaints";
+import type { SearchHit } from "@/data/types";
 
-const KIND_ICON: Record<string, string> = { country: "🌍", person: "👤", decision: "⚖", year: "📅", promise: "📜", institution: "🏛" };
+const KIND_ICON: Record<string, string> = {
+  country: "🌍",
+  person: "👤",
+  decision: "⚖",
+  year: "📅",
+  promise: "📜",
+  institution: "🏛",
+  contractor: "🏗",
+  city: "📍",
+  source: "📄",
+  complaint: "⚠",
+};
 
 export function SearchScreen() {
   const { repo, loading, error } = useRepo();
@@ -15,7 +28,22 @@ export function SearchScreen() {
   const initial = params.get("q") ?? "";
   const [q, setQ] = useState(initial);
 
-  const hits = useMemo(() => (repo && q.trim() ? search(repo, q.trim(), 120) : []), [repo, q]);
+  const hits = useMemo<SearchHit[]>(() => {
+    if (!repo || !q.trim()) return [];
+    const base = search(repo, q.trim(), 120);
+    const needle = q.trim().toLowerCase();
+    const local: SearchHit[] = loadComplaints()
+      .filter((c) => (c.title + " " + c.description).toLowerCase().includes(needle))
+      .map((c) => ({
+        kind: "complaint",
+        id: c.id,
+        title: c.title,
+        subtitle: c.createdAt.slice(0, 10) + " · " + c.status,
+        url: "/complaints?subject=" + encodeURIComponent(c.title),
+        score: 50,
+      }));
+    return [...local, ...base];
+  }, [repo, q]);
   const [kindFilter, setKindFilter] = useState("all");
   const presentKinds = useMemo(() => Array.from(new Set(hits.map((h) => h.kind))), [hits]);
   const shownHits = kindFilter === "all" ? hits.slice(0, 50) : hits.filter((h) => h.kind === kindFilter).slice(0, 50);

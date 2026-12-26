@@ -2,9 +2,8 @@ import { useMemo, useState, type FormEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useRepo } from "@/data/RepoContext";
 import { useI18n } from "@/i18n";
-import { CountryCard, DecisionCard, PersonAvatar } from "@/components/Cards";
-import { rankPersons, displayScore } from "@/lib/score";
-import { formatCompactUSD } from "@/lib/format";
+import { CountryCard, DecisionCard } from "@/components/Cards";
+import { recordVerification } from "@/lib/verification";
 import { WorldMap } from "@/components/WorldMap";
 import { METHOD_LABELS } from "@/lib/calc";
 
@@ -28,10 +27,19 @@ export function HomeScreen() {
       .slice(0, 6);
   }, [repo]);
 
-  const topDamage = useMemo(
-    () => (repo ? rankPersons(repo.decisionMap.values(), "total").slice(0, 5) : []),
-    [repo]
-  );
+  const verificationOverview = useMemo(() => {
+    if (!repo) return { official: 0, pending: 0, insufficient: 0 };
+    let official = 0, pending = 0, insufficient = 0;
+    for (const d of repo.decisionMap.values()) {
+      const v = recordVerification(d, repo.sourceMap, repo.currentYear, {
+        ongoing: d.status === "ongoing" || d.status === "started" || d.status === "tender",
+      });
+      if (v.status === "official-verified" || v.status === "multi-source") official++;
+      else if (v.status === "insufficient" || v.status === "conflicting") insufficient++;
+      else pending++;
+    }
+    return { official, pending, insufficient };
+  }, [repo]);
 
   if (loading) return <div className="state-box">{t("loading")}</div>;
   if (error) return <div className="state-box error">⚠ {error}</div>;
@@ -104,6 +112,10 @@ export function HomeScreen() {
           <h2>{t("home.modulesTitle")}</h2>
         </div>
         <div className="grid cards-grid">
+          <Link className="module-card" to="/actors"><span className="module-icon">👥</span><strong>{t("nav.actors")}</strong><span className="muted small">{lang === "tr" ? "Bütün görevler tek dizinde" : "Every office in one directory"}</span></Link>
+          <Link className="module-card" to="/budgets"><span className="module-icon">💰</span><strong>{t("nav.budgets")}</strong><span className="muted small">{lang === "tr" ? "Açıklanan ve gerçekleşen tutarlar" : "Announced vs realized amounts"}</span></Link>
+          <Link className="module-card" to="/institutions"><span className="module-icon">🏛</span><strong>{t("nav.institutions")}</strong><span className="muted small">{lang === "tr" ? "Kurum bazında projeler" : "Projects by institution"}</span></Link>
+          <Link className="module-card" to="/compare"><span className="module-icon">↔</span><strong>{t("nav.compare")}</strong><span className="muted small">{lang === "tr" ? "Dönemleri yan yana incele" : "Review terms side by side"}</span></Link>
           <Link className="module-card" to="/complaints"><span className="module-icon">⚠</span><strong>{t("nav.complaints")}</strong><span className="muted small">{lang === "tr" ? "Şikâyet oluştur ve takip et" : "File and track complaints"}</span></Link>
           <Link className="module-card" to="/promises"><span className="module-icon">📜</span><strong>{t("nav.promises")}</strong><span className="muted small">{lang === "tr" ? "Vaatlerin gerçekleşmesini izle" : "Track promise fulfillment"}</span></Link>
           <Link className="module-card" to="/ranking"><span className="module-icon">📉</span><strong>{t("nav.ranking")}</strong><span className="muted small">{lang === "tr" ? "Belgeli kamu zararı sıralaması" : "Documented public-damage ranking"}</span></Link>
@@ -113,35 +125,20 @@ export function HomeScreen() {
         </div>
       </section>
 
-      {topDamage.length > 0 && (
-        <section className="section">
-          <div className="section-head">
-            <h2>{t("home.topDamage")}</h2>
-            <Link to="/ranking" className="link-arrow">{t("action.view")} →</Link>
-          </div>
-          <p className="muted">{t("home.topDamageSub")}</p>
-          <div className="card-block damage-teaser">
-            {topDamage.map((p, i) => {
-              const person = repo.personMap.get(p.personId);
-              if (!person) return null;
-              const country = repo.countryMap.get(person.countryId);
-              const score = displayScore(p.totalPoints);
-              return (
-                <Link key={p.personId} className="damage-row" to={`/person/${person.id}`}>
-                  <span className="rank-num">{i + 1}</span>
-                  <PersonAvatar person={person} className="sm" />
-                  <span className="damage-row-main">
-                    <strong>{person.name}</strong>
-                    <span className="muted small">{country ? `${country.flag} ${country.name}` : ""}</span>
-                  </span>
-                  {p.excessUSD > 0 && <span className="muted small">{formatCompactUSD(p.excessUSD)}</span>}
-                  <span className={"score-badge" + (score < 0 ? " neg" : score > 0 ? " pos" : "")}>{score > 0 ? `+${score}` : score}</span>
-                </Link>
-              );
-            })}
-          </div>
-        </section>
-      )}
+      <section className="section">
+        <div className="section-head">
+          <h2>{lang === "tr" ? "Veri doğrulama durumu" : "Data verification status"}</h2>
+          <Link to="/sources" className="link-arrow">{t("nav.sources")} →</Link>
+        </div>
+        <p className="muted">{lang === "tr"
+          ? "Her proje kaydı, kaynaklarına göre sınıflandırılır. Doğrulanmamış kayıtlar kesin bilgi gibi sunulmaz."
+          : "Every project record is classified by its sources. Unverified records are never presented as fact."}</p>
+        <div className="kpi-grid">
+          <div className="kpi"><div className="kpi-label">{lang === "tr" ? "Resmî / çok kaynaklı" : "Official / multi-source"}</div><div className="kpi-value">{verificationOverview.official}</div></div>
+          <div className="kpi"><div className="kpi-label">{lang === "tr" ? "Doğrulama bekliyor / güncel değil" : "Pending / stale"}</div><div className="kpi-value">{verificationOverview.pending}</div></div>
+          <div className="kpi"><div className="kpi-label">{lang === "tr" ? "Kaynak yetersiz" : "Insufficient source"}</div><div className="kpi-value">{verificationOverview.insufficient}</div></div>
+        </div>
+      </section>
 
       <section className="section">
         <h2>{t("home.howItWorks")}</h2>

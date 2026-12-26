@@ -35,7 +35,11 @@ export function Layout({ children }: { children: ReactNode }) {
           <nav className={"main-nav" + (menuOpen ? " open" : "")} aria-label="Ana gezinme">
             <NavLink to="/" end className={linkCls} onClick={() => setMenuOpen(false)}>{t("nav.home")}</NavLink>
             <NavLink to="/countries" className={linkCls} onClick={() => setMenuOpen(false)}>{t("nav.countries")}</NavLink>
+            <NavLink to="/actors" className={linkCls} onClick={() => setMenuOpen(false)}>{t("nav.actors")}</NavLink>
             <NavLink to="/decisions" className={linkCls} onClick={() => setMenuOpen(false)}>{t("nav.decisions")}</NavLink>
+            <NavLink to="/budgets" className={linkCls} onClick={() => setMenuOpen(false)}>{t("nav.budgets")}</NavLink>
+            <NavLink to="/institutions" className={linkCls} onClick={() => setMenuOpen(false)}>{t("nav.institutions")}</NavLink>
+            <NavLink to="/compare" className={linkCls} onClick={() => setMenuOpen(false)}>{t("nav.compare")}</NavLink>
             <NavLink to="/ranking" className={linkCls} onClick={() => setMenuOpen(false)}>{t("nav.ranking")}</NavLink>
             <NavLink to="/sources" className={linkCls} onClick={() => setMenuOpen(false)}>{t("nav.sources")}</NavLink>
             <NavLink to="/accountability" className={linkCls} onClick={() => setMenuOpen(false)}>{t("nav.accountability")}</NavLink>

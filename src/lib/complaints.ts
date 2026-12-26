@@ -7,6 +7,18 @@
 
 export type ComplaintStatus = "open" | "responded" | "resolved";
 
+export type ComplaintEvidenceType = "photo" | "video" | "document" | "link";
+
+export interface ComplaintEvidence {
+  type: ComplaintEvidenceType;
+  url: string;
+}
+
+export interface ComplaintHistoryEntry {
+  at: string;
+  note: string;
+}
+
 export interface Complaint {
   id: string;
   title: string;
@@ -19,11 +31,19 @@ export interface Complaint {
   city?: string;
   countryId?: string;
   evidenceUrl?: string;
+  /** Photo / video / document links attached by the citizen (URLs only). */
+  attachments?: ComplaintEvidence[];
   status: ComplaintStatus;
   supports: number;
+  /** True when the citizen wants to follow updates on this complaint. */
+  following?: boolean;
   createdAt: string;
   updatedAt: string;
   officialResponse?: string;
+  /** Date the institution replied, when known. */
+  responseDate?: string;
+  /** Chronological update log kept on this device. */
+  history?: ComplaintHistoryEntry[];
 }
 
 export const COMPLAINT_CATEGORIES: { id: string; tr: string; en: string }[] = [
@@ -70,14 +90,22 @@ export function validateComplaintInput(input: {
   return errs;
 }
 
-const KEY = "gpa.complaints.v1";
+const KEY = "gpa.complaints.v2";
+const LEGACY_KEY = "gpa.complaints.v1";
 
+/** Reads v2 records and migrates any v1 records once (history/attachments). */
 export function loadComplaints(): Complaint[] {
   try {
-    const raw = localStorage.getItem(KEY);
+    const raw = localStorage.getItem(KEY) ?? localStorage.getItem(LEGACY_KEY);
     if (!raw) return [];
     const parsed = JSON.parse(raw) as Complaint[];
-    return Array.isArray(parsed) ? parsed : [];
+    if (!Array.isArray(parsed)) return [];
+    return parsed.map((c) => ({
+      ...c,
+      attachments: Array.isArray(c.attachments) ? c.attachments : c.evidenceUrl ? [{ type: "link" as const, url: c.evidenceUrl }] : [],
+      history: Array.isArray(c.history) ? c.history : [{ at: c.createdAt, note: "Kayıt oluşturuldu" }],
+      following: c.following ?? true,
+    }));
   } catch {
     return [];
   }
@@ -89,6 +117,16 @@ export function saveComplaints(list: Complaint[]): void {
   } catch {
     /* storage unavailable (private mode) — silently keep in-memory state */
   }
+}
+
+/** Appends a timestamped entry to a complaint's local update history. */
+export function withHistory(c: Complaint, note: string): Complaint {
+  const at = new Date().toISOString();
+  return {
+    ...c,
+    updatedAt: at,
+    history: [...(c.history ?? []), { at, note: redactPII(note) }],
+  };
 }
 
 export function newComplaintId(): string {

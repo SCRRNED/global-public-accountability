@@ -1,6 +1,7 @@
 import type {
   Country,
   Decision,
+  Institution,
   MacroSeries,
   Party,
   Person,
@@ -11,6 +12,7 @@ import type {
   YearRecord,
 } from "./types";
 import { loadDataset } from "./load";
+import { buildInstitutions } from "@/lib/institutions";
 
 export interface Repo {
   countries: Country[];
@@ -29,6 +31,9 @@ export interface Repo {
   promisesByPerson: Map<string, PromiseRec[]>;
   terms: Term[];
   sources: Source[];
+  parties: Party[];
+  institutions: Institution[];
+  institutionMap: Map<string, Institution>;
   currentYear: number;
 }
 
@@ -68,6 +73,8 @@ export async function getRepo(): Promise<Repo> {
     (decisionByCountry.get(x.countryId) ?? decisionByCountry.set(x.countryId, []).get(x.countryId)!).push(x);
   }
 
+  const institutions = buildInstitutions(d.decisions, promises, personMap, d.meta.currentYear);
+
   repo = {
     countries: d.countries,
     countryMap,
@@ -85,6 +92,9 @@ export async function getRepo(): Promise<Repo> {
     promisesByPerson,
     terms: d.terms,
     sources: d.sources,
+    parties: d.parties,
+    institutions,
+    institutionMap: new Map(institutions.map((i) => [i.key, i])),
     currentYear: d.meta.currentYear,
   };
   return repo;
@@ -195,14 +205,48 @@ export function search(r: Repo, query: string, limit = 30): SearchHit[] {
     if (s > 0)
       hits.push({ kind: "promise", id: pr.id, title: pr.title, subtitle: person?.name ?? "", url: `/promises`, countryId: pr.countryId ?? person?.countryId, score: s });
   }
-  const institutions = new Map<string, number>();
-  for (const d of r.decisionMap.values()) {
-    const key = d.institution;
-    const s = scoreText(key);
-    if (s > 0) institutions.set(key, Math.max(institutions.get(key) ?? 0, s));
+  for (const inst of r.institutions) {
+    const country = inst.countryIds.map((id) => r.countryMap.get(id)?.name).filter(Boolean).join(", ");
+    const s = scoreText(inst.name + " " + country);
+    if (s > 0)
+      hits.push({
+        kind: "institution",
+        id: inst.key,
+        title: inst.name,
+        subtitle: `${inst.projectIds.length} ${country}`.trim(),
+        url: `/institution/${inst.key}`,
+        countryId: inst.countryIds[0],
+        score: s,
+      });
   }
-  for (const [name, s] of [...institutions.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10)) {
-    hits.push({ kind: "institution", id: "inst-" + name, title: name, subtitle: "", url: `/decisions`, score: s });
+
+  // Contractors named on project records (no contractor => nothing to show).
+  const contractors = new Set<string>();
+  for (const d of r.decisionMap.values()) if (d.contractor) contractors.add(d.contractor);
+  for (const name of contractors) {
+    const s = scoreText(name);
+    if (s > 0)
+      hits.push({ kind: "contractor", id: "co-" + name, title: name, subtitle: "Yüklenici / contractor", url: `/budgets?q=${encodeURIComponent(name)}`, score: s });
+  }
+
+  // Cities mentioned on project records.
+  const cities = new Map<string, { countryId: string; count: number }>();
+  for (const d of r.decisionMap.values()) {
+    if (!d.city) continue;
+    const cur = cities.get(d.city) ?? { countryId: d.countryId, count: 0 };
+    cur.count++;
+    cities.set(d.city, cur);
+  }
+  for (const [city, meta] of cities) {
+    const s = scoreText(city);
+    if (s > 0)
+      hits.push({ kind: "city", id: "city-" + city, title: city, subtitle: `${meta.count} project records`, url: `/decisions?city=${encodeURIComponent(city)}`, countryId: meta.countryId, score: s });
+  }
+
+  for (const src of r.sources) {
+    const s = scoreText(src.title + " " + src.publisher + " " + (src.note ?? ""));
+    if (s > 0)
+      hits.push({ kind: "source", id: src.id, title: src.title, subtitle: src.publisher, url: `/sources?q=${encodeURIComponent(src.title)}`, score: s });
   }
 
   return hits.sort((a, b) => b.score - a.score).slice(0, limit);

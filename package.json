@@ -1,7 +1,7 @@
 {
   "name": "global-public-accountability",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
   "description": "GLOBAL PUBLIC ACCOUNTABILITY — a free, open-source global platform for public spending, political decisions, and accountability research.",
   "license": "AGPL-3.0-or-later",
