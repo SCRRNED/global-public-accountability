@@ -22,3 +22,6 @@ release.jks
 
 # The built APK is shipped with the repo for side-loading.
 !global-public-accountability.apk
+
+# TypeScript incremental build info
+*.tsbuildinfo
